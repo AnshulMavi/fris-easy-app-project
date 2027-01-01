@@ -1,0 +1,1570 @@
+identity_key,player,club,market_value_million_eur,estimated_market_value_million_eur,estimate_source,estimated_minus_observed_million_eur
+tm:477758,Aaron Wan-Bissaka,West Ham United,15.0,15.827342509486007,train_out_of_fold,0.827342509486007
+tm:730484,Aaron Zehnter,Wolfsburg,5.0,8.331551635821905,held_out_test,3.3315516358219046
+tm:559979,Abdel Abqar,Getafe,3.5,4.631951022270053,train_out_of_fold,1.1319510222700533
+tm:1134251,Abdelhamid Ait Boudlal,Rennes,12.0,22.84990546744743,train_out_of_fold,10.849905467447432
+unmatched:abdoulcoulibaly:2007:de GER,Abdoul Coulibaly,Werder Bremen,,22.61236047107692,unlabeled_inference,
+tm:1182738,Abdoulaye Faye,Lorient,4.5,10.273209903887963,train_out_of_fold,5.773209903887963
+tm:763079,Abdukodir Khusanov,Manchester City,50.0,36.53074051588791,train_out_of_fold,-13.469259484112087
+unmatched:abdulaijumabah:2006:sl SLE,Abdulai Juma Bah,Nice,,18.672023809312858,unlabeled_inference,
+tm:646402,Abner,Lyon,10.0,22.573186882392136,train_out_of_fold,12.573186882392136
+tm:398073,Achraf Hakimi,Paris Saint-Germain,80.0,34.23687331117503,train_out_of_fold,-45.76312668882497
+tm:236966,Adam Dźwigała,St Pauli,0.8,2.3601027138665986,train_out_of_fold,1.5601027138665986
+tm:239802,Adam Marušić,Lazio,2.5,1.8658997875853807,train_out_of_fold,-0.6341002124146193
+tm:568333,Adam Obert,Cagliari,7.0,10.93379212318216,train_out_of_fold,3.93379212318216
+tm:61841,Adam Smith,Bournemouth,0.3,3.2633297510347674,train_out_of_fold,2.9633297510347676
+tm:157507,Adrien Tameze,Torino,1.2,0.3057973985336116,train_out_of_fold,-0.8942026014663884
+tm:654539,Adrien Truffert,Bournemouth,30.0,43.13033803842533,held_out_test,13.130338038425329
+tm:501418,Adrià Pedrosa,Elche,2.8,1.0876398664684013,train_out_of_fold,-1.7123601335315985
+unmatched:adriandelafuente:1999:es ESP,Adrián de la Fuente,Levante,,8.309100840399562,unlabeled_inference,
+tm:285845,Ainsley Maitland-Niles,Lyon,10.0,15.307765875583817,train_out_of_fold,5.307765875583817
+tm:591916,Aitor Paredes,Athletic Club,7.5,10.345524262130954,train_out_of_fold,2.8455242621309544
+tm:378139,Aitor Ruibal,Real Betis,4.0,9.201276442766762,train_out_of_fold,5.201276442766762
+tm:861981,Alan Matturro,Levante,4.0,9.21744880288376,train_out_of_fold,5.2174488028837605
+tm:207917,Alberto Moreno,Como,1.0,3.46640447655281,train_out_of_fold,2.46640447655281
+tm:579459,Albian Hajdari,Hoffenheim,25.0,23.368120055810497,held_out_test,-1.631879944189503
+tm:636688,Alejandro Balde,Barcelona,50.0,43.336637355915464,held_out_test,-6.663362644084536
+tm:632896,Alejandro Francés,Girona,3.0,9.783539579523078,train_out_of_fold,6.783539579523078
+tm:315853,Alessandro Bastoni,Inter,65.0,54.823517741091095,train_out_of_fold,-10.176482258908905
+tm:386446,Alessandro Buongiorno,Napoli,30.0,23.094111985340312,train_out_of_fold,-6.905888014659688
+tm:867137,Alessandro Circati,Parma,12.0,13.06193406448243,train_out_of_fold,1.0619340644824309
+tm:818448,Alessandro Marcandalli,Genoa,14.0,12.660049623951723,train_out_of_fold,-1.339950376048277
+tm:197747,Alessio Romagnoli,Lazio,6.0,4.199652362481419,train_out_of_fold,-1.8003476375185814
+tm:311044,Alfonso Espino,Rayo Vallecano,0.9,1.283115963171682,train_out_of_fold,0.38311596317168195
+tm:356197,Alfonso Pedraza,Villarreal,2.5,9.7844243888128,train_out_of_fold,7.2844243888128
+unmatched:aliyousuf:2001:ly LBY,Ali Yousuf,Nantes,,2.518960998266776,unlabeled_inference,
+tm:798404,Alidu Seidu,Rennes,6.0,11.395463547883022,train_out_of_fold,5.395463547883022
+tm:257732,Amir Rrahmani,Napoli,10.0,4.107108833764723,train_out_of_fold,-5.892891166235277
+tm:334221,Amos Pieper,Werder Bremen,4.0,2.5245203607667355,train_out_of_fold,-1.4754796392332645
+tm:289255,Andoni Gorosabel,Athletic Club,3.0,1.7953165599297263,train_out_of_fold,-1.2046834400702737
+tm:527966,Andrei Ratiu,Rayo Vallecano,18.0,11.601506381430944,held_out_test,-6.398493618569056
+tm:621993,Andrew Omobamidele,Strasbourg,8.0,14.14863172745375,train_out_of_fold,6.1486317274537505
+tm:234803,Andrew Robertson,Liverpool,7.0,4.314707420371933,train_out_of_fold,-2.685292579628067
+tm:495839,Andrias Edmundsson,Hellas Verona,3.0,4.951645392434797,train_out_of_fold,1.9516453924347967
+tm:690799,Anthony Rouault,Rennes,12.0,18.593953065285216,train_out_of_fold,6.593953065285216
+tm:891998,Antoine Mendy,Nice,10.0,10.05395192112334,train_out_of_fold,0.053951921123340796
+tm:349701,Antonee Robinson,Fulham,22.0,17.818142871941482,train_out_of_fold,-4.1818571280585175
+tm:392516,Antonino Gallo,Lecce,3.5,14.424225445782882,train_out_of_fold,10.924225445782882
+tm:149525,Antonio Caracciolo,Pisa,0.8,0.8117733639016279,train_out_of_fold,0.011773363901627865
+tm:278296,Antonio Raillo,Mallorca,1.0,0.9147861322273065,held_out_test,-0.08521386777269346
+tm:86202,Antonio Rüdiger,Real Madrid,6.0,7.634798856138443,train_out_of_fold,1.6347988561384428
+tm:435228,Ardian Ismajli,Torino,5.0,8.644114129598632,train_out_of_fold,3.6441141295986323
+tm:467563,Armel Bella Kotchap,Hellas Verona,7.0,6.798684393391906,train_out_of_fold,-0.20131560660809367
+tm:826224,Arnau Martinez,Girona,10.0,12.754140114694803,train_out_of_fold,2.7541401146948026
+tm:768380,Arouna Sangante,Le Havre,8.0,9.113909296294683,held_out_test,1.1139092962946826
+tm:368891,Arthur Theate,Eintracht Frankfurt,17.0,9.537454933817648,held_out_test,-7.4625450661823525
+tm:240897,Arturo Calabresi,Pisa,0.8,1.2359233170072723,held_out_test,0.43592331700727227
+tm:635645,Aurele Amenda,Eintracht Frankfurt,10.0,8.297841061413942,train_out_of_fold,-1.7021589385860576
+tm:386047,Axel Disasi,West Ham United,15.0,18.06074840394868,held_out_test,3.060748403948679
+tm:342046,Axel Tuanzebe,Burnley,5.0,13.689443082955744,held_out_test,8.689443082955744
+tm:1078163,Ayden Heaven,Manchester Utd,30.0,30.547516042770845,held_out_test,0.5475160427708445
+tm:176553,Aymeric Laporte,Athletic Club,8.0,2.06200806555667,train_out_of_fold,-5.93799193444333
+tm:80293,Aïssa Mandi,Lille,1.0,4.618510030585027,train_out_of_fold,3.6185100305850266
+tm:463605,Bafodé Diakité,Bournemouth,25.0,22.516757921568693,train_out_of_fold,-2.4832420784313065
+tm:807165,Bamo Meïté,Lorient,7.0,16.015230049664048,held_out_test,9.015230049664048
+tm:612517,Bashir Humphreys,Burnley,12.0,18.922772941069965,train_out_of_fold,6.922772941069965
+tm:316125,Ben Chilwell,Strasbourg,10.0,5.619561379672703,train_out_of_fold,-4.380438620327297
+tm:227084,Benedikt Gimber,Heidenheim,1.5,2.2336656939257304,train_out_of_fold,0.7336656939257304
+tm:353366,Benjamin Pavard,Marseille,12.0,9.004621095986833,train_out_of_fold,-2.995378904013167
+tm:165513,Berat Djimsiti,Atalanta,4.0,2.337023510400662,train_out_of_fold,-1.662976489599338
+tm:364258,Bernardo,Hoffenheim,4.0,5.024614293149284,train_out_of_fold,1.024614293149284
+tm:805908,Bradley Locko,Brest,6.0,5.5539286994854935,train_out_of_fold,-0.4460713005145065
+tm:250779,Brendan Chardonnet,Brest,4.0,3.515505967635872,train_out_of_fold,-0.484494032364128
+tm:539795,Bryan Okoh,Auxerre,4.0,10.15176178515822,train_out_of_fold,6.15176178515822
+unmatched:caiohenriqueoliveirasilva:1997:br BRA,Caio Henrique Oliveira Silva,Monaco,,5.358091480408353,unlabeled_inference,
+tm:461883,Calvin Bassey,Fulham,28.0,31.305415435755762,train_out_of_fold,3.305415435755762
+tm:258987,Carl Starfelt,Celta Vigo,4.5,2.218251321757984,train_out_of_fold,-2.281748678242016
+tm:371686,Carlens Arcus,Angers,1.8,1.1651704993711507,train_out_of_fold,-0.6348295006288494
+tm:709372,Carlos Romero,Espanyol,25.0,31.364278709255935,held_out_test,6.3642787092559345
+unmatched:carmona:2002:es ESP,Carmona,Sevilla,,10.399592631222168,unlabeled_inference,
+tm:618472,Castello Lukeba,RB Leipzig,50.0,23.804798055374,train_out_of_fold,-26.195201944626
+unmatched:castrin:2003:es ESP,Castrin,Sevilla,,7.373860414506497,unlabeled_inference,
+unmatched:catena:1994:es ESP,Catena,Osasuna,,5.179363927296153,unlabeled_inference,
+tm:382478,Cedric Zesiger,Augsburg,5.0,4.611837814332135,train_out_of_fold,-0.3881621856678654
+tm:615350,Cenk Özkacar,Köln,4.0,7.919106184358413,train_out_of_fold,3.919106184358413
+tm:203348,Chancel Mbemba,Lille,2.0,7.43668617473791,train_out_of_fold,5.43668617473791
+tm:597659,Charlie Cresswell,Toulouse,25.0,17.22915202821659,train_out_of_fold,-7.770847971783411
+tm:358143,Chidozie Awaziem,Nantes,2.5,3.4058660119904953,train_out_of_fold,0.9058660119904953
+tm:578539,Chris Richards,Crystal Palace,28.0,31.321976979007843,train_out_of_fold,3.321976979007843
+tm:569383,Chrislain Matsima,Augsburg,22.0,6.566899096301795,train_out_of_fold,-15.433100903698204
+tm:93707,Christian Günter,Freiburg,2.0,0.4853862750943603,held_out_test,-1.5146137249056397
+tm:81512,Christian Kabasele,Udinese,0.75,2.4854934661016546,train_out_of_fold,1.7354934661016546
+tm:1005240,Christian Mawissa,Monaco,15.0,15.144360013649152,train_out_of_fold,0.14436001364915185
+tm:692070,Clemens Riedel,Espanyol,4.0,7.850688178912752,train_out_of_fold,3.850688178912752
+tm:187718,Clinton Mata,Lyon,2.5,6.095711818458543,train_out_of_fold,3.5957118184585433
+tm:806793,Clément Akpa,Auxerre,9.0,9.060702941110415,train_out_of_fold,0.06070294111041541
+tm:182904,Clément Lenglet,Atlético Madrid,4.0,3.5789900744285306,train_out_of_fold,-0.42100992557146943
+tm:624258,Conor Bradley,Liverpool,25.0,20.91791748500826,held_out_test,-4.08208251499174
+unmatched:copete:1999:es ESP,Copete,Valencia,,4.960401740679667,unlabeled_inference,
+tm:646750,Cristhian Mosquera,Arsenal,40.0,28.139812327113578,held_out_test,-11.860187672886422
+tm:355915,Cristian Romero,Tottenham Hotspur,45.0,23.59535990499421,train_out_of_fold,-21.40464009500579
+tm:57500,César Azpilicueta,Sevilla,1.0,0.0,train_out_of_fold,-1.0
+tm:707274,César Tárrega,Valencia,9.0,13.506451192691014,held_out_test,4.506451192691014
+tm:12282,Daley Blind,Girona,1.2,1.8461887820709604,train_out_of_fold,0.6461887820709604
+tm:134270,Dan Burn,Newcastle United,4.0,5.367652191885339,train_out_of_fold,1.3676521918853393
+tm:326416,Dani Calvo,Oviedo,0.9,1.376668991018949,train_out_of_fold,0.4766689910189489
+unmatched:danicarvajal:1992:es ESP,Dani Carvajal,Real Madrid,,7.347520955211707,unlabeled_inference,
+unmatched:danielballard:1999:nir NIR,Daniel Ballard,Sunderland,,28.795643040347894,unlabeled_inference,
+tm:529895,Daniel Elfadli,Hamburger SV,3.0,3.002621309796493,train_out_of_fold,0.0026213097964928878
+unmatched:danielvivian:1999:es ESP,Daniel Vivian,Athletic Club,,6.263934364067208,unlabeled_inference,
+tm:701819,Daniele Ghilardi,Roma,18.0,19.44929491434891,train_out_of_fold,1.4492949143489113
+tm:387047,Danilho Doekhi,Union Berlin,13.0,11.809465610247162,train_out_of_fold,-1.1905343897528375
+tm:728485,Danilo Veiga,Lecce,2.5,12.746652889859282,train_out_of_fold,10.246652889859282
+tm:85906,Danny da Costa,Mainz 05,1.2,1.418858772040735,held_out_test,0.21885877204073512
+tm:671590,Daouda Guindo,Brest,4.5,9.000311138269499,train_out_of_fold,4.500311138269499
+tm:717118,Darlin Yongwa,Lorient,5.0,5.032680909113582,train_out_of_fold,0.03268090911358179
+tm:452483,David Affengruber,Elche,20.0,10.477508078459604,held_out_test,-9.522491921540396
+tm:498237,David Carmo,Oviedo,5.0,3.1398143490056984,train_out_of_fold,-1.8601856509943016
+tm:276111,David Costas,Oviedo,1.2,2.3662015361955793,train_out_of_fold,1.1662015361955793
+tm:318204,David Raum,RB Leipzig,25.0,20.89918248383406,held_out_test,-4.1008175161659395
+tm:344695,Dayot Upamecano,Bayern Munich,70.0,37.6934481872037,held_out_test,-32.3065518127963
+tm:890290,Dean Huijsen,Real Madrid,60.0,38.410146875643534,train_out_of_fold,-21.589853124356466
+tm:332560,Deiver Machado,Nantes,1.8,0.0,train_out_of_fold,-1.8
+tm:239962,Denis Vavro,Wolfsburg,5.0,1.3813105918960253,train_out_of_fold,-3.6186894081039744
+tm:334526,Denis Zakaria,Monaco,25.0,9.249876005775588,train_out_of_fold,-15.750123994224412
+tm:556385,Destiny Udogie,Tottenham Hotspur,30.0,21.058579283835883,train_out_of_fold,-8.941420716164117
+tm:329145,Diego Carlos,Como,5.0,4.712334436563979,train_out_of_fold,-0.287665563436021
+tm:660860,Diego Coppola,Paris FC,18.0,14.753763111987862,train_out_of_fold,-3.246236888012138
+tm:246291,Diego Llorente,Real Betis,2.5,3.5387022725341457,train_out_of_fold,1.0387022725341457
+tm:249513,Diego Rico,Getafe,1.0,1.1906891986601613,train_out_of_fold,0.19068919866016132
+tm:170472,Dimitri Foulquier,Valencia,0.9,0.3770868265906669,train_out_of_fold,-0.5229131734093331
+tm:357147,Diogo Dalot,Manchester Utd,30.0,33.484500680154795,train_out_of_fold,3.4845006801547953
+tm:357156,Diogo Leite,Union Berlin,12.0,6.549815259264155,train_out_of_fold,-5.450184740735845
+tm:483348,Djed Spence,Tottenham Hotspur,30.0,25.236816501677,train_out_of_fold,-4.763183498322999
+unmatched:djene:1991:tg TOG,Djené,Getafe,,1.8081149379505905,unlabeled_inference,
+tm:401529,Dodô,Fiorentina,16.0,11.131872711195305,train_out_of_fold,-4.868127288804695
+tm:257376,Domingos Duarte,Getafe,0.8,4.314605740601911,held_out_test,3.514605740601911
+tm:118847,Dominik Kohr,Mainz 05,2.0,3.18304074189929,train_out_of_fold,1.18304074189929
+tm:238266,Duje Ćaleta-Car,Real Sociedad,2.8,5.606231423350307,train_out_of_fold,2.806231423350307
+tm:404418,Dávid Hancko,Atlético Madrid,35.0,15.409192743025313,train_out_of_fold,-19.590807256974685
+tm:564545,Edmond Tapsoba,Leverkusen,35.0,25.89472037165334,train_out_of_fold,-9.105279628346661
+tm:1111589,El Hadji Malick Diouf,West Ham United,28.0,30.003701775741522,train_out_of_fold,2.003701775741522
+unmatched:emersonpalmieri:1994:it ITA,Emerson Palmieri,Marseille,,5.722137372958645,unlabeled_inference,
+tm:683895,Emmanuel Agbadou,Wolves,16.0,7.324320252871028,train_out_of_fold,-8.67567974712897
+tm:392956,Enrico Delprato,Parma,6.0,9.105272114853511,train_out_of_fold,3.105272114853511
+tm:541555,Enzo Boyomo,Osasuna,15.0,10.839666937356558,train_out_of_fold,-4.160333062643442
+tm:342877,Enzo Ebosse,Torino,2.8,5.246316720010706,held_out_test,2.4463167200107065
+tm:298583,Eray Cömert,Valencia,2.5,4.462223954141164,train_out_of_fold,1.9622239541411641
+tm:286384,Eric Bailly,Oviedo,1.2,1.0900223578598198,train_out_of_fold,-0.10997764214018013
+tm:466794,Eric García,Barcelona,40.0,58.610056767009404,train_out_of_fold,18.610056767009404
+tm:292534,Eric Smith,St Pauli,5.0,2.990051386932629,held_out_test,-2.009948613067371
+tm:413403,Ezri Konsa,Aston Villa,40.0,25.442618129005556,train_out_of_fold,-14.557381870994444
+tm:135343,Fabian Schär,Newcastle United,4.0,5.153159043427591,train_out_of_fold,1.153159043427591
+tm:474800,Facundo Medina,Marseille,18.0,13.417219485296673,train_out_of_fold,-4.582780514703327
+tm:351955,Federico Baschirotto,Cremonese,3.5,3.8778739041380392,train_out_of_fold,0.37787390413803923
+tm:509022,Federico Gatti,Juventus,14.0,13.846031364153866,train_out_of_fold,-0.15396863584613385
+tm:369316,Ferdi Kadioglu,Brighton,35.0,32.23232138715287,train_out_of_fold,-2.767678612847128
+tm:357884,Fernando Calero,Espanyol,2.0,5.285427206340838,train_out_of_fold,3.285427206340838
+tm:303254,Fikayo Tomori,Milan,17.0,20.154555299773858,train_out_of_fold,3.1545552997738575
+tm:631007,Filippo Terracciano,Cremonese,4.5,13.847435878961784,train_out_of_fold,9.347435878961784
+tm:924117,Finn Jeltsch,Stuttgart,35.0,23.310795881820706,train_out_of_fold,-11.689204118179294
+tm:127108,Florian Lejeune,Rayo Vallecano,1.8,3.461883053961636,train_out_of_fold,1.6618830539616358
+tm:341264,Fran Garcia,Real Madrid,10.0,17.078416237700882,train_out_of_fold,7.078416237700882
+tm:131075,Francesco Acerbi,Inter,2.0,3.9944985128479047,train_out_of_fold,1.9944985128479047
+tm:362108,Gabriel Gudmundsson,Leeds United,20.0,26.380564529621253,train_out_of_fold,6.380564529621253
+unmatched:gabrielmagalhaes:1997:br BRA,Gabriel Magalhães,Arsenal,,61.44631981397476,unlabeled_inference,
+tm:385105,Gabriel Suazo,Sevilla,6.0,3.693816097566764,held_out_test,-2.306183902433236
+tm:392569,Gabriele Zappa,Cagliari,3.0,5.711766330022743,train_out_of_fold,2.7117663300227433
+tm:249636,Gautier Lloris,Le Havre,3.0,2.781656721307744,held_out_test,-0.2183432786922559
+tm:705395,Gerard Martín,Barcelona,35.0,52.11388249504365,train_out_of_fold,17.113882495043647
+tm:256448,Gianluca Mancini,Roma,15.0,14.660351763347323,train_out_of_fold,-0.3396482366526765
+tm:397171,Gideon Mensah,Auxerre,4.0,2.6016261695110203,train_out_of_fold,-1.3983738304889797
+tm:571604,Giorgio Scalvini,Atalanta,38.0,22.856288471263976,train_out_of_fold,-15.143711528736024
+tm:169880,Giovanni Di Lorenzo,Napoli,7.5,6.894605215126281,train_out_of_fold,-0.6053947848737193
+unmatched:gleisonbremer:1997:br BRA,Gleison Bremer,Juventus,,32.78298351819731,unlabeled_inference,
+tm:711980,Guela Doué,Strasbourg,20.0,19.850269375295397,train_out_of_fold,-0.14973062470460263
+tm:249730,Guillermo Maripán,Torino,2.0,2.673841843250979,train_out_of_fold,0.6738418432509792
+tm:297070,Hamari Traoré,Paris FC,1.5,0.0,train_out_of_fold,-1.5
+unmatched:hannesbehrens:2005:de GER,Hannes Behrens,Heidenheim,,8.16178876403561,unlabeled_inference,
+tm:177907,Harry Maguire,Manchester Utd,8.0,13.489374075803132,held_out_test,5.489374075803132
+tm:154147,Hauke Wahl,St Pauli,1.5,1.8818798338470897,held_out_test,0.3818798338470897
+tm:353892,Hiroki Ito,Bayern Munich,18.0,25.392563778211443,train_out_of_fold,7.392563778211443
+tm:392179,Hjalmar Ekdal,Burnley,5.0,16.119266036703344,train_out_of_fold,11.119266036703344
+tm:1077175,Honest Ahanor,Atalanta,30.0,21.49949867275491,train_out_of_fold,-8.50050132724509
+tm:834487,Hugo Rincón,Girona,3.5,7.702245578946084,train_out_of_fold,4.202245578946084
+tm:191217,Héctor Bellerín,Real Betis,2.4,3.523066055099135,held_out_test,1.1230660550991352
+tm:485585,Ian Maatsen,Aston Villa,30.0,27.07689602225187,train_out_of_fold,-2.9231039777481307
+tm:357119,Ibrahima Konaté,Liverpool,45.0,32.26826998153554,train_out_of_fold,-12.73173001846446
+unmatched:ifechukwuogbus:2005:ch SUI,Ifechukwu Ogbus,Freiburg,,16.951251197659467,unlabeled_inference,
+unmatched:iglesias:1998:es ESP,Iglesias,Getafe,,12.322236539560453,unlabeled_inference,
+tm:490423,Ignace Van Der Brempt,Como,3.0,17.549500951788996,held_out_test,14.549500951788996
+unmatched:igorcarioca:1996:br BRA,Igor Carioca,Lorient,,5.107450690034195,unlabeled_inference,
+tm:355628,Igor Zubeldia,Real Sociedad,6.0,4.426557758283273,train_out_of_fold,-1.5734422417167266
+unmatched:illiazabarnyi:2002:ua UKR,Illia Zabarnyi,Paris Saint-Germain,,51.71409775584951,unlabeled_inference,
+tm:503075,Isak Hien,Atalanta,22.0,13.375185222877041,train_out_of_fold,-8.624814777122959
+tm:786436,Ismaël Doukouré,Strasbourg,20.0,20.17955808404164,train_out_of_fold,0.1795580840416413
+tm:1020191,Ismaëlo Ganiou,Lens,20.0,35.26774610816977,train_out_of_fold,15.267746108169767
+tm:571271,Ivan Smolčić,Como,3.5,24.595009355012564,held_out_test,21.095009355012564
+tm:948278,Jacobo Ramón,Como,30.0,29.767134361060542,train_out_of_fold,-0.2328656389394581
+tm:970279,Jacques Ekomie,Angers,9.0,9.95221650133846,train_out_of_fold,0.9522165013384605
+tm:371851,Jaka Bijol,Leeds United,20.0,24.78168559735685,train_out_of_fold,4.7816855973568515
+tm:711544,Jake O'Brien,Everton,18.0,35.37053226058317,train_out_of_fold,17.37053226058317
+tm:611793,James Hill,Bournemouth,23.0,32.54924358121224,train_out_of_fold,9.549243581212238
+tm:413220,James Justin,Leeds United,12.0,23.026113988515203,train_out_of_fold,11.026113988515203
+tm:173504,James Tarkowski,Everton,5.0,11.065364187993804,train_out_of_fold,6.065364187993804
+tm:604113,Jamil Siebert,Lecce,4.5,7.3657144684506575,train_out_of_fold,2.8657144684506575
+tm:576314,Jan Paul van Hecke,Brighton,45.0,38.346692048127004,train_out_of_fold,-6.653307951872996
+tm:632349,Jarell Quansah,Leverkusen,45.0,24.847919198786585,train_out_of_fold,-20.152080801213415
+tm:448628,Javi Galán,Osasuna,1.8,1.6005446124110525,train_out_of_fold,-0.19945538758894754
+tm:568158,Javi López,Oviedo,5.0,6.684940728625982,train_out_of_fold,1.6849407286259819
+tm:1076815,Javi Rodríguez,Celta Vigo,18.0,18.115541335701312,held_out_test,0.11554133570131242
+tm:546926,Jay Idzes,Sassuolo,14.0,17.914222954066876,held_out_test,3.914222954066876
+tm:1006411,Jaydee Canvot,Crystal Palace,28.0,29.42892247951266,held_out_test,1.4289224795126607
+tm:605184,Jean-Clair Todibo,West Ham United,22.0,25.637059363373176,held_out_test,3.637059363373176
+tm:182894,Jean-Philippe Gbamin,Metz,2.0,1.8103237884099834,held_out_test,-0.18967621159001657
+tm:919515,Jeanuël Belocian,Wolfsburg,12.0,6.670105324793235,train_out_of_fold,-5.329894675206765
+tm:484547,Jeremie Frimpong,Liverpool,35.0,21.390437039384484,train_out_of_fold,-13.609562960615516
+tm:129674,Jeremy Toljan,Levante,2.0,15.076479151225065,train_out_of_fold,13.076479151225065
+tm:623024,Jesus Vazquez,Valencia,4.0,5.782674218080459,train_out_of_fold,1.7826742180804587
+tm:488626,Jesús Areso,Athletic Club,5.0,4.085531181843062,train_out_of_fold,-0.914468818156938
+tm:413565,Jhon Lucumí,Bologna,22.0,10.244025703805887,train_out_of_fold,-11.755974296194113
+tm:260827,Joachim Andersen,Fulham,20.0,13.65238933798414,train_out_of_fold,-6.34761066201586
+tm:297212,Joe Rodon,Leeds United,18.0,23.139899682415795,train_out_of_fold,5.139899682415795
+tm:504153,Joe Scally,Gladbach,7.0,13.53898084233066,train_out_of_fold,6.538980842330661
+tm:262939,Johan Mojica,Mallorca,1.5,3.1771760366978943,held_out_test,1.6771760366978943
+tm:532937,Johan Vásquez,Genoa,12.0,10.325501006457213,train_out_of_fold,-1.6744989935427874
+tm:661145,Jon Aramburu,Real Sociedad,15.0,12.584591983058438,train_out_of_fold,-2.415408016941562
+tm:1018938,Jon Martin,Real Sociedad,25.0,16.39635113441968,train_out_of_fold,-8.603648865580318
+tm:580560,Jon Pacheco,Alavés,5.0,5.768397713429147,held_out_test,0.7683977134291471
+tm:192169,Jonas Föhrenbach,Heidenheim,1.0,1.476624120460784,train_out_of_fold,0.47662412046078395
+tm:196357,Jonathan Tah,Bayern Munich,28.0,33.1442019123871,held_out_test,5.1442019123871034
+unmatched:jonnycastro:1994:es ESP,Jonny Castro,Alavés,,2.383532649186588,unlabeled_inference,
+tm:192492,Jordan Lefort,Angers,1.0,3.595970384225588,train_out_of_fold,2.595970384225588
+tm:227110,Jordan Torunarigha,Hamburger SV,4.0,3.907876290126562,train_out_of_fold,-0.09212370987343821
+tm:815078,Jordy Makengo,Freiburg,6.0,10.148336749033607,train_out_of_fold,4.148336749033607
+tm:494880,Jorge Cuenca,Fulham,8.0,24.156202632703298,train_out_of_fold,16.156202632703298
+tm:555500,Jorge Herrando,Osasuna,3.5,5.909531178598116,held_out_test,2.409531178598116
+tm:904802,Jorrel Hato,Chelsea,40.0,22.66304047238371,train_out_of_fold,-17.33695952761629
+tm:567129,Josh Doig,Sassuolo,4.5,7.277413196309036,held_out_test,2.777413196309036
+tm:314241,Josh Laurent,Burnley,1.5,6.728675163405288,train_out_of_fold,5.228675163405288
+tm:448258,Josha Vagnoman,Stuttgart,10.0,18.228396907805553,train_out_of_fold,8.228396907805553
+tm:483046,Josip Stanišić,Bayern Munich,40.0,38.39677866145131,held_out_test,-1.6032213385486926
+unmatched:joseluisgaya:1995:es ESP,José Luis Gayà,Valencia,,1.9964646069107674,unlabeled_inference,
+tm:250845,José María Giménez,Atlético Madrid,9.0,4.328771591059936,train_out_of_fold,-4.671228408940064
+tm:182712,João Cancelo,Barcelona,8.0,11.732876520959348,train_out_of_fold,3.7328765209593477
+tm:322517,Joël Schmied,Köln,3.0,2.190919527328207,train_out_of_fold,-0.8090804726717931
+tm:111195,Joël Veltman,Brighton,1.5,5.132451224776978,train_out_of_fold,3.632451224776978
+tm:475959,Joško Gvardiol,Manchester City,70.0,47.1496296938883,train_out_of_fold,-22.8503703061117
+tm:480763,Juan Foyth,Villarreal,8.0,17.13758370310876,train_out_of_fold,9.13758370310876
+tm:121985,Juan Jesus,Napoli,1.5,2.447867855246953,train_out_of_fold,0.9478678552469528
+tm:341227,Juan Miranda,Bologna,15.0,18.68432422473772,train_out_of_fold,3.6843242247377184
+tm:1228231,Juan Rodríguez,Cagliari,10.0,10.890783740099106,train_out_of_fold,0.8907837400991063
+tm:411975,Jules Koundé,Barcelona,60.0,55.56661525505254,train_out_of_fold,-4.43338474494746
+unmatched:julianchabot:1998:de GER,Julian Chabot,Stuttgart,,14.318152670147535,unlabeled_inference,
+tm:1009596,Junior Diaz,Brest,6.0,8.61610680911785,train_out_of_fold,2.6161068091178503
+tm:420243,Jurriën Timber,Arsenal,70.0,78.022085606106,train_out_of_fold,8.022085606106003
+tm:1004301,Jérémy Jacquet,Rennes,55.0,10.957422236328021,train_out_of_fold,-44.04257776367198
+tm:1073748,Kacper Potulski,Mainz 05,18.0,23.459008033493348,train_out_of_fold,5.4590080334933475
+tm:139304,Karol Mets,St Pauli,0.6,0.32728868791230026,train_out_of_fold,-0.2727113120876997
+tm:644401,Keane Lewis-Potter,Brentford,25.0,32.23296482135392,train_out_of_fold,7.232964821353917
+tm:344072,Kelvin Amian,Nantes,2.0,2.1750948414452744,train_out_of_fold,0.17509484144527443
+tm:174196,Kenny Lala,Brest,1.5,0.6979065613684883,held_out_test,-0.8020934386315117
+tm:206746,Kenny Tete,Fulham,8.0,15.154020039894453,held_out_test,7.154020039894453
+tm:413843,Keven Schlotterbeck,Augsburg,6.0,5.921870356887376,train_out_of_fold,-0.07812964311262416
+tm:263236,Kevin Danso,Tottenham Hotspur,20.0,22.21759400560423,train_out_of_fold,2.21759400560423
+tm:335209,Kevin Diks,Gladbach,5.0,5.98179033213826,train_out_of_fold,0.9817903321382602
+unmatched:kialonda:1997:ao ANG,Kialonda,Lecce,,4.09290751705826,unlabeled_inference,
+tm:95810,Kieran Trippier,Newcastle United,1.5,6.717258126749354,train_out_of_fold,5.217258126749354
+tm:766583,Kike Salas,Sevilla,14.0,9.828753509024065,held_out_test,-4.1712464909759355
+tm:76467,Kiko Femenía,Getafe,0.7,0.5545894873104066,train_out_of_fold,-0.14541051268959337
+unmatched:kimminjae:1996:kr KOR,Kim Min-jae,Bayern Munich,,27.844192401976173,unlabeled_inference,
+tm:481513,Koffi Kouao,Metz,2.5,3.6603917318428874,held_out_test,1.1603917318428874
+tm:1113451,Kojo Peprah Oppong,Nice,10.0,11.947523991680178,train_out_of_fold,1.9475239916801783
+tm:490384,Koni De Winter,Milan,23.0,27.85658592926153,train_out_of_fold,4.856585929261531
+tm:223967,Konrad Laimer,Bayern Munich,32.0,33.22961067040853,train_out_of_fold,1.2296106704085332
+tm:669380,Konstantinos Koulierakis,Wolfsburg,25.0,11.723476886445841,train_out_of_fold,-13.276523113554159
+tm:415912,Konstantinos Mavropanos,West Ham United,18.0,23.388246402065967,train_out_of_fold,5.388246402065967
+tm:328658,Kristoffer Ajer,Brentford,18.0,19.08041856880069,train_out_of_fold,1.0804185688006918
+tm:623773,Kristoffer Lund,Köln,4.0,9.649840013911012,train_out_of_fold,5.649840013911012
+tm:95424,Kyle Walker,Burnley,1.5,3.156068088477991,held_out_test,1.656068088477991
+tm:341051,Kyle Walker-Peters,West Ham United,12.0,17.054369558037433,held_out_test,5.054369558037433
+tm:345911,Ladislav Krejčí,Wolves,22.0,14.621189650749573,train_out_of_fold,-7.378810349250427
+tm:796865,Lamine Sy,Auxerre,2.5,7.652328579517314,train_out_of_fold,5.152328579517314
+tm:625202,Lautaro Valenti,Parma,2.0,7.298821518373293,train_out_of_fold,5.298821518373293
+tm:102423,Leandro Cabrera,Espanyol,0.9,3.3604457328786905,train_out_of_fold,2.4604457328786906
+tm:923831,Leny Yoro,Manchester Utd,50.0,33.32590746166856,held_out_test,-16.674092538331443
+unmatched:leoskiriostigard:1999:no NOR,Leo Skiri Østigård,Genoa,,11.546717016828165,unlabeled_inference,
+tm:575998,Leonardo Balerdi,Marseille,18.0,17.340591960292166,train_out_of_fold,-0.6594080397078343
+tm:597432,Leopold Querfeld,Union Berlin,20.0,16.48638784495166,held_out_test,-3.513612155048339
+tm:148153,Lewis Dunk,Brighton,3.5,6.633940118560831,train_out_of_fold,3.1339401185608313
+tm:670858,Lewis Hall,Newcastle United,40.0,30.683431730476943,train_out_of_fold,-9.316568269523057
+tm:485960,Lilian Brassier,Rennes,12.0,18.51456265425692,train_out_of_fold,6.51456265425692
+tm:480762,Lisandro Martínez,Manchester Utd,40.0,22.57671879835575,held_out_test,-17.42328120164425
+tm:480116,Lloyd Kelly,Juventus,23.0,21.140611895385604,held_out_test,-1.8593881046143963
+tm:711969,Lorenz Assignon,Stuttgart,9.0,17.08060980717092,train_out_of_fold,8.08060980717092
+tm:730581,Loïc Bade,Leverkusen,20.0,15.496018962249213,train_out_of_fold,-4.503981037750787
+tm:122840,Loïc Nego,Le Havre,0.5,0.22508448864139613,train_out_of_fold,-0.27491551135860387
+tm:346567,Luca Pellegrini,Lazio,4.5,4.916423061262923,train_out_of_fold,0.4164230612629227
+tm:346561,Luca Ranieri,Fiorentina,6.0,6.624417575202759,held_out_test,0.6244175752027594
+tm:349884,Lucas Ahijado,Oviedo,0.6,0.7596767121339562,held_out_test,0.15967671213395618
+tm:872171,Lucas Beraldo,Paris Saint-Germain,22.0,39.91362012709608,train_out_of_fold,17.91362012709608
+tm:126664,Lucas Digne,Aston Villa,6.0,8.888781936858607,train_out_of_fold,2.8887819368586065
+tm:281963,Lucas Hernández,Paris Saint-Germain,18.0,21.73171175534755,held_out_test,3.7317117553475505
+tm:926978,Lucas Høgsberg,Strasbourg,18.0,20.62053540196718,train_out_of_fold,2.6205354019671816
+tm:892160,Luka Vušković,Hamburger SV,60.0,29.476475892951978,train_out_of_fold,-30.523524107048022
+tm:93604,Lukas Kübler,Freiburg,1.5,1.9206788311252567,held_out_test,0.4206788311252567
+tm:787151,Lukas Ullrich,Gladbach,6.0,6.615636269656881,train_out_of_fold,0.6156362696568811
+tm:183288,Luke Shaw,Manchester Utd,8.0,11.13174795958923,train_out_of_fold,3.13174795958923
+tm:420210,Lutsharel Geertruida,Sunderland,20.0,25.76582332494058,train_out_of_fold,5.76582332494058
+tm:412829,Léo Pétrot,Elche,1.5,3.3145037673763538,train_out_of_fold,1.8145037673763538
+tm:344596,Malang Sarr,Lens,20.0,31.243374617763795,train_out_of_fold,11.243374617763795
+tm:521964,Malick Thiaw,Newcastle United,45.0,32.38441037843207,train_out_of_fold,-12.615589621567928
+tm:620322,Malo Gusto,Chelsea,35.0,33.07621652099287,train_out_of_fold,-1.9237834790071275
+tm:910905,Mamadou Sarr,Strasbourg,22.0,16.75110574691443,train_out_of_fold,-5.24889425308557
+tm:618809,Manu Sánchez,Levante,6.0,10.989207699926023,train_out_of_fold,4.989207699926023
+tm:284730,Manuel Akanji,Inter,17.0,34.04669784124516,train_out_of_fold,17.046697841245162
+tm:331401,Manuel Lazzari,Lazio,2.0,0.5297091006123987,train_out_of_fold,-1.4702908993876012
+tm:99922,Marc Bartra,Real Betis,0.9,1.9841336895821704,train_out_of_fold,1.0841336895821705
+tm:284857,Marc Cucurella,Chelsea,50.0,25.269978191477403,train_out_of_fold,-24.730021808522597
+tm:392757,Marc Guéhi,Crystal Palace,70.0,29.51511572305683,train_out_of_fold,-40.48488427694317
+tm:844637,Marc Pubill,Atlético Madrid,35.0,24.981942719412146,train_out_of_fold,-10.018057280587854
+tm:160938,Marc-Oliver Kempf,Como,3.5,10.738624430221265,train_out_of_fold,7.238624430221265
+tm:156990,Marco Friedl,Werder Bremen,10.0,5.2984074741789655,held_out_test,-4.7015925258210345
+tm:112515,Marcos Alonso,Celta Vigo,1.2,2.2422010323897874,train_out_of_fold,1.0422010323897875
+tm:282411,Marcos Llorente,Atlético Madrid,20.0,6.77818386523558,held_out_test,-13.22181613476442
+tm:469781,Marcos Senesi,Bournemouth,25.0,25.987809166236843,train_out_of_fold,0.9878091662368433
+tm:439022,Marcão,Sevilla,2.5,0.39291131156117765,train_out_of_fold,-2.1070886884388225
+tm:1159864,Mariano Troilo,Parma,10.0,7.0598354735938535,train_out_of_fold,-2.9401645264061465
+tm:282144,Marin Pongračić,Fiorentina,6.5,5.658384128288632,train_out_of_fold,-0.841615871711368
+tm:618341,Mario Gila,Lazio,30.0,15.979283687008856,train_out_of_fold,-14.020716312991144
+tm:281769,Mario Hermoso,Roma,7.0,4.393818896245311,train_out_of_fold,-2.6061811037546887
+tm:429259,Mark McKenzie,Toulouse,7.0,11.110878741388177,train_out_of_fold,4.110878741388177
+tm:117478,Marnon Busch,Heidenheim,1.0,1.2975644543217277,held_out_test,0.29756445432172773
+tm:181767,Marquinhos,Paris Saint-Germain,28.0,4.929063043562456,train_out_of_fold,-23.070936956437542
+tm:277384,Martin Valjent,Mallorca,3.0,6.133873184805551,train_out_of_fold,3.1338731848055508
+tm:652054,Martin Vitík,Bologna,13.0,14.923330856037731,held_out_test,1.9233308560377314
+tm:830890,Marvin Senaya,Auxerre,3.0,6.7705421347093555,train_out_of_fold,3.7705421347093555
+tm:601883,Matheus Nunes,Manchester City,50.0,47.73250024380942,held_out_test,-2.267499756190581
+tm:376514,Mathías Olivera,Napoli,15.0,27.74372485591667,held_out_test,12.743724855916671
+tm:1144700,Matias Moreno,Levante,6.0,16.82853480757169,train_out_of_fold,10.828534807571689
+tm:415381,Mats Wieffer,Brighton,25.0,27.9734813844285,train_out_of_fold,2.9734813844284993
+tm:160986,Matteo Bianchetti,Cremonese,0.8,1.1673978978900712,train_out_of_fold,0.36739789789007116
+tm:323167,Matteo Gabbia,Milan,17.0,23.978472155330255,held_out_test,6.978472155330255
+tm:616631,Matteo Ruggeri,Atlético Madrid,28.0,16.548384609150254,train_out_of_fold,-11.451615390849746
+tm:124502,Matthias Ginter,Freiburg,5.0,4.237739788898422,held_out_test,-0.7622602111015784
+tm:326031,Matthijs de Ligt,Manchester Utd,30.0,20.84739448039649,train_out_of_fold,-9.152605519603512
+tm:425334,Matty Cash,Aston Villa,22.0,32.38058402816662,train_out_of_fold,10.380584028166624
+unmatched:maxkilman:1997:eng ENG,Max Kilman,West Ham United,,14.304527350153872,unlabeled_inference,
+tm:434224,Maxence Lacroix,Crystal Palace,50.0,31.671202562484993,train_out_of_fold,-18.328797437515007
+tm:429915,Maxim De Cuyper,Brighton,22.0,27.78571154360059,held_out_test,5.785711543600591
+tm:156618,Maxime Colin,Metz,0.25,0.0,train_out_of_fold,-0.25
+tm:842341,Maxime Estève,Burnley,28.0,21.246801896328723,train_out_of_fold,-6.753198103671277
+tm:282660,Maximilian Mittelstädt,Stuttgart,18.0,12.176662711301939,train_out_of_fold,-5.823337288698061
+tm:532775,Melvin Bard,Nice,10.0,7.213793574985405,train_out_of_fold,-2.786206425014595
+unmatched:michaelamirmurillo:1996:pa PAN,Michael Amir Murillo,Marseille,,6.967046282307307,unlabeled_inference,
+tm:823486,Michael Kayode,Brentford,40.0,35.45651508833653,train_out_of_fold,-4.5434849116634695
+tm:118534,Michael Keane,Everton,3.0,12.766076340596907,train_out_of_fold,9.766076340596907
+tm:557459,Micky van de Ven,Tottenham Hotspur,50.0,34.695002307742776,train_out_of_fold,-15.304997692257224
+tm:730861,Milos Kerkez,Liverpool,35.0,33.43206027998054,train_out_of_fold,-1.56793972001946
+tm:563963,Mohammed Salisu,Monaco,10.0,2.6343765835321986,held_out_test,-7.365623416467802
+tm:496706,Montassar Talbi,Lorient,8.0,11.00844357294205,train_out_of_fold,3.008443572942049
+tm:673492,Morato,Nottingham Forest,14.0,25.546222449736586,held_out_test,11.546222449736586
+tm:460245,Moritz Jenz,Wolfsburg,5.0,4.022323479727711,train_out_of_fold,-0.977676520272289
+tm:291200,Moussa Niakhate,Lyon,15.0,8.809712415943915,train_out_of_fold,-6.190287584056085
+tm:649026,Moustapha Mbow,Paris FC,9.0,10.939873304879912,train_out_of_fold,1.939873304879912
+tm:1005649,Murillo,Nottingham Forest,50.0,29.053118826064285,train_out_of_fold,-20.946881173935715
+tm:216870,Nacho Vidal,Oviedo,1.2,1.3919936188048614,train_out_of_fold,0.19199361880486143
+tm:392966,Nadir Zortea,Bologna,7.0,8.944860493655932,train_out_of_fold,1.9448604936559324
+tm:424042,Nahuel Molina,Atlético Madrid,15.0,13.855171947398121,held_out_test,-1.1448280526018788
+tm:533568,Nahuel Tenaglia,Alavés,3.0,4.753769268385532,train_out_of_fold,1.7537692683855317
+tm:735568,Natan,Real Betis,25.0,22.858681204533536,held_out_test,-2.1413187954664643
+tm:469050,Nathan Collins,Brentford,30.0,35.22124894110308,train_out_of_fold,5.221248941103077
+tm:548254,Nathan Ngoy,Lille,25.0,24.745336312119946,train_out_of_fold,-0.2546636878800541
+tm:361914,Nayef Aguerd,Marseille,15.0,6.37589402307487,train_out_of_fold,-8.62410597692513
+tm:503680,Neco Williams,Nottingham Forest,28.0,36.774946711632566,held_out_test,8.774946711632566
+tm:74294,Nemanja Gudelj,Sevilla,2.0,1.05492549139784,held_out_test,-0.9450745086021599
+tm:955281,Nhoa Sangui,Paris FC,10.0,16.290386181985607,held_out_test,6.290386181985607
+tm:192635,Nico Elvedi,Gladbach,8.0,5.831112838493112,train_out_of_fold,-2.1688871615068877
+tm:743413,Nico O’Reilly,Manchester City,70.0,68.6141166677659,train_out_of_fold,-1.3858833322341013
+tm:388198,Nico Schlotterbeck,Dortmund,55.0,34.542060036678116,held_out_test,-20.457939963321884
+tm:485965,Nicolas Cozza,Nantes,2.5,5.493414009747508,train_out_of_fold,2.993414009747508
+tm:649672,Nicolás Capaldo,Hamburger SV,8.0,6.591843257309218,held_out_test,-1.4081567426907817
+tm:131225,Nicolás Tagliafico,Lyon,4.0,1.1300989544303057,train_out_of_fold,-2.8699010455696943
+tm:860992,Nicolás Valentini,Hellas Verona,3.0,7.251626184098942,train_out_of_fold,4.251626184098942
+tm:632831,Nicolò Bertola,Udinese,7.0,14.443731076519953,train_out_of_fold,7.443731076519953
+tm:708072,Nicolò Savona,Nottingham Forest,15.0,22.93467480294416,train_out_of_fold,7.9346748029441585
+tm:413507,Nikola Milenković,Nottingham Forest,28.0,27.018797851750083,train_out_of_fold,-0.9812021482499169
+tm:684315,Nnamdi Collins,Eintracht Frankfurt,20.0,15.772025700817426,train_out_of_fold,-4.2279742991825735
+tm:923945,Noahkai Banks,Augsburg,20.0,16.526783146598795,train_out_of_fold,-3.4732168534012047
+tm:1034853,Nobel Mendy,Rayo Vallecano,7.5,16.2465590207628,train_out_of_fold,8.746559020762799
+tm:348026,Nordi Mukiele,Sunderland,16.0,24.92570771896743,held_out_test,8.92570771896743
+tm:340456,Noussair Mazraoui,Manchester Utd,18.0,33.847964968445034,train_out_of_fold,15.847964968445034
+tm:616341,Nuno Mendes,Paris Saint-Germain,80.0,31.4474127642527,train_out_of_fold,-48.552587235747296
+tm:535955,Nuno Tavares,Lazio,12.0,5.797945097150721,train_out_of_fold,-6.202054902849279
+unmatched:obitendicka:1999:ci CIV,Obite N'Dicka,Roma,,27.34731986952775,unlabeled_inference,
+tm:644771,Odilon Kossounou,Atalanta,15.0,10.554209237457957,held_out_test,-4.4457907625420425
+tm:236490,Ola Aina,Nottingham Forest,18.0,14.606833176254051,train_out_of_fold,-3.3931668237459487
+unmatched:olivernielsen:2003:dk DEN,Oliver Nielsen,Lazio,,17.678379625356445,unlabeled_inference,
+tm:621802,Olivier Deman,Werder Bremen,3.5,4.945922162460415,train_out_of_fold,1.4459221624604153
+tm:353032,Omar Alderete,Sunderland,13.0,21.007604669570625,held_out_test,8.007604669570625
+tm:822331,Omar El Hilali,Espanyol,15.0,16.433157913855585,train_out_of_fold,1.4331579138555846
+tm:388294,Omar Traoré,Heidenheim,2.0,2.7473786070656674,train_out_of_fold,0.7473786070656674
+unmatched:otavioataide:2002:br BRA,Otavio Ataide,Paris FC,,14.906338737910465,unlabeled_inference,
+tm:463665,Oumar Solet,Udinese,23.0,10.50099726953072,train_out_of_fold,-12.49900273046928
+tm:804711,Ousmane Camara,Angers,8.0,12.583714284399885,train_out_of_fold,4.5837142843998855
+tm:361260,Ozan Kabak,Hoffenheim,15.0,28.20276654424169,train_out_of_fold,13.20276654424169
+tm:251876,Pablo Maffeo,Mallorca,3.0,4.1371291200897105,held_out_test,1.1371291200897105
+tm:410708,Pascal Struijk,Leeds United,22.0,30.964876542745625,train_out_of_fold,8.964876542745625
+tm:133731,Patrick Mainka,Heidenheim,2.5,4.381398705539993,train_out_of_fold,1.8813987055399934
+tm:962110,Pau Cubarsí,Barcelona,80.0,67.70496956611564,train_out_of_fold,-12.295030433884364
+tm:1061336,Pau Navarro,Villarreal,15.0,22.270821882686143,train_out_of_fold,7.270821882686143
+tm:399776,Pau Torres,Aston Villa,20.0,22.687770144816504,train_out_of_fold,2.687770144816504
+tm:203043,Pedro Bigas,Elche,0.3,2.093875060578309,train_out_of_fold,1.7938750605783091
+tm:553875,Pedro Porro,Tottenham Hotspur,35.0,29.39554452822638,train_out_of_fold,-5.604455471773619
+tm:596122,Pep Chavarría,Rayo Vallecano,10.0,6.430272104827094,train_out_of_fold,-3.569727895172906
+tm:225657,Philipp Lienhart,Freiburg,10.0,3.354171205053062,train_out_of_fold,-6.645828794946938
+tm:388409,Philipp Sander,Gladbach,4.0,5.606722767721373,train_out_of_fold,1.6067227677213731
+tm:335993,Philipp Treu,Freiburg,15.0,12.490975055969953,train_out_of_fold,-2.509024944030047
+tm:659813,Piero Hincapié,Arsenal,50.0,53.97906282786617,train_out_of_fold,3.979062827866173
+tm:585949,Pierre Kalulu,Juventus,32.0,31.938538978546415,held_out_test,-0.06146102145358512
+tm:746712,Pietro Comuzzo,Fiorentina,18.0,8.227982046868421,train_out_of_fold,-9.772017953131579
+tm:557613,Quentin Merlin,Rennes,15.0,24.620056693174,held_out_test,9.620056693174
+tm:514285,Quilindschy Hartman,Burnley,16.0,18.710456124300947,train_out_of_fold,2.710456124300947
+tm:662261,Rafa Marín,Villarreal,12.0,26.595220458132438,held_out_test,14.595220458132438
+unmatched:rahimbonkano:2002:ne NIG,Rahim Bonkano,Oviedo,,4.398448883186181,unlabeled_inference,
+tm:436064,Ramon Hendriks,Stuttgart,25.0,18.107926383638503,train_out_of_fold,-6.892073616361497
+tm:284732,Ramy Bensebaini,Dortmund,7.0,7.477511654739966,train_out_of_fold,0.47751165473996604
+unmatched:rasmuskristensen:1997:dk DEN,Rasmus Kristensen,Eintracht Frankfurt,,3.2121144359865967,unlabeled_inference,
+tm:283227,Rasmus Nicolaisen,Toulouse,5.0,7.770790387358374,train_out_of_fold,2.7707903873583737
+tm:640556,Rav van den Berg,Köln,7.0,7.393427107029996,train_out_of_fold,0.3934271070299964
+tm:578391,Rayan Aït-Nouri,Manchester City,40.0,21.570787964942575,train_out_of_fold,-18.429212035057425
+tm:935245,Raúl Asencio,Real Madrid,20.0,36.072164387688744,train_out_of_fold,16.072164387688744
+tm:472423,Reece James,Chelsea,60.0,31.88954071608165,train_out_of_fold,-28.11045928391835
+tm:240692,Reinildo Mandava,Sunderland,4.0,7.633611557860734,train_out_of_fold,3.6336115578607338
+tm:805714,Renato Veiga,Villarreal,25.0,26.112832239477143,train_out_of_fold,1.112832239477143
+tm:86784,Ricardo Rodríguez,Real Betis,1.4,5.747831526899088,train_out_of_fold,4.347831526899087
+tm:502821,Riccardo Calafiori,Arsenal,55.0,51.65520631383688,train_out_of_fold,-3.344793686163122
+tm:339556,Rico Henry,Brentford,13.0,18.2488286163928,held_out_test,5.2488286163927995
+tm:327251,Ridle Baku,RB Leipzig,12.0,23.08576084240362,train_out_of_fold,11.08576084240362
+tm:159088,Robert Andrich,Leverkusen,6.0,7.323737208320127,train_out_of_fold,1.3237372083201269
+tm:273132,Robin Gosens,Fiorentina,4.0,2.1187706333962026,train_out_of_fold,-1.8812293666037974
+tm:620217,Robin Hranáč,Hoffenheim,10.0,29.315581345102537,train_out_of_fold,19.315581345102537
+tm:328784,Robin Koch,Eintracht Frankfurt,10.0,4.956960112232465,train_out_of_fold,-5.043039887767535
+tm:351809,Robin Le Normand,Atlético Madrid,20.0,11.183266167370846,train_out_of_fold,-8.816733832629154
+tm:318523,Romain Perraud,Lille,7.0,17.002678711085892,train_out_of_fold,10.002678711085892
+tm:480267,Ronald Araújo,Barcelona,20.0,32.29835414977089,train_out_of_fold,12.298354149770887
+tm:392775,Ryan Sessegnon,Fulham,22.0,27.57110683319817,train_out_of_fold,5.571106833198169
+tm:258004,Rúben Dias,Manchester City,55.0,27.44044656353656,train_out_of_fold,-27.55955343646344
+tm:1111777,Sadibou Sané,Metz,7.0,13.255555739033719,train_out_of_fold,6.255555739033719
+tm:951579,Sael Kumbedi,Wolfsburg,12.0,10.398467470844258,held_out_test,-1.601532529155742
+tm:433984,Sam Beukema,Napoli,22.0,24.432985219055045,train_out_of_fold,2.4329852190550447
+tm:668167,Samir Chergui,Paris FC,3.0,5.766180106353701,train_out_of_fold,2.7661801063537013
+tm:655217,Samson Baidoo,Lens,25.0,35.00245593582034,train_out_of_fold,10.002455935820343
+tm:438001,Santiago Bueno,Wolves,10.0,25.94887204338552,train_out_of_fold,15.94887204338552
+tm:953901,Santiago Mouriño,Villarreal,20.0,26.206863978822522,train_out_of_fold,6.206863978822522
+tm:588426,Saúl Coco,Torino,7.5,9.896988284712084,train_out_of_fold,2.3969882847120836
+tm:94005,Sead Kolašinac,Atalanta,4.0,1.4507344358434853,train_out_of_fold,-2.5492655641565145
+tm:592387,Sebastian Sebulonsen,Köln,5.5,8.732413409963996,train_out_of_fold,3.2324134099639963
+tm:345458,Sebastian Walukiewicz,Sassuolo,5.0,12.237376440842604,train_out_of_fold,7.2373764408426045
+tm:278531,Sebastiano Luperto,Cagliari,4.0,3.5268234415600053,train_out_of_fold,-0.47317655843999473
+tm:541231,Sepp van den Berg,Brentford,32.0,34.175356974449095,train_out_of_fold,2.1753569744490946
+tm:678406,Sergi Cardona,Villarreal,9.0,26.92981914306337,train_out_of_fold,17.92981914306337
+tm:366930,Sergio Gómez,Real Sociedad,15.0,12.968378991796527,train_out_of_fold,-2.031621008203473
+tm:358003,Simone Canestrelli,Pisa,4.5,11.79159309005136,train_out_of_fold,7.291593090051361
+tm:702441,Sinaly Diomande,Auxerre,6.0,8.178217829440753,train_out_of_fold,2.1782178294407526
+tm:659513,Soumaïla Coulibaly,Brest,6.0,8.03645860755223,train_out_of_fold,2.0364586075522304
+tm:82350,Stefan Bell,Mainz 05,0.6,0.427789480903958,train_out_of_fold,-0.17221051909604196
+tm:223974,Stefan Posch,Mainz 05,6.0,8.017033147601015,held_out_test,2.0170331476010155
+tm:574671,Strahinja Pavlović,Milan,40.0,26.813803629610288,train_out_of_fold,-13.186196370389712
+tm:361093,Sven Botman,Newcastle United,35.0,28.922299732612355,train_out_of_fold,-6.077700267387645
+tm:679423,Tarik Muharemovic,Sassuolo,25.0,12.41090936396571,train_out_of_fold,-12.58909063603429
+tm:991054,Terry Yegbe,Metz,3.0,6.0527302287749025,held_out_test,3.0527302287749025
+tm:340177,Thibault De Smet,Paris FC,1.8,3.3452503639357194,train_out_of_fold,1.5452503639357194
+tm:367466,Thierry Correia,Valencia,2.5,4.376861735010255,train_out_of_fold,1.8768617350102552
+tm:228948,Thilo Kehrer,Monaco,12.0,11.501449719957202,train_out_of_fold,-0.49855028004279767
+tm:698259,Thomas Kristensen,Udinese,12.0,14.699614640362935,train_out_of_fold,2.6996146403629346
+tm:100986,Thomas Meunier,Lille,1.5,1.9576187648424763,train_out_of_fold,0.4576187648424763
+tm:1112449,Tiago Gabriel,Lecce,15.0,22.56895868711693,train_out_of_fold,7.568958687116929
+tm:337092,Tim Siersleben,Heidenheim,1.8,2.8702841786425664,train_out_of_fold,1.0702841786425663
+tm:262226,Timothy Castagne,Fulham,8.0,12.306377574543447,held_out_test,4.306377574543447
+tm:822959,Tom Bischof,Bayern Munich,40.0,46.60498702718945,train_out_of_fold,6.604987027189452
+tm:610795,Tomoya Ando,St Pauli,3.0,3.750813188536307,held_out_test,0.750813188536307
+tm:464469,Torbjørn Heggem,Bologna,13.0,7.917038486856439,held_out_test,-5.082961513143561
+unmatched:totigomes:1999:pt POR,Toti Gomes,Wolves,,15.715538179031514,unlabeled_inference,
+tm:515544,Trai Hume,Sunderland,22.0,39.10140085410493,train_out_of_fold,17.10140085410493
+tm:314353,Trent Alexander-Arnold,Real Madrid,60.0,19.171424342776152,train_out_of_fold,-40.82857565722385
+tm:346314,Trevoh Chalobah,Chelsea,40.0,27.209795892250618,train_out_of_fold,-12.790204107749382
+tm:1241207,Tylel Tati,Nantes,25.0,13.867145474406266,train_out_of_fold,-11.132854525593734
+tm:253677,Tyrone Mings,Aston Villa,3.0,4.35566167753231,train_out_of_fold,1.3556616775323098
+tm:192616,Ulisses Garcia,Sassuolo,3.0,1.1534704294568063,train_out_of_fold,-1.8465295705431937
+tm:255495,Unai Elgezabal,Levante,0.5,0.0,train_out_of_fold,-0.5
+tm:338285,Unai Núñez,Hellas Verona,3.5,1.3391463659654528,train_out_of_fold,-2.160853634034547
+tm:441170,Valentin Rosier,Osasuna,3.0,4.780479077566085,train_out_of_fold,1.7804790775660848
+unmatched:valentinolivramento:2002:eng ENG,Valentino Livramento,Newcastle United,,22.155591148768966,unlabeled_inference,
+tm:985383,Valentín Gómez,Real Betis,12.0,21.060374355252222,train_out_of_fold,9.060374355252222
+tm:184573,Victor Lindelöf,Aston Villa,5.0,9.74064510914356,train_out_of_fold,4.740645109143561
+tm:422951,Victor Nelsson,Hellas Verona,6.0,12.466765348965094,held_out_test,6.466765348965094
+tm:591957,Victor Parada,Alavés,4.0,11.858135912673296,train_out_of_fold,7.858135912673296
+tm:139208,Virgil van Dijk,Liverpool,15.0,16.6743903914646,held_out_test,1.6743903914645983
+tm:404842,Vitaliy Mykolenko,Everton,25.0,25.846483033146008,train_out_of_fold,0.8464830331460078
+tm:1005575,Vitor Reis,Girona,30.0,16.86585121550458,train_out_of_fold,-13.13414878449542
+tm:157672,Vladimír Coufal,Hoffenheim,2.5,8.588138175960081,train_out_of_fold,6.088138175960081
+tm:495625,Víctor Chust,Elche,3.5,7.153531267845254,train_out_of_fold,3.6535312678452536
+tm:193004,Waldemar Anton,Dortmund,18.0,23.472766082454854,train_out_of_fold,5.472766082454854
+tm:711996,Warmed Omari,Hamburger SV,4.0,5.43654794798415,held_out_test,1.4365479479841499
+tm:810092,Warren Zaïre-Emery,Paris Saint-Germain,80.0,58.88323192651281,held_out_test,-21.116768073487187
+tm:475411,Wesley Fofana,Chelsea,28.0,31.019179315511817,train_out_of_fold,3.019179315511817
+tm:93740,Willi Orban,RB Leipzig,5.0,5.9053222968322405,held_out_test,0.9053222968322405
+tm:495666,William Saliba,Arsenal,100.0,55.867977117975514,train_out_of_fold,-44.132022882024486
+tm:661171,Willian Pacho,Paris Saint-Germain,80.0,27.40749942228461,train_out_of_fold,-52.59250057771539
+tm:292808,Wout Faes,Monaco,10.0,9.215857197074858,train_out_of_fold,-0.7841428029251425
+tm:592975,Woyo Coulibaly,Sassuolo,2.0,8.963433404176204,train_out_of_fold,6.963433404176204
+tm:691841,Yanis Zouaoui,Le Havre,2.5,3.978145365409659,train_out_of_fold,1.478145365409659
+unmatched:yannaurelbisseck:2000:de GER,Yann Aurel Bisseck,Inter,,40.97413495547232,unlabeled_inference,
+tm:289446,Yerry Mina,Cagliari,2.5,3.3342741931060473,held_out_test,0.8342741931060473
+tm:716276,Yerson Mosquera,Wolves,12.0,27.540544738101918,train_out_of_fold,15.540544738101918
+tm:939374,Yoel Lago,Celta Vigo,4.0,8.229781325411155,train_out_of_fold,4.229781325411155
+unmatched:yousseflekhedim:2005:es ESP,Youssef Lekhedim,Alavés,,13.807032443441015,unlabeled_inference,
+tm:405385,Yukinari Sugawara,Werder Bremen,5.5,6.976793259983044,train_out_of_fold,1.4767932599830438
+tm:61812,Yuri Berchiche,Athletic Club,1.0,3.494423463434876,held_out_test,2.494423463434876
+tm:741142,Zaid Romero,Getafe,2.5,19.00628171569248,train_out_of_fold,16.50628171569248
+unmatched:zepedrofigueiredo:1997:pt POR,Zé Pedro Figueiredo,Cagliari,,3.1698695752289785,unlabeled_inference,
+tm:741257,Álex Jiménez,Bournemouth,22.0,34.3132106036723,train_out_of_fold,12.313210603672303
+tm:193098,Álex Moreno,Girona,3.0,1.2410990638300377,train_out_of_fold,-1.7589009361699623
+tm:709957,Álex Valle,Como,12.0,23.31807054309937,held_out_test,11.31807054309937
+tm:811778,Álvaro Carreras,Real Madrid,50.0,60.98937603647068,train_out_of_fold,10.98937603647068
+tm:626953,Álvaro Núñez,Elche,4.0,6.342751573624314,train_out_of_fold,2.342751573624314
+tm:401530,Éder Militão,Real Madrid,20.0,15.419853883124798,held_out_test,-4.580146116875202
+tm:250426,Adam Armstrong,Wolves,6.0,13.571687296108466,held_out_test,7.5716872961084665
+tm:267160,Adam Buksa,Udinese,3.5,2.016142294437101,held_out_test,-1.4838577055628992
+tm:1061122,Adrián Liso,Getafe,3.0,14.668668681316243,train_out_of_fold,11.668668681316243
+tm:607034,Akor Adams,Sevilla,15.0,12.191051688774358,held_out_test,-2.8089483112256417
+unmatched:albertgumundsson:1997:is ISL,Albert Guðmundsson,Fiorentina,,5.041072036401613,unlabeled_inference,
+tm:238407,Alexander Sørloth,Atlético Madrid,18.0,23.115356406142965,train_out_of_fold,5.115356406142965
+unmatched:alexandrealemao:1998:br BRA,Alexandre Alemão,Rayo Vallecano,,5.768708603657189,unlabeled_inference,
+tm:40433,Alexis Sánchez,Sevilla,1.2,2.386294594943425,train_out_of_fold,1.1862945949434252
+tm:749552,Alieu Fadera,Sassuolo,4.5,10.121721864055647,train_out_of_fold,5.621721864055647
+tm:748382,Amin Sarr,Hellas Verona,2.4,3.994414001304507,train_out_of_fold,1.5944140013045072
+tm:418659,Amine Gouiri,Marseille,28.0,21.695090216828,train_out_of_fold,-6.3049097831720005
+tm:523318,Anastasios Douvikas,Como,25.0,35.326757567793464,train_out_of_fold,10.326757567793464
+tm:315865,Andrea Pinamonti,Sassuolo,15.0,17.96948281722198,train_out_of_fold,2.96948281722198
+tm:704155,Andreas Hountondji,St Pauli,3.0,4.161905575357996,held_out_test,1.1619055753579959
+tm:583699,Andrej Ilic,Union Berlin,9.0,14.181368268425574,train_out_of_fold,5.181368268425574
+tm:198008,André Silva,Elche,3.0,5.198479001486789,train_out_of_fold,2.198479001486789
+tm:827734,Ange-Yoan Bonny,Inter,35.0,35.433669569842785,train_out_of_fold,0.4336695698427846
+tm:46413,Ante Budimir,Osasuna,2.8,5.347959716101933,held_out_test,2.547959716101933
+tm:583189,Anthony Elanga,Newcastle United,32.0,24.072531887881492,train_out_of_fold,-7.9274681121185075
+tm:503733,Anthony Gordon,Newcastle United,65.0,34.06088705838808,train_out_of_fold,-30.939112941611917
+tm:125781,Antoine Griezmann,Atlético Madrid,8.0,19.27663261431906,train_out_of_fold,11.276632614319059
+tm:894914,Antonio Nusa,RB Leipzig,32.0,39.71976146224639,train_out_of_fold,7.719761462246389
+tm:234523,Antonio Sanabria,Cremonese,1.8,1.6462482525538449,train_out_of_fold,-0.15375174744615516
+tm:579930,Armand Lauriente,Sassuolo,19.0,22.089684646156133,train_out_of_fold,3.089684646156133
+tm:585959,Arnaud Kalimuendo,Eintracht Frankfurt,25.0,8.880301323077681,train_out_of_fold,-16.11969867692232
+tm:246968,Ayoze Pérez,Villarreal,5.0,7.550391012854227,held_out_test,2.5503910128542273
+tm:822458,Bamba Dieng,Lorient,15.0,24.63720159547701,train_out_of_fold,9.63720159547701
+tm:627442,Benjamin Šeško,Manchester Utd,75.0,35.27562628435273,train_out_of_fold,-39.72437371564727
+tm:595809,Beto,Everton,18.0,31.951387144191433,train_out_of_fold,13.951387144191433
+tm:278359,Borja Iglesias,Celta Vigo,2.8,3.6026166209282517,train_out_of_fold,0.8026166209282519
+tm:298976,Borja Mayoral,Getafe,6.0,3.424458223981621,held_out_test,-2.575541776018379
+tm:626913,Boulaye Dia,Lazio,5.0,6.780421251268385,train_out_of_fold,1.7804212512683852
+tm:708265,Bradley Barcola,Paris Saint-Germain,70.0,57.34940498629971,train_out_of_fold,-12.65059501370029
+tm:237662,Breel Embolo,Rennes,15.0,14.113303239777222,train_out_of_fold,-0.8866967602227778
+tm:473169,Brian Brobbey,Sunderland,30.0,35.40600018467306,held_out_test,5.406000184673061
+tm:713644,Bryan Zaragoza,Celta Vigo,8.0,13.024956144679159,held_out_test,5.024956144679159
+tm:187097,Budu Zivzivadze,Heidenheim,1.2,1.4661191750357234,held_out_test,0.26611917503572347
+tm:433177,Bukayo Saka,Arsenal,110.0,92.88580372622907,train_out_of_fold,-17.11419627377093
+tm:199953,Caleb Ekuban,Genoa,1.2,1.7669101344125935,train_out_of_fold,0.5669101344125935
+tm:123682,Callum Wilson,West Ham United,4.0,9.65974060362095,train_out_of_fold,5.65974060362095
+tm:1063338,Carlos Espí,Levante,20.0,23.900652960481455,train_out_of_fold,3.9006529604814553
+tm:346779,Che Adams,Torino,5.0,4.904726770408305,train_out_of_fold,-0.09527322959169471
+tm:108725,Chris Wood,Nottingham Forest,5.0,7.148642443361446,train_out_of_fold,2.148642443361446
+tm:1364454,Christian Kofane,Leverkusen,40.0,30.884903391634165,train_out_of_fold,-9.115096608365835
+tm:315779,Christian Pulisic,Milan,40.0,29.627084349419853,held_out_test,-10.372915650580147
+tm:344381,Christopher Nkunku,Milan,25.0,12.663372096106428,held_out_test,-12.336627903893572
+tm:807386,Conrad Harder,RB Leipzig,17.0,59.116845832062054,train_out_of_fold,42.116845832062054
+tm:746891,Cristian Volpato,Sassuolo,10.0,14.193922987751362,held_out_test,4.193922987751362
+unmatched:cucho:1999:co COL,Cucho,Real Betis,,35.80539165879732,unlabeled_inference,
+tm:358032,Cyril Ngonge,Torino,7.0,4.702414424601606,train_out_of_fold,-2.2975855753983936
+tm:67063,Danny Welbeck,Brighton,3.0,8.876499768253911,train_out_of_fold,5.876499768253911
+tm:469822,David Neres,Napoli,23.0,11.457596854311895,train_out_of_fold,-11.542403145688105
+tm:339314,Deniz Undav,Stuttgart,22.0,49.71763687396864,train_out_of_fold,27.717636873968637
+tm:177843,Domenico Berardi,Sassuolo,7.0,4.797035340805002,train_out_of_fold,-2.202964659194998
+tm:306024,Dominic Calvert-Lewin,Leeds United,22.0,27.806296984913693,train_out_of_fold,5.806296984913693
+tm:258889,Dominic Solanke,Tottenham Hotspur,28.0,14.391418909139949,train_out_of_fold,-13.608581090860051
+tm:326029,Donyell Malen,Roma,45.0,45.53359027356842,train_out_of_fold,0.5335902735684215
+tm:73794,Duván Zapata,Torino,2.5,3.8770690253491096,train_out_of_fold,1.3770690253491096
+tm:357498,Dušan Vlahović,Juventus,35.0,21.746468521596007,train_out_of_fold,-13.253531478403993
+tm:914562,Désiré Doué,Paris Saint-Germain,120.0,63.84864769931717,train_out_of_fold,-56.15135230068283
+tm:819636,Dženan Pejčinović,Wolfsburg,15.0,10.897483326300591,train_out_of_fold,-4.102516673699409
+tm:659542,Elye Wahi,Nice,18.0,5.031560961891679,train_out_of_fold,-12.968439038108322
+tm:743599,Emersonn,Toulouse,8.0,8.784485053870354,train_out_of_fold,0.7844850538703536
+tm:971570,Endrick,Lyon,40.0,41.25225603170478,train_out_of_fold,1.252256031704782
+tm:418560,Erling Haaland,Manchester City,200.0,81.3100009684148,train_out_of_fold,-118.6899990315852
+tm:335457,Ermedin Demirović,Stuttgart,22.0,23.32298305063632,train_out_of_fold,1.3229830506363207
+tm:461607,Esteban Lepaul,Rennes,35.0,54.369043067832514,train_out_of_fold,19.369043067832514
+tm:711337,Evanilson,Bournemouth,35.0,40.661254566168935,held_out_test,5.661254566168935
+tm:241527,Federico Bonazzoli,Cremonese,2.5,10.692862253100335,train_out_of_fold,8.192862253100335
+tm:578419,Federico Viñas,Oviedo,4.0,8.311863455876052,held_out_test,4.311863455876052
+tm:599231,Ferran Jutglà,Celta Vigo,10.0,9.838082950025735,train_out_of_fold,-0.16191704997426548
+tm:398184,Ferrán Torres,Barcelona,50.0,58.42684050030108,held_out_test,8.426840500301083
+tm:524290,Fisnik Asllani,Hoffenheim,35.0,43.29167645999197,train_out_of_fold,8.291676459991969
+tm:503770,Folarin Balogun,Monaco,40.0,33.853114597291864,train_out_of_fold,-6.146885402708136
+unmatched:francescoesposito:2005:it ITA,Francesco Esposito,Inter,,61.503794998665335,unlabeled_inference,
+tm:807689,Frank Magri,Toulouse,3.0,14.752319432974282,train_out_of_fold,11.752319432974282
+tm:655488,Gabriel Martinelli,Arsenal,45.0,51.39360953365858,train_out_of_fold,6.3936095336585765
+tm:457673,Gabriel Strefezza,Parma,6.5,3.2979516520585976,held_out_test,-3.2020483479414024
+tm:459988,Gennaro Borrelli,Cagliari,3.0,5.093223737325731,train_out_of_fold,2.093223737325731
+tm:729814,Georges Mikautadze,Villarreal,30.0,42.84638069896221,train_out_of_fold,12.846380698962207
+tm:177467,Gerard Moreno,Villarreal,2.5,4.317386688040504,train_out_of_fold,1.8173866880405036
+tm:315867,Gianluca Scamacca,Atalanta,25.0,25.37820345439307,train_out_of_fold,0.3782034543930699
+tm:1018259,Gift Orban,Hellas Verona,7.0,15.349173542392663,train_out_of_fold,8.349173542392663
+tm:1005165,Giovane,Hellas Verona,12.0,12.400866815107527,held_out_test,0.400866815107527
+tm:282388,Giovanni Simeone,Torino,7.0,8.935602803132037,train_out_of_fold,1.9356028031320367
+tm:935230,Gonzalo García,Real Madrid,30.0,34.31255572825889,train_out_of_fold,4.312555728258893
+tm:550550,Gonçalo Ramos,Paris Saint-Germain,30.0,59.899940922782896,train_out_of_fold,29.899940922782896
+tm:340205,Gorka Guruzeta,Athletic Club,5.0,10.272137053219247,held_out_test,5.272137053219247
+tm:462823,Gustav Isaksen,Lazio,15.0,14.577439973219166,train_out_of_fold,-0.42256002678083426
+tm:344888,Habib Diallo,Metz,4.0,1.777053213408935,train_out_of_fold,-2.222946786591065
+tm:203123,Haris Tabakovic,Gladbach,3.5,6.716216750495593,train_out_of_fold,3.216216750495593
+tm:132098,Harry Kane,Bayern Munich,60.0,76.14713217910767,train_out_of_fold,16.147132179107672
+tm:398065,Harvey Barnes,Newcastle United,32.0,27.387759612571298,train_out_of_fold,-4.612240387428702
+tm:914934,Henrik Meister,Pisa,3.8,8.239060778009668,train_out_of_fold,4.439060778009668
+tm:573775,Hugo Duro,Valencia,12.0,14.266980020998513,train_out_of_fold,2.2669800209985134
+tm:709726,Hugo Ekitike,Liverpool,80.0,35.501464144604164,train_out_of_fold,-44.498535855395836
+tm:892929,Hugo Álvarez,Celta Vigo,8.0,13.748589641451545,train_out_of_fold,5.748589641451545
+unmatched:hwangheechan:1996:kr KOR,Hwang Hee-chan,Wolves,,11.65236151397742,unlabeled_inference,
+tm:72047,Iago Aspas,Celta Vigo,1.6,0.9852595147503062,train_out_of_fold,-0.6147404852496939
+tm:1185888,Ibrahim Mbaye,Paris Saint-Germain,30.0,35.357141159612475,held_out_test,5.357141159612475
+tm:531949,Ignatius Ganago,Nantes,2.0,2.5900686587384123,held_out_test,0.5900686587384123
+tm:432164,Igor Jesus,Nottingham Forest,25.0,38.25061678660802,train_out_of_fold,13.25061678660802
+tm:605268,Igor Matanovic,Freiburg,22.0,26.453509508958696,train_out_of_fold,4.453509508958696
+tm:739443,Igor Thiago,Brentford,65.0,47.8634611497615,train_out_of_fold,-17.1365388502385
+tm:687609,Isaac Romero,Sevilla,5.0,7.083220610311283,held_out_test,2.083220610311283
+tm:568698,Issa Soumaré,Le Havre,8.0,20.02107257274091,held_out_test,12.02107257274091
+tm:628886,Iván Romero,Levante,8.0,9.879253213133259,train_out_of_fold,1.8792532131332589
+tm:417346,Jack Harrison,Fiorentina,6.5,8.878021632757969,train_out_of_fold,2.378021632757969
+tm:199527,Jacob Murphy,Newcastle United,12.0,9.228975322346178,train_out_of_fold,-2.7710246776538217
+tm:197838,Jamie Vardy,Cremonese,1.0,2.122503224861236,train_out_of_fold,1.1225032248612359
+tm:291222,Jean-Luc Dompé,Hamburger SV,2.5,1.768144223618611,train_out_of_fold,-0.7318557763813891
+tm:358515,Jean-Philippe Krasso,Paris FC,3.5,3.0080851134243205,train_out_of_fold,-0.4919148865756795
+tm:420002,Jean-Philippe Mateta,Crystal Palace,30.0,18.739481079517944,train_out_of_fold,-11.260518920482056
+tm:934878,Jeff Ekhator,Genoa,18.0,13.571555584402498,train_out_of_fold,-4.428444415597502
+tm:588989,Jhon Arias,Wolves,15.0,14.85626658857944,train_out_of_fold,-0.14373341142056084
+tm:1064871,Joaquín Panichelli,Strasbourg,35.0,26.961255460946788,train_out_of_fold,-8.038744539053212
+tm:333647,Jonathan Burkardt,Eintracht Frankfurt,30.0,13.019693442172672,train_out_of_fold,-16.980306557827326
+tm:533738,Jonathan David,Juventus,30.0,24.410753694720434,train_out_of_fold,-5.589246305279566
+tm:455181,Jorge de Frutos,Rayo Vallecano,12.0,14.300297425922935,train_out_of_fold,2.3002974259229347
+tm:626724,João Pedro,Chelsea,80.0,44.08141775875936,train_out_of_fold,-35.91858224124064
+tm:576024,Julián Álvarez,Atlético Madrid,100.0,28.41882862056606,train_out_of_fold,-71.58117137943394
+tm:596153,Justin Njinmah,Werder Bremen,5.0,12.278056217287991,train_out_of_fold,7.2780562172879915
+tm:429983,Jørgen Strand Larsen,Wolves,40.0,16.55876914745241,train_out_of_fold,-23.44123085254759
+tm:1038950,Karl Etta Eyong,Levante,15.0,11.689775365425955,train_out_of_fold,-3.3102246345740447
+tm:412660,Keinan Davis,Udinese,10.0,13.64464433237416,train_out_of_fold,3.6446443323741597
+tm:502670,Khvicha Kvaratskhelia,Paris Saint-Germain,140.0,52.946040985343515,train_out_of_fold,-87.05395901465648
+tm:647280,Kieron Bowie,Hellas Verona,7.0,6.828215933462267,train_out_of_fold,-0.17178406653773326
+unmatched:kike:1989:es ESP,Kiké,Espanyol,,4.6123330192231355,unlabeled_inference,
+tm:342229,Kylian Mbappé,Real Madrid,180.0,86.94576321006153,train_out_of_fold,-93.05423678993847
+tm:569140,Lassine Sinayoko,Auxerre,10.0,18.836792348190862,held_out_test,8.836792348190862
+tm:406625,Lautaro Martínez,Inter,85.0,69.05534499842973,train_out_of_fold,-15.944655001570268
+tm:144028,Leandro Trossard,Arsenal,18.0,42.14396137580513,train_out_of_fold,24.143961375805127
+tm:610849,Liam Delap,Chelsea,28.0,38.098911077059576,train_out_of_fold,10.098911077059576
+tm:487843,Lorenzo Colombo,Genoa,10.0,12.66356948463156,held_out_test,2.6635694846315605
+tm:628366,Lucas Beltrán,Valencia,8.0,7.076991608533671,train_out_of_fold,-0.923008391466329
+tm:334222,Lucas Boyé,Alavés,5.0,5.491057529987656,held_out_test,0.49105752998765606
+tm:248999,Lucas Höler,Freiburg,3.0,3.3057815777331627,train_out_of_fold,0.3057815777331627
+tm:283994,Ludovic Ajorque,Brest,3.0,9.627372716734547,train_out_of_fold,6.627372716734547
+tm:844516,Luis Vázquez,Getafe,2.5,14.694825650953721,train_out_of_fold,12.194825650953721
+tm:314288,Lukas Nmecha,Leeds United,10.0,24.775610667430954,train_out_of_fold,14.775610667430954
+tm:467623,Lyle Foster,Burnley,8.0,19.972118184771798,train_out_of_fold,11.972118184771798
+tm:354814,M'Bala Nzola,Pisa,4.0,1.305057566607986,train_out_of_fold,-2.694942433392014
+tm:318528,Marcus Thuram,Inter,50.0,61.324216518337394,train_out_of_fold,11.324216518337394
+tm:116088,Marius Bülter,Köln,1.8,2.219644923758117,held_out_test,0.4196449237581168
+tm:377729,Martijn Kaars,St Pauli,3.0,3.326700563708677,train_out_of_fold,0.32670056370867684
+tm:640109,Martin Satriano,Getafe,10.0,17.231597880616995,held_out_test,7.231597880616995
+tm:471055,Marvin Pieringer,Heidenheim,3.0,6.026543025998994,held_out_test,3.0265430259989943
+tm:856530,Mateo Pellegrino,Parma,15.0,20.8697924191628,train_out_of_fold,5.869792419162799
+tm:724129,Matias Fernandez-Pardo,Lille,35.0,35.05290445125899,train_out_of_fold,0.05290445125898913
+tm:550106,Matteo Cancellieri,Lazio,7.0,10.995988007222753,train_out_of_fold,3.9959880072227527
+tm:659543,Matthis Abline,Nantes,20.0,19.6756205882557,train_out_of_fold,-0.3243794117442995
+tm:283735,Mattia Zaccagni,Lazio,7.5,3.2865696070006227,train_out_of_fold,-4.213430392999378
+unmatched:mbwanasamatta:1992:tz TAN,Mbwana Samatta,Le Havre,,0.9350441962560354,unlabeled_inference,
+tm:120205,Michael Gregoritsch,Augsburg,1.5,5.727989861275959,held_out_test,4.227989861275959
+tm:565821,Mika Biereth,Monaco,15.0,12.47911371751732,train_out_of_fold,-2.52088628248268
+tm:351478,Mikel Oyarzabal,Real Sociedad,25.0,17.792274908639897,train_out_of_fold,-7.207725091360103
+tm:670847,Mohamed Ali Cho,Nice,15.0,11.656549089324459,train_out_of_fold,-3.343450910675541
+tm:746910,Mohamed Amoura,Wolfsburg,20.0,14.522407338945966,train_out_of_fold,-5.477592661054034
+tm:364135,Moise Kean,Fiorentina,32.0,22.46736183145678,held_out_test,-9.532638168543219
+tm:462348,Mostafa Mohamed,Nantes,3.5,3.9104536235823764,train_out_of_fold,0.41045362358237636
+tm:455661,Nick Woltemade,Newcastle United,55.0,33.66118774456175,train_out_of_fold,-21.33881225543825
+tm:776890,Nicolas Jackson,Bayern Munich,40.0,53.35982890421772,train_out_of_fold,13.359828904217721
+tm:392085,Nicolò Zaniolo,Udinese,15.0,15.962824998236663,train_out_of_fold,0.9628249982366626
+tm:434433,Nikola Krstović,Atalanta,30.0,35.99688952014633,train_out_of_fold,5.996889520146333
+tm:595650,Nikola Štulić,Lecce,3.5,8.050132000658229,train_out_of_fold,4.550132000658229
+tm:346890,Noah Okafor,Leeds United,25.0,30.29067567962242,train_out_of_fold,5.290675679622421
+tm:503987,Noni Madueke,Arsenal,50.0,37.12653468457923,held_out_test,-12.873465315420773
+tm:344152,Odsonne Édouard,Lens,12.0,34.94453269256474,held_out_test,22.944532692564742
+tm:341317,Oliver Burke,Union Berlin,3.0,6.111034009029366,train_out_of_fold,3.1110340090293658
+tm:82442,Olivier Giroud,Lille,0.9,3.5294147342680153,held_out_test,2.6294147342680154
+tm:324358,Ollie Watkins,Aston Villa,25.0,30.99121240155819,train_out_of_fold,5.99121240155819
+tm:288230,Ousmane Dembélé,Paris Saint-Germain,100.0,35.822054159669335,train_out_of_fold,-64.17794584033066
+tm:905997,Pablo Durán,Celta Vigo,4.0,10.6034874707278,train_out_of_fold,6.603487470727799
+tm:242086,Patrik Schick,Leverkusen,18.0,24.363791121675003,train_out_of_fold,6.363791121675003
+tm:500053,Pavel Šulc,Lyon,20.0,19.963138772995666,held_out_test,-0.036861227004333585
+tm:65278,Pedro,Lazio,1.0,3.345695589855479,train_out_of_fold,2.345695589855479
+tm:288340,Phillip Tietz,Mainz 05,4.0,15.19034366007471,train_out_of_fold,11.19034366007471
+tm:58864,Pierre-Emerick Aubameyang,Marseille,2.5,6.915189287033725,held_out_test,4.415189287033725
+tm:1103958,Prosper Peter,Angers,15.0,21.505874055730285,train_out_of_fold,6.505874055730285
+tm:361254,Rafa Mir,Elche,4.0,10.806982520370855,train_out_of_fold,6.806982520370855
+tm:357164,Rafael Leão,Milan,50.0,21.854962569221193,train_out_of_fold,-28.145037430778807
+tm:416380,Ragnar Ache,Köln,9.0,6.785333573588274,train_out_of_fold,-2.2146664264117257
+tm:487969,Randal Kolo Muani,Tottenham Hotspur,20.0,17.803299206508157,train_out_of_fold,-2.1967007934918428
+tm:470038,Ransford Königsdörffer,Hamburger SV,5.0,12.238498137537862,train_out_of_fold,7.238498137537862
+tm:610442,Rasmus Højlund,Napoli,60.0,46.69981054982242,held_out_test,-13.300189450177577
+tm:694507,Rayan Philippe,Hamburger SV,4.0,6.30335682394079,held_out_test,2.30335682394079
+unmatched:raul:2000:es ESP,Raúl,Osasuna,,13.59323141430515,unlabeled_inference,
+tm:206040,Raúl Jiménez,Fulham,3.0,14.467478275296239,held_out_test,11.467478275296239
+tm:386455,Riccardo Sottil,Lecce,3.0,8.701441438496591,train_out_of_fold,5.701441438496591
+tm:378710,Richarlison,Tottenham Hotspur,25.0,25.07147928931047,train_out_of_fold,0.07147928931047076
+tm:38253,Robert Lewandowski,Barcelona,7.0,33.2352931942005,train_out_of_fold,26.2352931942005
+tm:720518,Roberto Férnandez,Espanyol,10.0,14.18336611098293,train_out_of_fold,4.183366110982931
+tm:432092,Roberto Piccoli,Fiorentina,14.0,8.139266422219617,train_out_of_fold,-5.860733577780383
+tm:735571,Rodrigo Muniz,Fulham,20.0,29.036836379032007,held_out_test,9.036836379032007
+tm:957874,Rômulo,RB Leipzig,30.0,34.065286717273985,train_out_of_fold,4.065286717273985
+tm:1168219,Said El Mala,Köln,45.0,36.34214930592754,train_out_of_fold,-8.657850694072458
+tm:80197,Salomón Rondón,Oviedo,0.35,0.0,held_out_test,-0.35
+tm:704270,Sambou Soumano,Lorient,3.5,7.9796994911288905,train_out_of_fold,4.4796994911288905
+tm:849520,Santiago Castro,Bologna,32.0,24.800617812129754,held_out_test,-7.1993821878702455
+tm:538918,Sebastiano Esposito,Cagliari,15.0,19.073939255411375,train_out_of_fold,4.073939255411375
+tm:557612,Sekou Mara,Auxerre,4.0,6.221754065727391,train_out_of_fold,2.2217540657273913
+tm:875334,Semih Kılıçsoy,Cagliari,11.0,13.74364241202401,train_out_of_fold,2.743642412024011
+tm:270541,Serhou Guirassy,Dortmund,32.0,29.020353379386435,train_out_of_fold,-2.979646620613565
+tm:188888,Sheraldo Becker,Mainz 05,1.5,7.86877771951497,held_out_test,6.36877771951497
+tm:550580,Shuto Machino,Gladbach,4.0,6.668286444911243,train_out_of_fold,2.668286444911243
+tm:986288,Sidiki Cherif,Angers,18.0,18.951515972101763,train_out_of_fold,0.9515159721017632
+tm:279823,Stefano Moreo,Pisa,1.2,1.5584699224025058,train_out_of_fold,0.35846992240250586
+tm:972465,Tani Oluwaseyi,Villarreal,7.0,14.57645255728425,train_out_of_fold,7.5764525572842505
+tm:937941,Thierno Barry,Everton,30.0,31.383919167391532,train_out_of_fold,1.3839191673915323
+tm:457736,Tijjani Noslin,Lazio,8.0,12.989140068324037,train_out_of_fold,4.989140068324037
+tm:553285,Tim Lemperle,Hoffenheim,17.0,22.29634875132716,train_out_of_fold,5.296348751327159
+tm:683571,Tolu Arokodare,Wolves,20.0,24.227905691031417,train_out_of_fold,4.227905691031417
+tm:302371,Toni Martínez,Alavés,7.5,19.931561833477122,train_out_of_fold,12.431561833477122
+unmatched:tosinaiyegun:1998:bj BEN,Tosin Aiyegun,Lorient,,3.992853346989151,unlabeled_inference,
+tm:337715,Umar Sadiq,Valencia,4.0,7.731868283057002,train_out_of_fold,3.7318682830570022
+tm:256267,Vedat Muriqi,Mallorca,4.5,29.79817974981723,train_out_of_fold,25.29817974981723
+tm:325443,Viktor Gyökeres,Arsenal,65.0,68.6384651769371,train_out_of_fold,3.6384651769371033
+tm:371998,Vinicius Júnior,Real Madrid,140.0,74.70045026882713,train_out_of_fold,-65.29954973117287
+tm:586853,Vitinha,Genoa,8.0,9.71947314378654,train_out_of_fold,1.7194731437865407
+tm:631821,Vladyslav Vanat,Girona,15.0,13.102595503385498,train_out_of_fold,-1.8974044966145023
+tm:521407,Walid Cheddira,Lecce,2.0,4.527535844514345,train_out_of_fold,2.527535844514345
+tm:463620,Willem Geubbels,Paris FC,5.0,8.871530905112557,train_out_of_fold,3.8715309051125573
+tm:764859,Williot Swedberg,Celta Vigo,20.0,12.290044230395686,train_out_of_fold,-7.7099557696043135
+tm:494237,Wilson Isidor,Sunderland,18.0,38.00318584969846,train_out_of_fold,20.00318584969846
+tm:1390649,Yan Diomandé,RB Leipzig,90.0,51.879358671076474,train_out_of_fold,-38.120641328923526
+tm:96533,Youssef El-Arabi,Nantes,0.1,0.0,train_out_of_fold,-0.1
+tm:411537,Zian Flemming,Burnley,12.0,29.319325538060014,train_out_of_fold,17.319325538060014
+tm:128223,Álvaro Morata,Como,6.0,1.7409085649801381,train_out_of_fold,-4.259091435019862
+tm:948275,Álvaro Rodríguez,Elche,10.0,19.66065990019896,held_out_test,9.660659900198961
+tm:427568,Aaron Ramsdale,Newcastle United,12.0,16.58422350914524,train_out_of_fold,4.5842235091452395
+tm:284430,Aarón Escandell,Oviedo,3.0,3.650529069868381,train_out_of_fold,0.650529069868381
+tm:317057,Adrian Šemper,Pisa,1.8,2.3482347443815215,train_out_of_fold,0.5482347443815214
+tm:163048,Alberto Paleari,Torino,1.2,3.1581160421133725,train_out_of_fold,1.9581160421133725
+tm:240414,Alex Meret,Napoli,8.0,20.455385226993457,held_out_test,12.455385226993457
+tm:195778,Alexander Nübel,Stuttgart,12.0,14.902134189815431,held_out_test,2.902134189815431
+tm:105470,Alisson,Liverpool,15.0,8.337553788761218,train_out_of_fold,-6.662446211238782
+tm:120629,Alphonse Areola,West Ham United,4.0,7.4972256150252905,train_out_of_fold,3.4972256150252905
+tm:60561,Anthony Lopes,Nantes,0.9,0.17868599243718386,train_out_of_fold,-0.7213140075628162
+tm:298197,Antonio Sivera,Alavés,6.0,9.682596209144041,held_out_test,3.682596209144041
+tm:371021,Arijanet Muric,Sassuolo,7.5,11.231382781953643,held_out_test,3.731382781953643
+tm:466783,Arnau Tenas,Villarreal,4.0,11.002088498006426,train_out_of_fold,7.002088498006426
+tm:275218,Augusto Batalla,Rayo Vallecano,6.0,6.4809211036317,held_out_test,0.48092110363170004
+tm:565093,Bart Verbruggen,Brighton,40.0,35.731372612554395,train_out_of_fold,-4.268627387445605
+tm:361256,Berke Özer,Lille,10.0,25.774101307240482,train_out_of_fold,15.774101307240482
+tm:72476,Bernd Leno,Fulham,6.0,8.478539152553653,train_out_of_fold,2.478539152553653
+tm:191056,Brice Samba,Rennes,7.0,5.680607528082889,train_out_of_fold,-1.3193924719171113
+tm:340918,Caoimhín Kelleher,Brentford,28.0,31.873822763944418,held_out_test,3.8738227639444176
+tm:90317,Daniel Batz,Mainz 05,0.35,1.5884662024321785,train_out_of_fold,1.2384662024321784
+tm:84993,Daniel Heuer Fernandes,Hamburger SV,1.2,2.490936885408694,train_out_of_fold,1.290936885408694
+tm:262749,David Raya,Arsenal,30.0,28.848298480805216,train_out_of_fold,-1.1517015191947841
+tm:226012,David Soria,Getafe,2.8,6.726555069730071,train_out_of_fold,3.926555069730071
+tm:59377,David de Gea,Fiorentina,3.5,3.1482137646669477,train_out_of_fold,-0.3517862353330523
+tm:258919,Dean Henderson,Crystal Palace,28.0,24.36022659299768,train_out_of_fold,-3.6397734070023198
+tm:448705,Diant Ramaj,Heidenheim,7.0,10.392319346226854,held_out_test,3.392319346226854
+tm:316884,Dominik Greif,Lyon,9.0,13.243726666180386,train_out_of_fold,4.243726666180386
+tm:170911,Donovan Léon,Auxerre,0.8,2.0876773439443124,train_out_of_fold,1.2876773439443123
+tm:528181,Edoardo Corvi,Parma,1.5,16.62622819395419,train_out_of_fold,15.12622819395419
+tm:421873,Elia Caprile,Cagliari,15.0,16.519556169848464,held_out_test,1.5195561698484639
+tm:256339,Emil Audero,Cremonese,2.8,8.222780822913238,held_out_test,5.422780822913238
+tm:111873,Emiliano Martínez,Aston Villa,12.0,7.943122628961289,train_out_of_fold,-4.056877371038711
+tm:390304,Federico Ravaglia,Bologna,1.8,5.695753612707816,train_out_of_fold,3.895753612707816
+tm:251299,Finn Dahmen,Augsburg,12.0,10.003339715684637,held_out_test,-1.9966602843153627
+tm:107775,Frederik Rønnow,Union Berlin,2.0,2.2982582949830626,train_out_of_fold,0.29825829498306256
+tm:229604,Gerónimo Rulli,Marseille,6.0,4.405972152140455,held_out_test,-1.5940278478595449
+tm:315858,Gianluigi Donnarumma,Manchester City,45.0,43.97018461921556,train_out_of_fold,-1.0298153807844415
+tm:257814,Gregor Kobel,Dortmund,40.0,26.968076389079176,train_out_of_fold,-13.031923610920824
+tm:525155,Grégoire Coudert,Brest,4.0,9.502871522354505,train_out_of_fold,5.502871522354505
+tm:286047,Guglielmo Vicario,Tottenham Hotspur,18.0,21.99068657022918,train_out_of_fold,3.9906865702291796
+tm:912902,Guillaume Restes,Toulouse,18.0,17.45640871675482,train_out_of_fold,-0.5435912832451812
+tm:415383,Hervé Koffi,Angers,6.0,5.623965308923118,train_out_of_fold,-0.3760346910768817
+tm:303657,Ionuț Radu,Celta Vigo,9.0,12.9687196669778,train_out_of_fold,3.9687196669777993
+tm:197929,Ivan Provedel,Lazio,3.0,4.917279126411362,train_out_of_fold,1.917279126411362
+tm:283170,Iñaki Peña,Elche,4.0,2.7837802372952263,train_out_of_fold,-1.2162197627047737
+tm:121483,Jan Oblak,Atlético Madrid,15.0,4.7469915983400455,train_out_of_fold,-10.253008401659955
+tm:81173,Janis Blaswich,Leverkusen,0.7,0.7865077056005669,held_out_test,0.08650770560056698
+tm:290537,Jean Butez,Como,8.0,9.51924891315622,held_out_test,1.5192489131562201
+tm:561613,Joan García,Barcelona,45.0,36.70584506449486,train_out_of_fold,-8.29415493550514
+tm:607720,Jonas Urbig,Bayern Munich,18.0,26.12886908478284,held_out_test,8.128869084782838
+tm:542452,Jonathan Fischer,Metz,2.0,8.03227818283511,train_out_of_fold,6.03227818283511
+tm:130164,Jordan Pickford,Everton,13.0,9.180928705837985,train_out_of_fold,-3.819071294162015
+tm:249994,José Sá,Wolves,3.5,5.252517211419056,train_out_of_fold,1.7525172114190557
+tm:625014,Julen Agirrezabala,Valencia,9.0,4.932488697388998,train_out_of_fold,-4.067511302611002
+tm:315121,Justin Bijlow,Genoa,4.0,4.771417994424743,train_out_of_fold,0.771417994424743
+tm:346551,Kamil Grabara,Wolfsburg,12.0,9.716184174455403,train_out_of_fold,-2.283815825544597
+tm:99397,Karl Darlow,Leeds United,0.2,4.943644550011377,held_out_test,4.743644550011377
+tm:997861,Kauã Santos,Eintracht Frankfurt,7.0,4.130283386814602,train_out_of_fold,-2.869716613185398
+tm:45672,Kevin Trapp,Paris FC,1.8,1.0000870717778856,train_out_of_fold,-0.7999129282221145
+tm:562742,Leo Román,Mallorca,6.0,9.759968431368206,train_out_of_fold,3.759968431368206
+tm:241923,Lorenzo Montipò,Hellas Verona,1.2,2.957796971638141,train_out_of_fold,1.7577969716381412
+tm:463600,Lucas Chevalier,Paris Saint-Germain,25.0,30.334837807282426,train_out_of_fold,5.334837807282426
+tm:352041,Lucas Perri,Leeds United,10.0,19.340717654057286,train_out_of_fold,9.340717654057286
+unmatched:luizlucioreisjunior:2001:br BRA,Luiz Lúcio Reis Júnior,Villarreal,,27.935077839610432,unlabeled_inference,
+tm:48015,Lukáš Hrádecký,Monaco,1.5,0.1661958495435746,train_out_of_fold,-1.3338041504564253
+tm:486046,Maarten Vandevoordt,RB Leipzig,15.0,15.95764614725747,train_out_of_fold,0.9576461472574707
+tm:400536,Mads Hermansen,West Ham United,15.0,24.849462200907478,held_out_test,9.849462200907478
+tm:340353,Maduka Okoye,Udinese,10.0,11.236155260713971,held_out_test,1.2361552607139714
+tm:17259,Manuel Neuer,Bayern Munich,4.0,4.922059081465628,train_out_of_fold,0.922059081465628
+tm:459763,Marco Carnesecchi,Atalanta,30.0,26.942178808204797,train_out_of_fold,-3.0578211917952025
+tm:125714,Mark Flekken,Leverkusen,6.0,4.5483070462146165,held_out_test,-1.4516929537853835
+tm:94308,Marko Dmitrović,Espanyol,0.7,4.114755032157299,train_out_of_fold,3.4147550321572986
+tm:74960,Martin Dúbravka,Burnley,0.5,4.388038951506624,train_out_of_fold,3.8880389515066236
+tm:160929,Marvin Schwäbe,Köln,3.0,4.7408212815635355,train_out_of_fold,1.7408212815635355
+tm:128969,Mathew Ryan,Levante,1.8,2.005236625229476,train_out_of_fold,0.20523662522947617
+unmatched:matveisafonov:1999:ru RUS,Matvei Safonov,Paris Saint-Germain,,23.231514850687866,unlabeled_inference,
+tm:127202,Matz Sels,Nottingham Forest,3.5,5.557031538065431,train_out_of_fold,2.0570315380654307
+tm:144128,Matías Dituro,Elche,0.1,0.6444772980025077,train_out_of_fold,0.5444772980025078
+tm:196813,Michael Zetterer,Eintracht Frankfurt,4.0,3.8949161462916875,train_out_of_fold,-0.10508385370831252
+tm:301238,Michele Di Gregorio,Juventus,10.0,15.070299868299026,held_out_test,5.070299868299026
+tm:182906,Mike Maignan,Milan,20.0,7.918403263446461,train_out_of_fold,-12.08159673655354
+tm:834397,Mike Penders,Strasbourg,25.0,24.921590493040288,train_out_of_fold,-0.07840950695971216
+tm:338670,Mile Svilar,Roma,35.0,28.93752580929393,train_out_of_fold,-6.0624741907060695
+tm:620295,Mio Backhaus,Werder Bremen,15.0,11.423242297726684,train_out_of_fold,-3.5767577022733157
+tm:284270,Moritz Nicolas,Gladbach,8.0,9.021708395469842,held_out_test,1.021708395469842
+tm:164904,Mory Diaw,Le Havre,0.9,1.8563717430679303,train_out_of_fold,0.9563717430679303
+tm:192080,Nick Pope,Newcastle United,5.0,5.572520859651558,held_out_test,0.5725208596515579
+tm:136111,Nicola Leali,Genoa,1.0,1.097170346098035,train_out_of_fold,0.0971703460980351
+tm:248454,Nikola Vasilj,St Pauli,4.5,3.1707217533156977,train_out_of_fold,-1.3292782466843023
+tm:526845,Noah Atubolu,Freiburg,25.0,16.394770302679323,train_out_of_fold,-8.605229697320677
+tm:750878,Obed Nkambadio,Paris FC,5.0,4.90442062309178,train_out_of_fold,-0.09557937690822005
+tm:124419,Odysseas Vlachodimos,Sevilla,3.0,3.0792357261791934,train_out_of_fold,0.07923572617919339
+tm:55089,Oliver Baumann,Hoffenheim,2.5,5.7515951636490135,train_out_of_fold,3.2515951636490135
+tm:195488,Paulo Gazzaniga,Girona,1.8,2.5420912124628083,train_out_of_fold,0.7420912124628083
+tm:251322,Philipp Köhn,Monaco,3.5,11.72399539704606,held_out_test,8.22399539704606
+tm:57071,Péter Gulácsi,RB Leipzig,1.0,2.3037843438256624,train_out_of_fold,1.3037843438256624
+tm:403151,Robert Sánchez,Chelsea,22.0,21.325263263049628,train_out_of_fold,-0.6747367369503721
+tm:743515,Robin Risser,Lens,30.0,31.81112291249579,train_out_of_fold,1.8111229124957902
+tm:646991,Robin Roefs,Sunderland,28.0,35.09379977932709,train_out_of_fold,7.093799779327092
+tm:110864,Sam Johnstone,Wolves,2.0,0.0,train_out_of_fold,-2.0
+tm:503883,Senne Lammens,Manchester Utd,35.0,44.92914052685343,train_out_of_fold,9.92914052685343
+tm:248738,Sergio Herrera,Osasuna,2.8,3.0101170788629394,train_out_of_fold,0.21011707886293962
+tm:165467,Stole Dimitrievski,Valencia,2.0,3.6543332465374694,train_out_of_fold,1.6543332465374694
+tm:108390,Thibaut Courtois,Real Madrid,15.0,13.616764823833043,train_out_of_fold,-1.3832351761669575
+tm:262396,Unai Simón,Athletic Club,22.0,9.604407947335483,train_out_of_fold,-12.395592052664517
+tm:257474,Vanja Milinković-Savić,Napoli,20.0,12.483975623390108,train_out_of_fold,-7.5160243766098915
+tm:238537,Wladimiro Falcone,Lecce,3.5,4.283358718057355,train_out_of_fold,0.7833587180573547
+tm:42205,Yann Sommer,Inter,2.0,11.84577110583422,train_out_of_fold,9.84577110583422
+tm:448632,Yehvann Diouf,Nice,7.0,8.089862763654704,train_out_of_fold,1.089862763654704
+tm:147051,Yvon Mvogo,Lorient,2.5,2.8961269486009638,train_out_of_fold,0.39612694860096376
+tm:432298,Zion Suzuki,Parma,20.0,7.9979059118108395,train_out_of_fold,-12.00209408818916
+tm:212862,Álex Remiro,Real Sociedad,9.0,4.344873881010483,train_out_of_fold,-4.655126118989517
+tm:417913,Álvaro Vallés,Real Betis,7.0,10.72060058773457,train_out_of_fold,3.7206005877345696
+unmatched:dordepetrovic:1999:rs SRB,Đorđe Petrović,Bournemouth,,35.61702664400422,unlabeled_inference,
+tm:80894,Łukasz Skorupski,Bologna,2.0,3.432322979810421,train_out_of_fold,1.432322979810421
+tm:251878,Aarón Martín,Genoa,5.0,3.9157917680439858,held_out_test,-1.0842082319560142
+tm:724520,Abde Ezzalzouli,Real Betis,40.0,33.991307348631295,train_out_of_fold,-6.008692651368705
+tm:718034,Abde Rebbach,Alavés,2.5,5.142614088371291,held_out_test,2.6426140883712907
+tm:416386,Abdou Harroui,Hellas Verona,1.6,0.0,held_out_test,-1.6
+tm:991487,Abdoul Ouattara,Strasbourg,15.0,26.275034179690934,held_out_test,11.275034179690934
+tm:658115,Abel Bretones,Osasuna,3.5,5.809826495968256,held_out_test,2.309826495968256
+tm:881297,Adam Daghim,Wolfsburg,7.5,13.649299899324904,held_out_test,6.1492998993249035
+tm:652061,Adam Karabec,Lyon,7.0,19.680659477514567,held_out_test,12.680659477514567
+tm:744149,Adam Wharton,Crystal Palace,70.0,34.30171885869334,train_out_of_fold,-35.69828114130666
+tm:973949,Adama Camara,Paris FC,3.0,6.336126489651702,train_out_of_fold,3.3361264896517024
+tm:466802,Adrian Bernabe,Parma,15.0,13.916527839639846,train_out_of_fold,-1.083472160360154
+tm:182913,Adrien Rabiot,Milan,18.0,14.638773574856225,train_out_of_fold,-3.3612264251437747
+tm:215977,Adrien Thomasson,Lens,4.0,9.64320965812362,train_out_of_fold,5.64320965812362
+tm:952282,Afonso Moreira,Lyon,20.0,34.733103024973566,train_out_of_fold,14.733103024973566
+tm:634131,Aimar Oroz,Osasuna,7.5,9.709921910313206,held_out_test,2.2099219103132057
+tm:381967,Albert Sambi Lokonga,Hamburger SV,12.0,7.180329031571573,train_out_of_fold,-4.819670968428427
+tm:197473,Alberto Grassi,Cremonese,1.4,1.7790895958114292,train_out_of_fold,0.3790895958114293
+tm:733576,Alberto Moleiro,Villarreal,50.0,40.00582102619241,train_out_of_fold,-9.994178973807593
+tm:603696,Alberto Reina,Oviedo,2.0,9.34363006283954,train_out_of_fold,7.343630062839541
+tm:217144,Aleix Febas,Elche,5.0,6.695571091059883,train_out_of_fold,1.6955710910598834
+tm:261504,Aleix García,Leverkusen,20.0,11.827790572444641,train_out_of_fold,-8.172209427555359
+tm:811779,Alejandro Garnacho,Chelsea,28.0,26.798010452050367,train_out_of_fold,-1.2019895479496334
+tm:834491,Alejandro Rego,Athletic Club,5.0,6.775646892540076,train_out_of_fold,1.7756468925400757
+tm:792380,Aleksandar Pavlovic,Bayern Munich,90.0,34.15735920372348,train_out_of_fold,-55.84264079627652
+tm:263918,Aleksandr Golovin,Monaco,18.0,8.302861928651714,held_out_test,-9.697138071348286
+tm:235931,Alessandro Deiola,Cagliari,1.5,3.806714777549176,held_out_test,2.306714777549176
+tm:397225,Alessandro Zanoli,Udinese,4.5,5.651731112817988,train_out_of_fold,1.1517311128179877
+tm:433584,Alessio Zerbin,Cremonese,2.0,3.2052107393599343,held_out_test,1.2052107393599343
+tm:548111,Alex Baena,Atlético Madrid,40.0,18.265097432218734,train_out_of_fold,-21.734902567781266
+tm:242631,Alex Iwobi,Fulham,20.0,20.412317112828696,train_out_of_fold,0.41231711282869554
+tm:855256,Alex Scott,Bournemouth,50.0,39.131681626050565,train_out_of_fold,-10.868318373949435
+tm:434116,Alexander Prass,Hoffenheim,9.0,20.867389878319532,train_out_of_fold,11.867389878319532
+tm:384593,Alexis Claude-Maurice,Augsburg,15.0,13.373419198204884,train_out_of_fold,-1.6265808017951162
+tm:534033,Alexis Mac Allister,Liverpool,70.0,35.0735907463642,held_out_test,-34.9264092536358
+tm:381950,Alexis Saelemaekers,Milan,20.0,23.185862116101283,train_out_of_fold,3.1858621161012834
+tm:1200427,Alexis Vossah,Toulouse,15.0,18.211132133614026,train_out_of_fold,3.2111321336140257
+tm:211474,Ali Abdi,Nice,2.0,0.0,train_out_of_fold,-2.0
+tm:435492,Alimami Gory,Paris FC,1.5,5.232713456280873,train_out_of_fold,3.732713456280873
+tm:692737,Aljoscha Kemlein,Union Berlin,12.0,10.700678075612963,held_out_test,-1.299321924387037
+tm:1178489,Alpha Touré,Metz,5.0,12.35561808350114,held_out_test,7.35561808350114
+tm:536835,Amad Diallo,Manchester Utd,45.0,47.84803326877556,train_out_of_fold,2.848033268775559
+tm:485706,Amadou Onana,Aston Villa,45.0,43.381088972281546,train_out_of_fold,-1.618911027718454
+tm:532776,Amine Adli,Bournemouth,20.0,24.029663556630997,held_out_test,4.029663556630997
+tm:616369,Ander Barrenetxea,Real Sociedad,18.0,11.29752987382234,train_out_of_fold,-6.70247012617766
+unmatched:andrefrankzamboanguissa:1995:cm CMR,Andre-Frank Zambo Anguissa,Napoli,,9.15549070217201,unlabeled_inference,
+tm:459658,Andrea Cambiaso,Juventus,20.0,23.15721928550402,train_out_of_fold,3.15721928550402
+tm:46580,Andrej Kramarić,Hoffenheim,2.5,7.428164651001943,held_out_test,4.928164651001943
+tm:743600,Andrey Santos,Chelsea,40.0,24.591679574108078,held_out_test,-15.408320425891922
+tm:454863,András Schäfer,Union Berlin,4.5,4.885786277623559,held_out_test,0.3857862776235592
+tm:800176,André,Wolves,25.0,23.751535028693507,train_out_of_fold,-1.2484649713064933
+tm:443710,Angelo Stiller,Stuttgart,45.0,21.403242654354173,train_out_of_fold,-23.596757345645827
+tm:429874,Ansgar Knauff,Eintracht Frankfurt,15.0,9.517291562570867,held_out_test,-5.4827084374291335
+tm:466810,Ansu Fati,Monaco,15.0,29.95748868702164,train_out_of_fold,14.957488687021641
+tm:395512,Antoine Bernede,Hellas Verona,3.5,4.825538129640956,train_out_of_fold,1.3255381296409556
+tm:583255,Antoine Semenyo,Bournemouth,80.0,32.95061269036792,train_out_of_fold,-47.04938730963208
+tm:654234,Anton Kade,Augsburg,10.0,15.15829116355276,train_out_of_fold,5.158291163552761
+tm:344069,Anton Stach,Leeds United,28.0,28.996008572100166,held_out_test,0.9960085721001661
+tm:495621,Antonio Blanco,Alavés,10.0,14.564506014426158,train_out_of_fold,4.564506014426158
+tm:513031,Antonio Sánchez,Mallorca,2.0,1.1561948412788914,train_out_of_fold,-0.8438051587211086
+tm:602105,Antony,Real Betis,40.0,37.995525771345875,train_out_of_fold,-2.004474228654125
+tm:489359,Ao Tanaka,Leeds United,13.0,21.848980828242436,train_out_of_fold,8.848980828242436
+tm:922693,Archie Gray,Tottenham Hotspur,35.0,26.100943907424647,held_out_test,-8.899056092575353
+tm:861410,Arda Güler,Real Madrid,90.0,42.97960709713578,train_out_of_fold,-47.02039290286422
+tm:744728,Arijon Ibrahimović,Heidenheim,10.0,15.919400893677611,train_out_of_fold,5.9194008936776115
+tm:599733,Arkadiusz Pyrka,St Pauli,3.5,9.231173293324522,train_out_of_fold,5.731173293324522
+tm:355861,Arnaut Danjuma,Valencia,3.0,4.985638639712142,train_out_of_fold,1.9856386397121417
+tm:476836,Aron Dønnum,Toulouse,5.0,7.313531316414414,train_out_of_fold,2.313531316414414
+tm:1088199,Arsène Kouassi,Lorient,15.0,20.364700395448182,held_out_test,5.364700395448182
+tm:977464,Arthur,Leverkusen,8.0,14.798217025777472,train_out_of_fold,6.798217025777472
+tm:855308,Arthur Atta,Udinese,25.0,18.953829766959327,train_out_of_fold,-6.046170233040673
+tm:1074628,Arthur Avom,Lorient,20.0,17.160375613201026,train_out_of_fold,-2.839624386798974
+tm:897424,Assan Ouedraogo,RB Leipzig,28.0,33.620049776523956,train_out_of_fold,5.620049776523956
+tm:1061282,Assane Diao,Como,30.0,16.86250964517076,train_out_of_fold,-13.13749035482924
+tm:232320,Atakan Karazor,Stuttgart,8.0,9.685311010850775,held_out_test,1.685311010850775
+tm:413112,Aurélien Tchouaméni,Real Madrid,70.0,61.001160035442155,train_out_of_fold,-8.998839964557845
+tm:35047,Axel Witsel,Girona,1.2,1.9741391337514065,held_out_test,0.7741391337514065
+tm:405389,Ayumu Seko,Le Havre,5.0,7.521209187677324,train_out_of_fold,2.521209187677324
+tm:1097139,Ayyoub Bouaddi,Lille,50.0,28.98905185375464,train_out_of_fold,-21.01094814624536
+tm:593482,Azzedine Ounahi,Girona,10.0,9.459936546102684,held_out_test,-0.5400634538973161
+tm:415194,Bakery Jatta,Hamburger SV,1.0,3.5866205467366523,train_out_of_fold,2.5866205467366523
+tm:395234,Batista Mendy,Sevilla,7.5,5.365704353825964,train_out_of_fold,-2.134295646174036
+tm:1067904,Bazoumana Touré,Hoffenheim,40.0,33.84020575170533,train_out_of_fold,-6.1597942482946735
+tm:84301,Benjamin André,Lille,3.0,4.18369283469997,train_out_of_fold,1.1836928346999702
+tm:127160,Benjamin Stambouli,Metz,0.25,0.0,train_out_of_fold,-0.25
+tm:241641,Bernardo Silva,Manchester City,22.0,18.317914957892743,train_out_of_fold,-3.682085042107257
+tm:634431,Beñat Turrientes,Real Sociedad,10.0,8.800947294430847,train_out_of_fold,-1.1990527055691533
+tm:654982,Bilal El Khannouss,Stuttgart,35.0,21.88735387138314,held_out_test,-13.11264612861686
+tm:394327,Boubacar Kamara,Aston Villa,40.0,51.22368559347671,train_out_of_fold,11.22368559347671
+tm:649020,Boubacar Traoré,Metz,4.0,6.776329724553613,train_out_of_fold,2.776329724553613
+tm:314678,Brahim Díaz,Real Madrid,35.0,44.706274529010514,train_out_of_fold,9.706274529010514
+tm:309110,Brais Méndez,Real Sociedad,8.0,4.135526564193609,held_out_test,-3.8644734358063912
+tm:203938,Branco van den Boomen,Angers,2.5,1.0673061078480672,train_out_of_fold,-1.4326938921519328
+tm:393323,Brenden Aaronson,Leeds United,22.0,40.49799149391679,train_out_of_fold,18.497991493916793
+tm:470607,Brennan Johnson,Crystal Palace,30.0,22.937569357877223,held_out_test,-7.062430642122777
+tm:728733,Brooke Norton-Cuffy,Genoa,15.0,10.477979609797034,train_out_of_fold,-4.522020390202966
+unmatched:brugui:1996:es ESP,Brugui,Levante,,2.194126674927284,unlabeled_inference,
+tm:240306,Bruno Fernandes,Manchester Utd,35.0,24.041270349111205,held_out_test,-10.958729650888795
+tm:520624,Bruno Guimarães,Newcastle United,70.0,31.661581131003462,train_out_of_fold,-38.33841886899654
+tm:199248,Bryan Cristante,Roma,7.0,6.865245601679751,train_out_of_fold,-0.13475439832024882
+tm:537382,Bryan Gil,Girona,8.0,6.818752321436987,train_out_of_fold,-1.1812476785630128
+tm:413039,Bryan Mbeumo,Manchester Utd,75.0,58.63988491419533,train_out_of_fold,-16.360115085804672
+tm:392768,Callum Hudson-Odoi,Nottingham Forest,30.0,26.95068151512971,train_out_of_fold,-3.049318484870291
+tm:449592,Cameron Puertas,Werder Bremen,7.0,6.899419854547535,train_out_of_fold,-0.10058014545246508
+tm:816585,Can Uzun,Eintracht Frankfurt,45.0,28.831511806021666,train_out_of_fold,-16.168488193978334
+tm:284854,Carles Aleñá,Alavés,3.0,3.921137417365929,train_out_of_fold,0.9211374173659288
+tm:585982,Carlos Augusto,Inter,23.0,35.28905205481371,train_out_of_fold,12.289052054813709
+tm:973085,Carlos Baleba,Brighton,55.0,26.80471021605076,train_out_of_fold,-28.19528978394924
+tm:372246,Carlos Soler,Real Sociedad,7.0,6.772906062478768,train_out_of_fold,-0.2270939375212322
+tm:540536,Carlos Vicente,Alavés,,5.816067589389008,unlabeled_inference,
+tm:668179,Carlos Álvarez,Levante,15.0,11.213650947223657,held_out_test,-3.786349052776343
+tm:659459,Carney Chukwuemeka,Dortmund,20.0,26.102664119701487,train_out_of_fold,6.102664119701487
+tm:16306,Casemiro,Manchester Utd,6.0,22.518867493727488,held_out_test,16.518867493727488
+unmatched:castropjens:2003:kr KOR,Castrop Jens,Gladbach,,9.001762435777614,unlabeled_inference,
+tm:622380,Cesare Casadei,Torino,15.0,9.800797728951848,train_out_of_fold,-5.1992022710481525
+tm:435772,Charles De Ketelaere,Atalanta,30.0,19.439103779640618,held_out_test,-10.560896220359382
+tm:569845,Charles Vanhoutte,Nice,7.0,3.247390311630438,train_out_of_fold,-3.752609688369562
+tm:644032,Cheikh Niasse,Hellas Verona,2.0,3.728661487131537,held_out_test,1.7286614871315371
+unmatched:cheikhtidianesabaly:1999:sn SEN,Cheikh Tidiane Sabaly,Metz,,2.2364169018028455,unlabeled_inference,
+unmatched:chema:2005:es ESP,Chema,Stuttgart,,20.705746643424643,unlabeled_inference,
+tm:743384,Chemsdine Talbi,Sunderland,25.0,29.119737713220932,train_out_of_fold,4.119737713220932
+tm:651005,Cher Ndour,Fiorentina,20.0,10.978205025350864,train_out_of_fold,-9.021794974649136
+tm:500067,Chidera Ejuke,Sevilla,4.0,1.57565754706147,train_out_of_fold,-2.42434245293853
+tm:272278,Chris Führich,Stuttgart,12.0,15.72668225552686,train_out_of_fold,3.7266822555268604
+tm:69633,Christian Eriksen,Wolfsburg,2.5,0.841861090232886,held_out_test,-1.658138909767114
+tm:1043646,Christian Ordoñez,Parma,6.5,8.210797087488496,train_out_of_fold,1.710797087488496
+tm:324278,Christoph Baumgartner,RB Leipzig,40.0,50.715941607273685,train_out_of_fold,10.715941607273685
+tm:75921,Christopher Trimmel,Union Berlin,0.6,0.21993619653508423,held_out_test,-0.38006380346491575
+tm:434675,Cody Gakpo,Liverpool,60.0,43.987314652397814,train_out_of_fold,-16.012685347602186
+tm:568177,Cole Palmer,Chelsea,100.0,28.360365740582008,train_out_of_fold,-71.63963425941799
+tm:488362,Conor Gallagher,Tottenham Hotspur,32.0,19.466587005082108,train_out_of_fold,-12.533412994917892
+tm:190393,Corentin Tolisso,Lyon,10.0,8.909617430188662,train_out_of_fold,-1.0903825698113376
+tm:467632,Cristian Cásseres Jr.,Toulouse,9.0,9.962264058986696,held_out_test,0.9622640589866958
+tm:474701,Crysencio Summerville,West Ham United,35.0,36.642133045056596,train_out_of_fold,1.642133045056596
+tm:433188,Curtis Jones,Liverpool,35.0,28.994360089875617,train_out_of_fold,-6.005639910124383
+tm:356141,Daichi Kamada,Crystal Palace,10.0,21.592578393914785,train_out_of_fold,11.592578393914785
+tm:365108,Dan Ndoye,Nottingham Forest,32.0,24.036934876158632,train_out_of_fold,-7.963065123841368
+tm:346499,Danel Sinani,St Pauli,3.0,6.213894428164884,train_out_of_fold,3.213894428164884
+tm:823231,Dango Ouattara,Brentford,35.0,38.01316582739288,train_out_of_fold,3.013165827392882
+tm:293385,Dani Olmo,Barcelona,60.0,62.46655080904488,train_out_of_fold,2.4665508090448824
+tm:493003,Daniel Muñoz,Crystal Palace,22.0,19.62920807132709,train_out_of_fold,-2.3707919286729116
+unmatched:danielparejo:1989:es ESP,Daniel Parejo,Villarreal,,1.9065442012377123,unlabeled_inference,
+tm:579287,Daniel Svensson,Dortmund,22.0,31.15787441968361,train_out_of_fold,9.157874419683608
+tm:199733,Danilo Cataldi,Lazio,3.5,2.8261916426672875,train_out_of_fold,-0.6738083573327125
+unmatched:dannyloader:2000:cm CMR,Danny Loader,Auxerre,,12.611929430285763,unlabeled_inference,
+tm:277033,David Brooks,Bournemouth,12.0,30.250028123503117,held_out_test,18.250028123503117
+tm:661427,David Møller Wolfe,Wolves,8.0,15.026143376219228,train_out_of_fold,7.026143376219228
+tm:887638,Davide Bartesaghi,Milan,22.0,27.307124607635338,train_out_of_fold,5.3071246076353376
+tm:173859,Davide Zappacosta,Atalanta,3.5,4.038947673688651,held_out_test,0.5389476736886509
+tm:1191444,Dayann Methalie,Toulouse,18.0,14.52235476586064,train_out_of_fold,-3.4776452341393593
+tm:357662,Declan Rice,Arsenal,120.0,61.921819334225994,train_out_of_fold,-58.078180665774006
+unmatched:dehmaineassoumani:2005:fr FRA,Dehmaine Assoumani,Nantes,,8.310439751912142,unlabeled_inference,
+tm:165007,Denis Suárez,Alavés,1.0,1.1607981276556174,train_out_of_fold,0.1607981276556174
+tm:321528,Denzel Dumfries,Inter,25.0,13.871598268653903,train_out_of_fold,-11.128401731346097
+tm:969447,Dermane Karim,Lorient,2.5,10.572133678193781,held_out_test,8.072133678193781
+tm:391780,Derrick Köhn,Union Berlin,4.0,4.9635172868837785,held_out_test,0.9635172868837785
+tm:820957,Derry Scherhant,Freiburg,7.5,15.949739493828803,train_out_of_fold,8.449739493828803
+tm:557407,Devyne Rensch,Roma,8.5,21.809557758020976,train_out_of_fold,13.309557758020976
+tm:996897,Diego Gómez,Brighton,25.0,34.67929653107154,train_out_of_fold,9.679296531071543
+tm:617081,Diego López,Valencia,9.0,11.319250507955513,train_out_of_fold,2.3192505079555126
+tm:655006,Diego Moreira,Strasbourg,25.0,23.357204154932145,train_out_of_fold,-1.6427958450678553
+unmatched:dimitrisgiannoulis:1995:gr GRE,Dimitris Giannoulis,Augsburg,,3.074471698988052,unlabeled_inference,
+tm:931160,Djaoui Cissé,Rennes,10.0,18.89247259818664,train_out_of_fold,8.89247259818664
+tm:161869,Djibril Sidibé,Toulouse,1.0,0.9803221872405883,train_out_of_fold,-0.019677812759411717
+tm:212723,Djibril Sow,Sevilla,7.5,6.095139167008746,train_out_of_fold,-1.404860832991254
+tm:357796,Domagoj Bradarić,Hellas Verona,1.5,2.922209877673455,train_out_of_fold,1.4222098776734549
+unmatched:domingosandreribeiroalmeida:2000:pt POR,Domingos André Ribeiro Almeida,Valencia,,3.476160634478388,unlabeled_inference,
+tm:451276,Dominik Szoboszlai,Liverpool,100.0,46.91883474675956,train_out_of_fold,-53.08116525324044
+tm:584769,Dwight McNeil,Everton,18.0,23.21539395218283,train_out_of_fold,5.215393952182829
+tm:969192,Ebenezer Akinsanmiro,Pisa,7.0,9.434629424777716,train_out_of_fold,2.4346294247777163
+tm:479999,Eberechi Eze,Arsenal,65.0,52.87049365588468,train_out_of_fold,-12.12950634411532
+tm:506248,Edu Expósito,Espanyol,5.0,8.265699288975506,train_out_of_fold,3.2656992889755063
+tm:640428,Eduardo Camavinga,Real Madrid,50.0,27.417039275755954,train_out_of_fold,-22.582960724244046
+unmatched:elijuniorkroupi:2006:fr FRA,Eli Junior Kroupi,Bournemouth,,41.73611036882655,unlabeled_inference,
+unmatched:elifelmas:1999:mk MKD,Elif Elmas,Napoli,,23.732416621252916,unlabeled_inference,
+tm:395695,Elisha Owusu,Auxerre,4.0,3.744586636886368,train_out_of_fold,-0.25541336311363194
+tm:567576,Elliot Anderson,Nottingham Forest,75.0,39.46621929974588,train_out_of_fold,-35.53378070025412
+tm:290587,Ellyes Skhiri,Eintracht Frankfurt,5.0,2.4438231705522804,train_out_of_fold,-2.5561768294477196
+tm:280575,Elvis Rexhbeçaj,Augsburg,3.5,3.671207241291571,train_out_of_fold,0.17120724129157106
+tm:445126,Emanuele Valeri,Parma,3.0,9.559204921761362,train_out_of_fold,6.559204921761362
+unmatched:emibuendia:1996:ar ARG,Emi Buendía,Aston Villa,,26.19428614863568,unlabeled_inference,
+tm:392765,Emile Smith Rowe,Fulham,20.0,31.18364900736909,train_out_of_fold,11.183649007369091
+tm:743091,Emirhan İlkhan,Torino,6.0,5.651047621289957,train_out_of_fold,-0.3489523787100426
+tm:648195,Enzo Fernández,Chelsea,90.0,43.08839549246169,train_out_of_fold,-46.91160450753831
+tm:633992,Enzo Le Fée,Sunderland,28.0,42.23520553930739,train_out_of_fold,14.235205539307387
+tm:645774,Eren Dinkçi,Heidenheim,6.0,6.592631084425005,train_out_of_fold,0.5926310844250047
+tm:597000,Eric Martel,Köln,8.0,11.066594503187114,train_out_of_fold,3.0665945031871136
+tm:718303,Ernest Poku,Leverkusen,25.0,21.9681183664963,held_out_test,-3.0318816335037013
+tm:392771,Ethan Ampadu,Leeds United,30.0,35.32599125420811,train_out_of_fold,5.3259912542081125
+tm:401578,Exequiel Palacios,Leverkusen,25.0,13.699433477888357,train_out_of_fold,-11.300566522111643
+unmatched:ezequielfernandez:2002:ar ARG,Ezequiél Fernández,Leverkusen,,17.864997443470063,unlabeled_inference,
+tm:507341,Fabian Rieder,Augsburg,12.0,15.957437750735348,train_out_of_fold,3.957437750735348
+tm:547985,Fabiano Parisi,Fiorentina,6.0,10.224063756991766,train_out_of_fold,4.224063756991766
+tm:537598,Fabio Vieira,Hamburger SV,18.0,13.71157606507073,train_out_of_fold,-4.28842393492927
+unmatched:fabianruizpena:1996:es ESP,Fabián Ruiz Peña,Paris Saint-Germain,,22.136029835224765,unlabeled_inference,
+tm:855015,Fares Chaïbi,Eintracht Frankfurt,15.0,20.032243977570207,train_out_of_fold,5.032243977570207
+tm:197300,Federico Bernardeschi,Bologna,3.5,19.245333411792664,train_out_of_fold,15.745333411792664
+tm:198116,Federico Dimarco,Inter,50.0,68.57625565413427,train_out_of_fold,18.576255654134272
+tm:369081,Federico Valverde,Real Madrid,90.0,56.30032225917657,train_out_of_fold,-33.69967774082343
+tm:406640,Felix Nmecha,Dortmund,50.0,62.12859482657548,held_out_test,12.12859482657548
+tm:1064471,Fer López,Celta Vigo,16.0,9.275906847728235,train_out_of_fold,-6.724093152271765
+tm:636703,Fermin López,Barcelona,100.0,61.337938917547824,train_out_of_fold,-38.662061082452176
+tm:394236,Filip Ugrinic,Valencia,6.0,6.545400535528147,train_out_of_fold,0.545400535528147
+tm:530742,Fisayo Dele-Bashiru,Lazio,6.0,5.431808785079543,train_out_of_fold,-0.5681912149204571
+unmatched:florentinoluis:1999:pt POR,Florentino Luís,Burnley,,22.574843417583246,unlabeled_inference,
+tm:278332,Florian Neuhaus,Gladbach,2.5,3.7292945140367,train_out_of_fold,1.2292945140367002
+tm:184892,Florian Thauvin,Lens,5.0,14.776431392139433,train_out_of_fold,9.776431392139433
+tm:598577,Florian Wirtz,Liverpool,100.0,43.4071597243218,train_out_of_fold,-56.5928402756782
+tm:798925,Fodé Doucouré,Le Havre,2.0,4.6201383493436525,train_out_of_fold,2.6201383493436525
+tm:423444,Fran Beltrán,Girona,4.0,2.164097525827499,held_out_test,-1.8359024741725012
+tm:487474,Francisco Conceição,Juventus,30.0,32.35583001437317,train_out_of_fold,2.3558300143731685
+unmatched:franciscoperez:2002:es ESP,Francisco Perez,Rayo Vallecano,,7.48024066180789,unlabeled_inference,
+tm:229006,Franck Honorat,Gladbach,7.0,4.043690873574148,held_out_test,-2.956309126425852
+tm:1057316,Franco Mastantuono,Real Madrid,45.0,38.49745166624716,held_out_test,-6.502548333752841
+tm:698164,Freddie Potts,West Ham United,10.0,27.465631444662872,train_out_of_fold,17.465631444662872
+tm:539665,Fredrik Oppegard,Auxerre,1.5,4.470383644284256,train_out_of_fold,2.970383644284256
+tm:326330,Frenkie de Jong,Barcelona,35.0,28.96854957386303,train_out_of_fold,-6.031450426136971
+tm:479648,Félix Correia,Lille,10.0,25.868226727161154,train_out_of_fold,15.868226727161154
+tm:344892,Gauthier Hein,Metz,5.0,4.33802684758834,train_out_of_fold,-0.6619731524116599
+tm:538977,Georginio Rutter,Brighton,30.0,35.57781018731373,train_out_of_fold,5.57781018731373
+tm:268670,Gerard Gumbau,Rayo Vallecano,1.2,0.0,train_out_of_fold,-1.2
+tm:548188,Germán Valera,Elche,6.0,20.146299444032362,train_out_of_fold,14.146299444032362
+tm:358008,Gianluca Gaetano,Cagliari,6.5,8.130536878012077,train_out_of_fold,1.6305368780120766
+tm:540056,Giorgi Gocholeishvili,Hamburger SV,2.0,6.260707680068604,train_out_of_fold,4.260707680068604
+tm:348795,Giovani Lo Celso,Real Betis,8.0,8.34148014744753,train_out_of_fold,0.3414801474475304
+tm:742201,Giuliano Simeone,Atlético Madrid,40.0,28.222592496540774,train_out_of_fold,-11.777407503459226
+tm:336960,Giuseppe Pezzella,Cremonese,2.0,2.6183529051225207,train_out_of_fold,0.6183529051225207
+tm:225122,Gonçalo Guedes,Real Sociedad,6.0,8.533042457766689,train_out_of_fold,2.5330424577666886
+tm:342048,Grady Diangana,Elche,2.0,2.130771793549881,train_out_of_fold,0.1307717935498811
+tm:111455,Granit Xhaka,Sunderland,8.0,12.08275794501127,train_out_of_fold,4.08275794501127
+tm:234029,Grischa Prömel,Hoffenheim,3.5,6.165718234308104,held_out_test,2.6657182343081036
+tm:342385,Guido Rodríguez,Valencia,4.0,2.6004317975879006,train_out_of_fold,-1.3995682024120994
+tm:798929,Gvidas Gineitis,Torino,5.5,10.42829880587726,held_out_test,4.92829880587726
+tm:876631,Habib Diarra,Sunderland,35.0,28.26781042584669,train_out_of_fold,-6.73218957415331
+tm:620164,Haissem Hassan,Oviedo,3.5,9.357980100727305,held_out_test,5.857980100727305
+tm:126414,Hakan Çalhanoğlu,Inter,16.0,18.06935425661962,train_out_of_fold,2.0693542566196186
+tm:536508,Han-Noah Massengo,Augsburg,8.0,14.250904445996166,train_out_of_fold,6.2509044459961665
+unmatched:hannibalmejbri:2003:tn TUN,Hannibal Mejbri,Burnley,,23.335737142547462,unlabeled_inference,
+tm:138055,Haris Belkebla,Angers,1.8,2.996780470318127,train_out_of_fold,1.1967804703181268
+tm:279455,Harry Wilson,Fulham,25.0,35.11505591096477,train_out_of_fold,10.11505591096477
+tm:290017,Hassane Kamara,Udinese,3.0,2.229964904606752,train_out_of_fold,-0.770035095393248
+tm:55735,Henrikh Mkhitaryan,Inter,3.0,12.453612852909242,train_out_of_fold,9.453612852909242
+unmatched:heorhiitsitaishvili:2000:ge GEO,Heorhii Tsitaishvili,Metz,,9.005928112233804,unlabeled_inference,
+tm:560593,Hicham Boudaoui,Nice,12.0,6.355726081018272,held_out_test,-5.644273918981728
+tm:592979,Himad Abdelli,Angers,5.0,4.009995112534145,train_out_of_fold,-0.9900048874658554
+tm:698678,Hugo Bueno,Wolves,12.0,21.550308194582698,held_out_test,9.550308194582698
+tm:931838,Hugo Larsson,Eintracht Frankfurt,28.0,13.28773555290107,train_out_of_fold,-14.71226444709893
+tm:474662,Hugo Magnetti,Brest,6.0,4.809338959548586,train_out_of_fold,-1.1906610404514142
+tm:892221,Hugo Sotelo,Celta Vigo,5.0,7.597068382544135,held_out_test,2.597068382544135
+unmatched:hakonharaldsson:2003:is ISL,Hákon Haraldsson,Lille,,33.49138254383806,unlabeled_inference,
+tm:905011,Ibrahim Maza,Leverkusen,45.0,28.941915578819916,held_out_test,-16.058084421180084
+tm:375885,Ibrahim Sangaré,Nottingham Forest,20.0,20.028534454658626,train_out_of_fold,0.02853445465862592
+unmatched:idrissaganagueye:1989:sn SEN,Idrissa Gana Gueye,Everton,,7.6659280122209905,unlabeled_inference,
+tm:335516,Idrissa Touré,Pisa,5.0,2.9587978052626562,held_out_test,-2.0412021947373438
+tm:653610,Igor Paixão,Marseille,35.0,20.958577463786227,train_out_of_fold,-14.041422536213773
+tm:632741,Iker Losada,Levante,1.8,5.176554594319221,held_out_test,3.376554594319221
+tm:710677,Iker Muñoz,Osasuna,2.0,7.159172135014336,train_out_of_fold,5.159172135014336
+tm:617074,Ilaix Moriba,Celta Vigo,15.0,27.427438515667138,train_out_of_fold,12.427438515667138
+tm:739769,Ilan Kebbal,Paris FC,12.0,10.02980533596611,train_out_of_fold,-1.9701946640338903
+tm:381753,Ilia Gruev,Leeds United,12.0,24.945021139463925,train_out_of_fold,12.945021139463925
+tm:623570,Iliman Ndiaye,Everton,55.0,34.321447472088096,train_out_of_fold,-20.678552527911904
+tm:1035765,Ilyas Ansah,Union Berlin,12.0,13.821919634104098,held_out_test,1.8219196341040984
+tm:593412,Ilyas Chaira,Oviedo,4.0,11.2115649038084,train_out_of_fold,7.2115649038084
+unmatched:isaacpalazoncamacho:1994:es ESP,Isaac Palazón Camacho,Rayo Vallecano,,3.94598517103896,unlabeled_inference,
+tm:410225,Ismaila Sarr,Crystal Palace,40.0,25.2106426137417,train_out_of_fold,-14.789357386258299
+tm:921655,Ismaël Koné,Sassuolo,25.0,17.78714986342378,train_out_of_fold,-7.212850136576218
+tm:341278,Iván Martín,Girona,5.0,7.104442445766441,held_out_test,2.1044424457664412
+tm:255508,Iñaki Williams,Athletic Club,8.0,3.6414294936462612,train_out_of_fold,-4.358570506353739
+tm:126751,Iñigo Ruiz de Galarreta,Athletic Club,2.0,1.102364048884294,train_out_of_fold,-0.8976359511157059
+tm:203460,Jack Grealish,Everton,20.0,17.053304992981467,train_out_of_fold,-2.9466950070185334
+tm:867688,Jack Hinshelwood,Brighton,28.0,29.69367601187774,train_out_of_fold,1.6936760118777414
+tm:192557,Jackson Irvine,St Pauli,1.0,0.0,train_out_of_fold,-1.0
+tm:848509,Jackson Tchatchoua,Wolves,12.0,17.735695728797577,held_out_test,5.735695728797577
+tm:293281,Jacob Bruun Larsen,Burnley,4.0,13.081234147478558,train_out_of_fold,9.081234147478558
+tm:503749,Jacob Ramsey,Newcastle United,35.0,27.94269783249825,train_out_of_fold,-7.057302167501749
+tm:684210,Jaidon Anthony,Burnley,20.0,30.924138879066838,train_out_of_fold,10.924138879066838
+tm:407098,Jakub Kamiński,Köln,17.0,19.037872372489126,held_out_test,2.037872372489126
+tm:377243,Jakub Piotrowski,Udinese,4.5,5.163280113178976,train_out_of_fold,0.6632801131789758
+tm:505219,James Garner,Everton,45.0,51.333947109873385,train_out_of_fold,6.333947109873385
+tm:393321,James Sands,St Pauli,5.0,5.7581190077624065,train_out_of_fold,0.7581190077624065
+tm:518505,Jamie Leweling,Stuttgart,40.0,31.203818571299017,held_out_test,-8.796181428700983
+tm:581357,Jan Schöppner,Heidenheim,3.0,8.26160416166553,train_out_of_fold,5.261604161665529
+tm:472249,Jan Thielmann,Köln,5.0,8.881164807466579,train_out_of_fold,3.881164807466579
+tm:1301775,Jan Virgili,Mallorca,15.0,20.432208569399616,train_out_of_fold,5.4322085693996165
+unmatched:janniklasbeste:1999:de GER,Jan-Niklas Beste,Freiburg,,14.019769546081939,unlabeled_inference,
+tm:177779,Janik Haberer,Union Berlin,2.0,1.1412947722104951,train_out_of_fold,-0.8587052277895049
+tm:258827,Jari Vandeputte,Cremonese,3.0,4.002496384392766,train_out_of_fold,1.0024963843927663
+tm:314875,Jarrod Bowen,West Ham United,30.0,53.19372671857177,train_out_of_fold,23.193726718571767
+tm:652331,Javi Rueda,Celta Vigo,6.0,13.544699531372197,train_out_of_fold,7.544699531372197
+unmatched:javierguerra:2003:es ESP,Javier Guerra,Valencia,,15.787712242222337,unlabeled_inference,
+tm:465717,Jayden Bogle,Leeds United,15.0,31.40757610219272,train_out_of_fold,16.40757610219272
+tm:939964,Jean Mattéo Bahoya,Eintracht Frankfurt,25.0,12.227328771482386,train_out_of_fold,-12.772671228517614
+tm:170481,Jean-Daniel Akpa-Akpro,Hellas Verona,0.5,0.0,train_out_of_fold,-0.5
+tm:450050,Jean-Ricner Bellegarde,Wolves,16.0,16.372753927298962,train_out_of_fold,0.3727539272989624
+tm:322305,Jean-Victor Makengo,Lorient,6.0,8.279988122894764,train_out_of_fold,2.279988122894764
+tm:262980,Jefferson Lerma,Crystal Palace,6.0,10.13109692213989,train_out_of_fold,4.131096922139889
+tm:345590,Jens Odgaard,Bologna,12.0,16.2059003440936,train_out_of_fold,4.2059003440936
+tm:289835,Jens Stage,Werder Bremen,14.0,10.266377847751544,train_out_of_fold,-3.733622152248456
+unmatched:jeongwooyeong:1999:kr KOR,Jeong Woo-yeong,Union Berlin,,5.917196249553792,unlabeled_inference,
+tm:486049,Jeremy Doku,Manchester City,75.0,44.79364043413852,held_out_test,-30.206359565861483
+tm:222855,Jesper Karlström,Udinese,4.0,5.0698526196249825,held_out_test,1.0698526196249825
+tm:539232,Jessy Deminguet,Metz,2.0,2.580850453152532,train_out_of_fold,0.5808504531525318
+tm:1190411,Jesus Rodríguez,Como,30.0,40.38333376242206,train_out_of_fold,10.383333762422062
+tm:369674,Joakim Mæhle,Wolfsburg,7.0,2.23523305089399,held_out_test,-4.76476694910601
+unmatched:joaquinmartinezgauna:2003:es ESP,Joaquín Martínez Gauna,Sevilla,,8.355140170362946,unlabeled_inference,
+tm:796297,Jobe Bellingham,Dortmund,40.0,32.957264015556355,train_out_of_fold,-7.042735984443645
+tm:340329,Joe Willock,Newcastle United,14.0,21.13838835387869,train_out_of_fold,7.138388353878689
+unmatched:joelfujita:2002:jp JPN,Joel Fujita,St Pauli,,11.107078219786501,unlabeled_inference,
+tm:895326,Joel Roca,Girona,6.0,15.336019163639028,train_out_of_fold,9.336019163639028
+tm:333241,Joelinton,Newcastle United,25.0,22.056855894692124,held_out_test,-2.9431441053078764
+unmatched:jofre:2001:es ESP,Jofre,Espanyol,,3.6184280725302997,unlabeled_inference,
+tm:927353,Johan Manzambi,Freiburg,50.0,20.09874359009845,held_out_test,-29.90125640990155
+tm:585973,Johann Lepenant,Nantes,7.0,8.587549584057772,train_out_of_fold,1.587549584057772
+tm:193116,John McGinn,Aston Villa,13.0,29.915125794603895,train_out_of_fold,16.915125794603895
+tm:711374,Jon Gorrotxategi,Real Sociedad,25.0,9.51047004757834,train_out_of_fold,-15.48952995242166
+tm:289257,Jon Guridi,Alavés,1.8,1.2232830225494453,train_out_of_fold,-0.5767169774505547
+tm:552425,Jon Moncayola,Osasuna,7.0,6.472371896264071,train_out_of_fold,-0.5276281037359292
+tm:7161,Jonas Hofmann,Leverkusen,1.5,2.9033594000834007,train_out_of_fold,1.4033594000834007
+tm:175639,Jonathan Clauss,Nice,4.0,1.9875274809208814,held_out_test,-2.0124725190791186
+tm:324690,Jonathan Ikone,Paris FC,4.0,4.596531408010985,train_out_of_fold,0.5965314080109847
+tm:672381,Jonathan Rowe,Bologna,28.0,10.191725749145538,train_out_of_fold,-17.80827425085446
+tm:61651,Jordan Henderson,Brentford,1.2,4.907665732538081,train_out_of_fold,3.7076657325380804
+tm:364245,Jordan Teze,Monaco,15.0,18.36955935286279,train_out_of_fold,3.3695593528627903
+tm:633530,Jordan Zemura,Udinese,5.0,3.198070015602985,train_out_of_fold,-1.801929984397015
+tm:624037,Joris Chotard,Brest,7.0,10.729649281437782,train_out_of_fold,3.7296492814377817
+tm:242606,Josh Cullen,Burnley,4.0,16.168382862401803,train_out_of_fold,12.168382862401803
+tm:161056,Joshua Kimmich,Bayern Munich,35.0,30.561386522612324,train_out_of_fold,-4.438613477387676
+unmatched:joshuaking:2007:eng ENG,Joshua King,Fulham,,29.59536116535444,unlabeled_inference,
+tm:763182,Josué Casimir,Auxerre,3.0,6.296781824698979,train_out_of_fold,3.2967818246989786
+unmatched:joseluisgarciavaya:1998:es ESP,José Luis García Vayá,Valencia,,8.245310269184767,unlabeled_inference,
+tm:735570,João Gomes,Wolves,40.0,23.167279346536134,train_out_of_fold,-16.832720653463866
+tm:670681,João Neves,Paris Saint-Germain,140.0,39.92609718366398,held_out_test,-100.07390281633602
+tm:257455,João Palhinha,Tottenham Hotspur,15.0,10.93909188177174,train_out_of_fold,-4.0609081182282605
+tm:676042,Juanlu Sánchez,Sevilla,10.0,12.758046468414065,train_out_of_fold,2.758046468414065
+tm:581678,Jude Bellingham,Real Madrid,130.0,44.768737132810415,held_out_test,-85.23126286718959
+tm:187492,Julian Brandt,Dortmund,15.0,21.809940905372017,train_out_of_fold,6.809940905372017
+tm:530173,Julian Niehues,Heidenheim,1.5,7.706445792102727,train_out_of_fold,6.206445792102727
+tm:370789,Julian Ryerson,Dortmund,25.0,49.563690972647024,train_out_of_fold,24.563690972647024
+tm:660867,Julio Enciso,Strasbourg,25.0,18.6167480152466,train_out_of_fold,-6.3832519847534
+tm:536482,Junior Dina Ebimbe,Brest,6.0,6.838185734132086,train_out_of_fold,0.838185734132086
+tm:1011200,Junior Mwanga,Nantes,6.0,6.558280886729143,train_out_of_fold,0.5582808867291433
+tm:361068,Jurgen Ekkelenkamp,Udinese,10.0,12.84251402373243,train_out_of_fold,2.8425140237324307
+tm:330659,Justin Kluivert,Bournemouth,25.0,20.112825561952114,train_out_of_fold,-4.887174438047886
+tm:643574,Kaishu Sano,Mainz 05,40.0,14.081988854334378,held_out_test,-25.918011145665623
+tm:746695,Kamaldeen Sulemana,Atalanta,17.0,14.214550521654324,train_out_of_fold,-2.785449478345676
+tm:671594,Kamory Doumbia,Brest,9.0,10.424360660293573,train_out_of_fold,1.4243606602935728
+tm:504849,Kaoru Mitoma,Brighton,22.0,20.125163729736997,held_out_test,-1.8748362702630033
+tm:1063340,Kareem Tunde,Levante,2.0,13.25861047085738,train_out_of_fold,11.25861047085738
+tm:496094,Karim Adeyemi,Dortmund,40.0,41.81999670520573,train_out_of_fold,1.8199967052057318
+tm:947360,Kassoum Ouattara,Monaco,12.0,10.851851292846167,train_out_of_fold,-1.1481487071538332
+tm:845654,Kenan Yıldız,Juventus,75.0,46.769944921129074,train_out_of_fold,-28.230055078870926
+tm:470394,Kenneth Taylor,Lazio,25.0,15.44511427647185,held_out_test,-9.55488572352815
+tm:526050,Kervin Arriaga,Levante,2.0,4.382037421728386,train_out_of_fold,2.382037421728386
+tm:900195,Kevin,Fulham,25.0,24.491022269496423,held_out_test,-0.5089777305035774
+tm:88755,Kevin De Bruyne,Napoli,8.0,7.9199857098700015,train_out_of_fold,-0.0800142901299985
+tm:473050,Kevin Schade,Brentford,35.0,42.852615611324154,train_out_of_fold,7.852615611324154
+tm:106872,Kevin Stöger,Gladbach,1.8,1.3383037141285532,train_out_of_fold,-0.46169628587144684
+tm:1187942,Khalis Merah,Lyon,15.0,35.46969542405553,held_out_test,20.46969542405553
+tm:463618,Khéphren Thuram,Juventus,38.0,27.42359853352476,train_out_of_fold,-10.57640146647524
+tm:475188,Kiernan Dewsbury-Hall,Everton,35.0,35.16851714285987,train_out_of_fold,0.1685171428598693
+tm:272812,Kingsley Ehizibue,Udinese,2.0,3.0512171624415045,train_out_of_fold,1.0512171624415045
+tm:820374,Kobbie Mainoo,Manchester Utd,70.0,46.09916805098776,train_out_of_fold,-23.900831949012243
+tm:74229,Koke,Atlético Madrid,5.0,3.3465938074378725,train_out_of_fold,-1.6534061925621275
+tm:564785,Kristian Thorstvedt,Sassuolo,12.0,25.325455932958274,train_out_of_fold,13.325455932958274
+tm:374954,Kristijan Jakić,Augsburg,6.0,4.3288281363499665,train_out_of_fold,-1.6711718636500335
+tm:543771,Kristjan Asllani,Torino,12.0,7.621986820274478,train_out_of_fold,-4.378013179725522
+tm:490426,Krépin Diatta,Monaco,6.0,11.996417324890071,train_out_of_fold,5.996417324890071
+tm:538006,Kwasi Sibo,Oviedo,1.4,3.1323852068960836,train_out_of_fold,1.7323852068960837
+tm:743496,Kévin Danois,Auxerre,20.0,16.175435672039818,held_out_test,-3.824564327960182
+tm:645686,Lamare Bogarde,Aston Villa,18.0,24.8967331588993,train_out_of_fold,6.896733158899298
+tm:545538,Lameck Banda,Lecce,3.5,7.01739192000751,train_out_of_fold,3.51739192000751
+tm:918969,Lamine Camara,Monaco,40.0,24.122462897796133,train_out_of_fold,-15.877537102203867
+tm:937958,Lamine Yamal,Barcelona,200.0,93.98213549612935,train_out_of_fold,-106.01786450387065
+tm:518644,Largie Ramazani,Valencia,8.0,17.39237980114247,train_out_of_fold,9.392379801142472
+tm:333903,Lars Ritzka,St Pauli,1.0,1.963993356121551,train_out_of_fold,0.963993356121551
+tm:386552,Lassana Coulibaly,Lecce,2.2,3.7301455527739416,train_out_of_fold,1.5301455527739414
+tm:238626,Laurent Abergel,Lorient,1.8,2.0981010946710112,train_out_of_fold,0.2981010946710112
+tm:528833,Lazar Samardzic,Atalanta,16.0,11.683089479696994,held_out_test,-4.316910520303006
+tm:168157,Leander Dendoncker,Oviedo,1.8,1.1214987849275189,train_out_of_fold,-0.6785012150724812
+unmatched:leejaesung:1992:kr KOR,Lee Jae-sung,Mainz 05,,2.640685689769615,unlabeled_inference,
+unmatched:leekangin:2001:kr KOR,Lee Kang-in,Paris Saint-Germain,,33.38206110609135,unlabeled_inference,
+tm:1075147,Lennart Karl,Bayern Munich,60.0,57.99146830553657,train_out_of_fold,-2.0085316944634286
+tm:924857,Lennon Miller,Udinese,10.0,16.87228610412948,train_out_of_fold,6.872286104129479
+tm:667457,Leon Avdullahu,Hoffenheim,30.0,26.798285203780335,held_out_test,-3.2017147962196653
+tm:153084,Leon Goretzka,Bayern Munich,12.0,23.037701939274957,train_out_of_fold,11.037701939274957
+tm:118689,Leonardo Spinazzola,Napoli,3.5,4.448344843418821,train_out_of_fold,0.9483448434188206
+tm:711999,Lesley Ugochukwu,Burnley,22.0,29.357157917491467,train_out_of_fold,7.357157917491467
+tm:428563,Lewis Ferguson,Bologna,14.0,6.821085465361394,train_out_of_fold,-7.178914534638606
+tm:922769,Lewis Miley,Newcastle United,25.0,27.97175608493006,train_out_of_fold,2.9717560849300604
+tm:829874,Lilian Raolisoa,Angers,4.0,8.792914878863295,train_out_of_fold,4.792914878863295
+tm:335103,Linton Maina,Köln,3.0,4.020769112296639,train_out_of_fold,1.0207691122966391
+tm:708635,Lorenzo Bernasconi,Atalanta,20.0,26.899960877171573,train_out_of_fold,6.899960877171573
+tm:286297,Lorenzo Pellegrini,Roma,8.0,6.386264011853027,train_out_of_fold,-1.6137359881469733
+tm:1119456,Louis Leroux,Nantes,10.0,14.235292805658569,held_out_test,4.235292805658569
+tm:904662,Louis Mouton,Angers,4.0,10.489512810053503,train_out_of_fold,6.489512810053503
+tm:605265,Louis Oppie,St Pauli,2.5,4.160171119473174,train_out_of_fold,1.6601711194731736
+tm:607226,Loum Tchaouna,Burnley,13.0,21.216585639064178,held_out_test,8.216585639064178
+tm:387106,Lovro Majer,Wolfsburg,8.0,3.0284996697851976,train_out_of_fold,-4.971500330214802
+tm:724106,Luca Lipani,Sassuolo,7.5,8.03782600149134,held_out_test,0.5378260014913394
+tm:524285,Luca Netz,Gladbach,8.0,3.3801660804276605,train_out_of_fold,-4.61983391957234
+unmatched:lucas:2001:br BRA,Lucas,Burnley,,17.547684476401898,unlabeled_inference,
+tm:866246,Lucas Bergvall,Tottenham Hotspur,35.0,27.599111028433967,train_out_of_fold,-7.400888971566033
+tm:495667,Lucas Da Cunha,Como,20.0,25.319116847504823,train_out_of_fold,5.319116847504823
+tm:620313,Lucas Gourna-Douath,Le Havre,6.0,7.326231419974488,held_out_test,1.326231419974488
+tm:444523,Lucas Paquetá,West Ham United,32.0,13.392800212912984,train_out_of_fold,-18.607199787087016
+tm:213670,Lucas Torró,Osasuna,2.5,2.6923213451222616,train_out_of_fold,0.19232134512226162
+tm:569384,Lucien Agoume,Sevilla,15.0,11.720303963775534,train_out_of_fold,-3.2796960362244665
+tm:288225,Ludovic Blas,Rennes,10.0,20.85824302637031,train_out_of_fold,10.85824302637031
+tm:480692,Luis Díaz,Bayern Munich,70.0,79.22423596007158,held_out_test,9.224235960071582
+tm:691316,Luis Henrique,Inter,22.0,37.61627423810336,train_out_of_fold,15.616274238103358
+tm:281989,Luis Milla,Getafe,3.5,8.482273721957663,train_out_of_fold,4.982273721957663
+tm:278837,Luis Rioja,Valencia,1.8,5.268995152891509,held_out_test,3.468995152891509
+tm:27992,Luka Modrić,Milan,3.5,5.033728568415864,train_out_of_fold,1.5337285684158637
+tm:502722,Luka Sučić,Real Sociedad,10.0,6.022574108577401,train_out_of_fold,-3.977425891422599
+tm:745200,Maghnes Akliouche,Monaco,50.0,27.16978878211887,train_out_of_fold,-22.83021121788113
+tm:324795,Mahdi Camara,Rennes,12.0,18.48107426558182,train_out_of_fold,6.481074265581821
+tm:467437,Malik Tillman,Leverkusen,30.0,21.641515462493587,train_out_of_fold,-8.358484537506413
+tm:745173,Mamadou Coulibaly,Monaco,15.0,20.638512663358707,train_out_of_fold,5.638512663358707
+tm:808348,Mamadou Sangare,Lens,40.0,35.66342955887997,train_out_of_fold,-4.336570441120031
+tm:707844,Mandela Keita,Parma,20.0,12.79983131325895,train_out_of_fold,-7.2001686867410495
+tm:242661,Manolis Saliakas,St Pauli,2.0,2.7610922203732846,held_out_test,0.7610922203732846
+tm:624690,Manu Koné,Roma,50.0,26.731767881825945,train_out_of_fold,-23.268232118174055
+tm:335225,Manu Morlanes,Mallorca,2.4,5.574326581517518,train_out_of_fold,3.174326581517518
+tm:265088,Manuel Locatelli,Juventus,25.0,16.22040415104327,train_out_of_fold,-8.779595848956731
+tm:531404,Marc Aguado,Elche,3.5,7.4318990227813195,train_out_of_fold,3.9318990227813195
+tm:636695,Marc Casado,Barcelona,18.0,26.854161699779006,train_out_of_fold,8.854161699779006
+tm:336869,Marc Roca,Real Betis,4.0,10.214016061221622,held_out_test,6.214016061221622
+tm:106987,Marcel Sabitzer,Dortmund,6.0,6.411951652023416,train_out_of_fold,0.4119516520234159
+tm:391766,Marco Grüll,Werder Bremen,4.0,4.9679814049996605,held_out_test,0.9679814049996605
+tm:895937,Marco Palestra,Cagliari,35.0,14.486796353065126,train_out_of_fold,-20.513203646934876
+tm:314367,Marcus Edwards,Burnley,6.0,20.176785380502402,train_out_of_fold,14.176785380502402
+tm:583404,Marcus Pedersen,Torino,3.5,7.862620350901469,train_out_of_fold,4.362620350901469
+tm:258923,Marcus Rashford,Barcelona,40.0,116.33428916312833,train_out_of_fold,76.33428916312833
+tm:399434,Marcus Tavernier,Bournemouth,25.0,33.87403972574963,train_out_of_fold,8.874039725749633
+tm:948273,Mario Martín,Getafe,10.0,9.259958908182725,train_out_of_fold,-0.7400410918172753
+tm:205938,Mario Pašalić,Atalanta,6.0,4.256238733236813,train_out_of_fold,-1.7437612667631868
+tm:379163,Marius Marin,Pisa,2.8,2.8854978105393476,train_out_of_fold,0.0854978105393478
+tm:193900,Marius Wolf,Augsburg,2.5,1.3529417390156049,held_out_test,-1.1470582609843951
+tm:414908,Marshall Munetsi,Paris FC,15.0,6.348859307763813,train_out_of_fold,-8.651140692236186
+tm:133179,Marten de Roon,Atalanta,3.2,3.7472095487589923,held_out_test,0.5472095487589921
+tm:992686,Martial Godo,Strasbourg,22.0,25.923406096800328,train_out_of_fold,3.9234060968003277
+tm:549027,Martim Neto,Elche,4.0,7.440815711521732,train_out_of_fold,3.440815711521732
+tm:580451,Martin Baturina,Como,30.0,17.381330708146965,train_out_of_fold,-12.618669291853035
+tm:488785,Martin Frese,Hellas Verona,2.5,2.9492746761508375,train_out_of_fold,0.4492746761508375
+tm:316264,Martin Ødegaard,Arsenal,65.0,36.9664807211451,held_out_test,-28.033519278854897
+tm:555820,Martín Payero,Cremonese,5.0,2.533438124610575,train_out_of_fold,-2.466561875389425
+tm:423440,Martín Zubimendi,Arsenal,75.0,58.63732555318467,train_out_of_fold,-16.362674446815333
+tm:532826,Mason Greenwood,Marseille,55.0,78.52941915271518,train_out_of_fold,23.529419152715178
+tm:346483,Mason Mount,Manchester Utd,25.0,25.07281092671782,train_out_of_fold,0.07281092671782119
+tm:834742,Mateo Joseph,Mallorca,3.5,10.726561125774866,train_out_of_fold,7.226561125774866
+tm:880245,Mateus Fernandes,West Ham United,50.0,36.31768761740227,train_out_of_fold,-13.682312382597729
+tm:1230661,Mateus Mane,Wolves,20.0,30.070123416678733,train_out_of_fold,10.070123416678733
+tm:517894,Matheus Cunha,Manchester Utd,75.0,59.46916058466502,train_out_of_fold,-15.530839415334981
+tm:283497,Mathias Honsak,Heidenheim,1.7,2.6544635413085658,train_out_of_fold,0.9544635413085658
+tm:319859,Mathias Jensen,Brentford,10.0,20.62915001304643,train_out_of_fold,10.62915001304643
+tm:424072,Mathias Pereira Lage,St Pauli,2.5,5.126454509610151,train_out_of_fold,2.6264545096101513
+tm:801734,Mathys Tel,Tottenham Hotspur,22.0,28.562091495266714,train_out_of_fold,6.5620914952667135
+tm:165895,Matteo Politano,Napoli,5.0,8.788434189473211,train_out_of_fold,3.788434189473211
+tm:876298,Matteo Prati,Cagliari,5.5,7.239943254277019,train_out_of_fold,1.7399432542770192
+tm:344886,Matthieu Udol,Lens,8.0,14.671771661079122,held_out_test,6.671771661079122
+tm:465830,Mattéo Guendouzi,Lazio,27.0,6.729625663500739,train_out_of_fold,-20.27037433649926
+tm:475410,Mattéo Tramoni,Pisa,4.5,4.859694803205481,train_out_of_fold,0.359694803205481
+tm:668951,Matìas Soulé,Roma,35.0,39.830728929692185,train_out_of_fold,4.830728929692185
+tm:290249,Mauro Arambarri,Getafe,8.0,13.549973002911749,train_out_of_fold,5.549973002911749
+tm:395237,Maxence Caqueret,Como,13.0,20.532555803384525,train_out_of_fold,7.5325558033845255
+tm:290862,Maxime Lopez,Paris FC,5.0,3.612824560477988,train_out_of_fold,-1.3871754395220122
+tm:117674,Maximilian Arnold,Wolfsburg,3.0,2.5651932751186193,train_out_of_fold,-0.4348067248813807
+tm:578392,Maximilian Beier,Dortmund,40.0,43.52290618555726,train_out_of_fold,3.522906185557261
+tm:190284,Maximilian Eggestein,Freiburg,10.0,8.332591495264337,train_out_of_fold,-1.667408504735663
+tm:348601,Mehdi Léris,Pisa,1.8,3.65465219822691,held_out_test,1.85465219822691
+tm:777005,Mert Kömür,Augsburg,12.0,15.483083631404195,train_out_of_fold,3.4830836314041953
+tm:377042,Michael Folorunsho,Cagliari,5.0,4.299781579583447,held_out_test,-0.7002184204165527
+tm:566723,Michael Olise,Bayern Munich,150.0,94.3478415439932,train_out_of_fold,-55.6521584560068
+tm:237658,Michel Aebischer,Pisa,4.0,3.829837459838171,train_out_of_fold,-0.17016254016182897
+unmatched:michelndaryadopo:2000:fr FRA,Michel Ndary Adopo,Cagliari,,11.163046623869024,unlabeled_inference,
+tm:525299,Miguel Gutiérrez,Napoli,22.0,18.60095981249249,train_out_of_fold,-3.3990401875075094
+tm:892932,Miguel Román,Celta Vigo,15.0,13.406995098200476,held_out_test,-1.5930049017995245
+unmatched:mikaelellertsson:2002:is ISL,Mikael Ellertsson,Genoa,,11.703850018732863,unlabeled_inference,
+tm:938729,Mikel Jauregizar,Athletic Club,30.0,14.135566500639678,train_out_of_fold,-15.864433499360322
+tm:338424,Mikel Merino,Arsenal,25.0,27.851140066577592,held_out_test,2.8511400665775923
+tm:540941,Mikkel Damsgaard,Brentford,30.0,31.76930196095997,train_out_of_fold,1.7693019609599716
+tm:298603,Miro Muheim,Hamburger SV,5.0,4.43038119466371,train_out_of_fold,-0.5696188053362903
+unmatched:mohamedaminesbai:2000:fr FRA,Mohamed Amine Sbai,Angers,,9.243551028217958,unlabeled_inference,
+tm:911328,Mohamed Kaba,Nantes,2.5,4.161413608796095,held_out_test,1.661413608796095
+tm:148455,Mohamed Salah,Liverpool,22.0,18.063357468892878,train_out_of_fold,-3.936642531107122
+tm:543499,Mohammed Kudus,Tottenham Hotspur,50.0,29.611314231374067,train_out_of_fold,-20.388685768625933
+tm:175449,Moi Gómez,Osasuna,1.5,0.846051096790191,train_out_of_fold,-0.653948903209809
+tm:687626,Moisés Caicedo,Chelsea,100.0,32.11875218180124,train_out_of_fold,-67.88124781819876
+tm:429014,Morgan Gibbs-White,Nottingham Forest,70.0,47.120271282059285,train_out_of_fold,-22.879728717940715
+tm:503743,Morgan Rogers,Aston Villa,90.0,59.07740509531874,train_out_of_fold,-30.92259490468126
+tm:174094,Morgan Sanson,Nice,3.5,1.1941162830265775,train_out_of_fold,-2.3058837169734225
+tm:503871,Morten Frendrup,Genoa,15.0,13.156479485318764,train_out_of_fold,-1.8435205146812361
+tm:274862,Moses Simon,Paris FC,7.0,4.392892637227111,train_out_of_fold,-2.607107362772889
+unmatched:musaaltaamari:1997:jo JOR,Musa Al-Taamari,Rennes,,17.01109982953448,unlabeled_inference,
+tm:668547,Máximo Perrone,Como,35.0,25.36803116112625,train_out_of_fold,-9.63196883887375
+tm:336125,Mërgim Vojvoda,Como,2.5,7.351160326676857,train_out_of_fold,4.851160326676857
+tm:245537,Nabil Bentaleb,Lille,4.5,5.931260827275791,train_out_of_fold,1.431260827275791
+tm:232454,Nadiem Amiri,Mainz 05,17.0,6.36566285529675,train_out_of_fold,-10.634337144703249
+tm:552472,Nahuel Estévez,Parma,1.4,1.8024988026321067,train_out_of_fold,0.4024988026321068
+tm:691892,Nathaniel Brown,Eintracht Frankfurt,40.0,19.58069432617085,train_out_of_fold,-20.41930567382915
+tm:901019,Neil El Aynaoui,Roma,23.0,17.314717177534607,train_out_of_fold,-5.685282822465393
+tm:74683,Nemanja Matić,Sassuolo,1.6,2.8765824380988643,train_out_of_fold,1.2765824380988642
+tm:1016015,Ngal'Ayel Mukau,Lille,15.0,19.083020434661258,train_out_of_fold,4.0830204346612575
+tm:813137,Niccolò Pisilli,Roma,30.0,23.87485379491566,train_out_of_fold,-6.1251462050843415
+tm:709187,Nico Williams,Athletic Club,40.0,11.37932196806066,held_out_test,-28.62067803193934
+tm:550108,Nicola Zalewski,Atalanta,20.0,24.12200537243482,train_out_of_fold,4.1220053724348205
+tm:592534,Nicolai Remberg,Hamburger SV,9.0,9.889746263746831,held_out_test,0.8897462637468312
+tm:462070,Nicolas Fonseca,Oviedo,3.0,2.617770765899221,train_out_of_fold,-0.3822292341007789
+tm:343052,Nicolas Pépé,Villarreal,6.0,12.787922348781455,held_out_test,6.787922348781455
+tm:404950,Nicolas Seiwald,RB Leipzig,25.0,26.909510986644687,train_out_of_fold,1.9095109866446869
+tm:497291,Nicolás Domínguez,Nottingham Forest,15.0,16.774155791299272,train_out_of_fold,1.7741557912992718
+unmatched:nicolasgonzalez:2002:es ESP,Nicolás González,Manchester City,,39.83123176047433,unlabeled_inference,
+unmatched:nicolaspaz:2004:ar ARG,Nicolás Paz,Como,,58.6593233176059,unlabeled_inference,
+tm:255942,Nicolò Barella,Inter,50.0,54.28184529359089,train_out_of_fold,4.281845293590891
+tm:459151,Nicolò Cambiaghi,Bologna,14.0,8.483018052224464,held_out_test,-5.516981947775536
+tm:432090,Nicolò Fagioli,Fiorentina,16.0,11.497451873389506,train_out_of_fold,-4.502548126610494
+tm:251302,Niklas Dorsch,Heidenheim,2.5,3.507769806596077,train_out_of_fold,1.0077698065960772
+tm:316934,Nikola Moro,Bologna,7.0,16.19590108465444,train_out_of_fold,9.195901084654441
+tm:293200,Nikola Vlašić,Torino,10.0,9.247279255334696,train_out_of_fold,-0.7527207446653037
+tm:400546,Nikolas Nartey,Stuttgart,10.0,25.560269869583863,train_out_of_fold,15.560269869583863
+tm:691958,Noah Cadiou,Lorient,3.0,10.872407884353288,train_out_of_fold,7.872407884353288
+tm:727089,Noah Sadiki,Sunderland,35.0,38.4422293022567,train_out_of_fold,3.442229302256699
+tm:571020,Oihan Sancet,Athletic Club,25.0,6.370881773449384,train_out_of_fold,-18.629118226550617
+unmatched:olasagasti:2000:es ESP,Olasagasti,Levante,,7.3690086908769,unlabeled_inference,
+tm:569639,Oliver Jensen,Parma,,8.861276788747446,unlabeled_inference,
+tm:142031,Omar Mascarell,Mallorca,0.7,1.0502024153334522,train_out_of_fold,0.3502024153334522
+tm:741238,Omari Hutchinson,Nottingham Forest,30.0,29.215141732332903,train_out_of_fold,-0.7848582676670972
+tm:780548,Omri Gandelman,Lecce,3.0,4.193366783021623,held_out_test,1.1933667830216228
+tm:293388,Oriol Rey,Levante,1.8,2.4260710310869986,train_out_of_fold,0.6260710310869986
+tm:846310,Oscar Højlund,Eintracht Frankfurt,15.0,6.303644704232751,train_out_of_fold,-8.69635529576725
+tm:775605,Pablo Barrios,Atlético Madrid,55.0,27.468475424491665,train_out_of_fold,-27.531524575508335
+tm:357885,Pablo Fornals,Real Betis,8.0,15.906927314653219,train_out_of_fold,7.906927314653219
+tm:785353,Pablo Ibáñez,Alavés,4.0,8.109909241347204,train_out_of_fold,4.109909241347204
+tm:568835,Pablo Martínez,Levante,3.0,4.814564776300396,train_out_of_fold,1.8145647763003963
+tm:907813,Pablo Marín,Real Sociedad,7.0,9.995529152501671,train_out_of_fold,2.995529152501671
+tm:810411,Pablo Pagis,Lorient,15.0,24.495199521333653,train_out_of_fold,9.495199521333653
+tm:720038,Pablo Torre,Mallorca,5.0,9.573009388964827,train_out_of_fold,4.573009388964827
+tm:949113,Pape Demba Diop,Toulouse,9.0,11.246460852029767,train_out_of_fold,2.2464608520297666
+tm:485963,Pape Gueye,Villarreal,40.0,23.403042799066945,train_out_of_fold,-16.596957200933055
+tm:568693,Pape Matar Sarr,Tottenham Hotspur,30.0,28.189824727370144,train_out_of_fold,-1.8101752726298557
+tm:82873,Pascal Groß,Brighton,2.5,7.729257839349303,train_out_of_fold,5.229257839349303
+tm:525578,Pathé Ciss,Rayo Vallecano,1.8,2.5598292772966675,train_out_of_fold,0.7598292772966675
+tm:979551,Pathé Mboup,Brest,2.5,5.441204016155655,train_out_of_fold,2.9412040161556554
+tm:926952,Patrick Dorgu,Manchester Utd,35.0,31.56926783451931,train_out_of_fold,-3.4307321654806913
+tm:443331,Patrick Osterhage,Freiburg,12.0,11.229313172578316,train_out_of_fold,-0.7706868274216845
+tm:533295,Patrick Wimmer,Wolfsburg,12.0,6.304689361959224,held_out_test,-5.695310638040776
+tm:459665,Patrizio Masini,Genoa,4.2,5.175985421299156,held_out_test,0.9759854212991561
+tm:503160,Paul Nebel,Mainz 05,18.0,14.114139403796587,train_out_of_fold,-3.885860596203413
+tm:206050,Paulo Dybala,Roma,5.0,10.25074502348539,held_out_test,5.25074502348539
+tm:683840,Pedri,Barcelona,150.0,59.27140327270617,train_out_of_fold,-90.72859672729382
+tm:363057,Pedro Díaz,Rayo Vallecano,3.0,5.127736029759031,held_out_test,2.1277360297590313
+tm:487465,Pedro Neto,Chelsea,60.0,36.38500755800071,train_out_of_fold,-23.61499244199929
+unmatched:peque:2002:es ESP,Peque,Sevilla,,6.391057436269262,unlabeled_inference,
+tm:225593,Pere Milla,Espanyol,1.0,6.20357024414329,train_out_of_fold,5.20357024414329
+tm:349599,Pervis Estupiñán,Milan,12.0,8.512317741851597,train_out_of_fold,-3.4876822581484035
+tm:668207,Petar Sucic,Inter,40.0,38.83098565545191,train_out_of_fold,-1.1690143445480885
+tm:406635,Phil Foden,Manchester City,70.0,49.64044126667322,held_out_test,-20.35955873332678
+tm:127573,Phillipp Mwene,Mainz 05,1.5,2.397404272055631,train_out_of_fold,0.8974042720556308
+unmatched:pierrehojbjerg:1995:dk DEN,Pierre Højbjerg,Marseille,,13.591707506422283,unlabeled_inference,
+tm:377393,Pierre Lees-Melou,Paris FC,4.5,1.61005525614472,train_out_of_fold,-2.8899447438552803
+tm:181136,Piotr Zieliński,Inter,10.0,26.476363909856083,held_out_test,16.476363909856083
+tm:412045,Pol Lozano,Espanyol,6.0,7.510996567999239,train_out_of_fold,1.5109965679992392
+tm:239743,Przemysław Frankowski,Rennes,6.0,3.730752759968085,held_out_test,-2.269247240031915
+tm:420213,Quinten Timber,Marseille,25.0,10.332853112080512,train_out_of_fold,-14.667146887919488
+unmatched:rafelobrador:2004:es ESP,Rafel Obrador,Torino,,9.393414549411254,unlabeled_inference,
+tm:864306,Rafik Belghali,Hellas Verona,7.0,6.304888616363126,held_out_test,-0.6951113836368741
+tm:783396,Ramón Terrats,Espanyol,3.0,3.7273838428838384,train_out_of_fold,0.7273838428838384
+tm:124410,Rani Khedira,Union Berlin,2.0,5.729725612219113,train_out_of_fold,3.729725612219113
+tm:357992,Raoul Bellanova,Atalanta,15.0,6.262098975285358,train_out_of_fold,-8.737901024714642
+tm:411295,Raphinha,Barcelona,70.0,61.34948067569359,held_out_test,-8.650519324306408
+tm:662242,Rassoul Ndiaye,Le Havre,8.0,15.238766318729146,held_out_test,7.238766318729146
+tm:1012564,Rayan,Bournemouth,60.0,29.77529320146435,held_out_test,-30.22470679853565
+tm:607223,Rayan Cherki,Manchester City,90.0,52.9165649723076,train_out_of_fold,-37.0834350276924
+tm:148252,Remo Freuler,Bologna,3.0,2.413547766646475,train_out_of_fold,-0.5864522333535249
+tm:368482,Riccardo Orsolini,Bologna,15.0,22.232454045444626,train_out_of_fold,7.2324540454446264
+tm:358504,Ritsu Doan,Eintracht Frankfurt,17.0,12.303273093342186,train_out_of_fold,-4.696726906657814
+tm:197471,Roberto Gagliardini,Hellas Verona,1.3,2.7903907245139137,train_out_of_fold,1.4903907245139136
+unmatched:robertonavarro:2002:es ESP,Roberto Navarro,Athletic Club,,8.869494741795743,unlabeled_inference,
+tm:264960,Robin Fellhauer,Augsburg,3.5,8.00177537562439,train_out_of_fold,4.501775375624391
+tm:467434,Rocco Reitz,Gladbach,20.0,12.803058470494724,train_out_of_fold,-7.196941529505276
+tm:357565,Rodri,Manchester City,50.0,18.721764750854195,held_out_test,-31.278235249145805
+tm:354362,Rodrigo Bentancur,Tottenham Hotspur,20.0,17.8250825936117,train_out_of_fold,-2.1749174063882997
+tm:667121,Rodrigo Gomes,Wolves,15.0,17.12807940014414,held_out_test,2.1280794001441414
+tm:308279,Rolando Mandragora,Fiorentina,9.0,7.421131069439422,held_out_test,-1.5788689305605779
+tm:353399,Romain Del Castillo,Brest,7.0,5.628802375967966,train_out_of_fold,-1.3711976240320336
+unmatched:romanofloriani:2003:it ITA,Romano Floriani,Cremonese,,5.53013372301069,unlabeled_inference,
+tm:346853,Romano Schmid,Werder Bremen,15.0,24.77059657527332,train_out_of_fold,9.77059657527332
+tm:203746,Ruben Aguilar,Lens,2.5,5.4715186062841745,train_out_of_fold,2.9715186062841745
+tm:202886,Ruben Loftus-Cheek,Milan,8.5,6.212909219772554,train_out_of_fold,-2.2870907802274463
+tm:345886,Ruben Vargas,Sevilla,12.0,6.04377276317255,train_out_of_fold,-5.95622723682745
+tm:213260,Rubén García,Osasuna,1.6,2.24185685036128,held_out_test,0.6418568503612798
+tm:207877,Ruslan Malinovskyi,Genoa,2.5,2.5483742237077354,train_out_of_fold,0.048374223707735364
+tm:188077,Ryan Christie,Bournemouth,8.0,9.14215234979346,train_out_of_fold,1.1421523497934594
+tm:478573,Ryan Gravenberch,Liverpool,80.0,45.98545130345895,held_out_test,-34.01454869654105
+tm:917778,Rémy Labeau Lascary,Brest,4.0,12.858319849872183,train_out_of_fold,8.858319849872183
+tm:688707,Salis Abdul Samed,Nice,4.0,3.569922439450198,train_out_of_fold,-0.43007756054980195
+tm:1130514,Samir El Mourabet,Strasbourg,22.0,23.914031343440648,train_out_of_fold,1.914031343440648
+tm:657430,Samu Costa,Mallorca,15.0,14.171600614688192,held_out_test,-0.8283993853118083
+tm:933900,Samuel Amo-Ameyaw,Strasbourg,8.0,16.707603051115832,train_out_of_fold,8.707603051115832
+tm:401922,Samuel Chukwueze,Fulham,18.0,23.943250656906912,train_out_of_fold,5.943250656906912
+tm:654991,Samuel Mbangula,Werder Bremen,8.0,6.824270158221374,train_out_of_fold,-1.175729841778626
+tm:705063,Samuele Angori,Pisa,4.5,11.117662220209525,held_out_test,6.6176622202095245
+tm:467992,Samuele Ricci,Milan,22.0,26.741887060902705,train_out_of_fold,4.741887060902705
+tm:333014,Sander Berge,Fulham,25.0,22.42729678381589,train_out_of_fold,-2.5727032161841095
+tm:397033,Sandro Tonali,Newcastle United,80.0,32.24961337933164,train_out_of_fold,-47.75038662066836
+tm:15799,Santi Cazorla,Oviedo,0.2,2.8696870457144708,train_out_of_fold,2.6696870457144706
+tm:380598,Santi Comesaña,Villarreal,8.0,20.531979672513636,train_out_of_fold,12.531979672513636
+tm:395122,Santiago Colombatto,Oviedo,2.5,3.558760663234481,train_out_of_fold,1.058760663234481
+tm:989574,Santiago Hidalgo,Toulouse,6.0,20.872954841993934,train_out_of_fold,14.872954841993934
+tm:674806,Santiago Pierotti,Lecce,4.0,10.015059928645227,train_out_of_fold,6.015059928645227
+tm:932187,Sascha Britschgi,Parma,10.0,32.73685641664898,train_out_of_fold,22.736856416648983
+tm:631927,Saud Abdulhamid,Lens,9.0,14.125857787423197,train_out_of_fold,5.125857787423197
+tm:245056,Saša Lukić,Fulham,10.0,17.310236274002648,train_out_of_fold,7.310236274002648
+tm:315969,Scott McTominay,Napoli,40.0,54.090440740828384,train_out_of_fold,14.090440740828384
+tm:346707,Sean Longstaff,Leeds United,15.0,19.14672163064096,train_out_of_fold,4.146721630640961
+tm:579928,Sebastian Nanasi,Strasbourg,15.0,17.81684636002313,train_out_of_fold,2.8168463600231313
+tm:338668,Senne Lynen,Werder Bremen,8.0,7.886947347195056,held_out_test,-0.11305265280494403
+tm:903693,Senny Mayulu,Paris Saint-Germain,40.0,33.89150457844198,train_out_of_fold,-6.108495421558018
+tm:159471,Serge Gnabry,Bayern Munich,18.0,48.70984303985909,train_out_of_fold,30.709843039859088
+tm:466801,Sergi Altimira,Real Betis,20.0,9.044986987127219,train_out_of_fold,-10.955013012872781
+tm:142021,Sergi Darder,Mallorca,3.0,5.766231732757044,held_out_test,2.766231732757044
+tm:545647,Sergio Carreira,Celta Vigo,12.0,19.5022124895538,train_out_of_fold,7.5022124895537985
+tm:168989,Silvan Widmer,Mainz 05,0.8,1.844582801263668,train_out_of_fold,1.044582801263668
+tm:770436,Simon Ebonog,Le Havre,4.5,13.832623487249926,train_out_of_fold,9.332623487249926
+tm:232271,Sofiane Boufal,Le Havre,1.8,5.835265599732366,train_out_of_fold,4.035265599732366
+tm:569389,Sofiane Diop,Nice,15.0,10.666695659634206,train_out_of_fold,-4.333304340365794
+tm:287579,Sofyan Amrabat,Real Betis,10.0,6.0352346893697675,train_out_of_fold,-3.9647653106302325
+tm:745181,Soungoutou Magassa,West Ham United,17.0,22.746582379672578,train_out_of_fold,5.746582379672578
+tm:192735,Stanislav Lobotka,Napoli,10.0,8.02064880937361,train_out_of_fold,-1.9793511906263905
+tm:167491,Stefano Sabelli,Genoa,1.3,1.417626115123038,train_out_of_fold,0.117626115123038
+tm:261905,Suat Serdar,Hellas Verona,2.8,0.80146178286859,train_out_of_fold,-1.9985382171314097
+tm:638793,Tajon Buchanan,Villarreal,12.0,22.252818455700606,train_out_of_fold,10.252818455700606
+tm:405398,Takefusa Kubo,Real Sociedad,20.0,7.721159229658703,train_out_of_fold,-12.278840770341297
+tm:165793,Takumi Minamino,Monaco,10.0,3.544167813645027,train_out_of_fold,-6.455832186354973
+tm:670096,Tanner Tessmann,Lyon,10.0,22.44917343663963,train_out_of_fold,12.44917343663963
+tm:339816,Tete Morente,Elche,1.8,6.714602072512676,train_out_of_fold,4.914602072512676
+tm:360518,Teun Koopmeiners,Juventus,14.0,12.465413214108665,train_out_of_fold,-1.5345867858913351
+tm:576028,Thiago Almada,Atlético Madrid,15.0,16.226848737779918,train_out_of_fold,1.2268487377799175
+tm:205562,Thomas Lemar,Girona,1.8,1.8936354644363218,train_out_of_fold,0.09363546443632176
+tm:230784,Thomas Partey,Villarreal,2.0,2.418549642073922,train_out_of_fold,0.4185496420739221
+tm:766412,Théo Le Bris,Lorient,5.0,11.811617379369073,train_out_of_fold,6.811617379369073
+tm:616344,Tiago Tomás,Stuttgart,15.0,28.712407337836375,train_out_of_fold,13.712407337836375
+tm:460939,Tijjani Reijnders,Manchester City,50.0,43.04745107116877,train_out_of_fold,-6.952548928831227
+tm:696589,Tim Iroegbunam,Everton,18.0,28.660346199215184,train_out_of_fold,10.660346199215184
+tm:370846,Timothy Weah,Marseille,20.0,18.978457915653575,train_out_of_fold,-1.0215420843464251
+tm:405687,Tom Krauß,Köln,4.5,8.4864537500366,train_out_of_fold,3.986453750036601
+tm:750904,Tom Louchet,Nice,7.0,9.017600330565596,train_out_of_fold,2.017600330565596
+tm:798043,Tom Rothe,Union Berlin,10.0,6.962853733492326,train_out_of_fold,-3.0371462665076736
+tm:334835,Toma Bašić,Lazio,3.0,11.360585340514039,train_out_of_fold,8.360585340514039
+tm:569939,Tommaso Barbieri,Cremonese,3.8,6.8513326834157615,held_out_test,3.0513326834157617
+tm:392538,Tommaso Pobega,Bologna,8.0,16.74003442362158,held_out_test,8.74003442362158
+tm:283628,Tomáš Souček,West Ham United,10.0,10.85679970723062,held_out_test,0.8567997072306195
+tm:332705,Tyler Adams,Bournemouth,25.0,26.50423731652904,train_out_of_fold,1.5042373165290392
+tm:618494,Tyler Morton,Lyon,30.0,22.853823621288683,train_out_of_fold,-7.146176378711317
+tm:647435,Tyrhys Dolan,Espanyol,10.0,11.42745458259881,train_out_of_fold,1.4274545825988092
+tm:730893,Tyrick Mitchell,Crystal Palace,25.0,32.368194992973336,train_out_of_fold,7.368194992973336
+tm:834752,Unai Gómez,Athletic Club,5.0,9.220582332927512,train_out_of_fold,4.220582332927512
+tm:192009,Unai López,Rayo Vallecano,2.5,2.49115137830382,held_out_test,-0.008848621696179837
+tm:332889,Valentin Rongier,Rennes,8.0,7.3204326154876895,train_out_of_fold,-0.6795673845123105
+tm:186368,Valentino Lazaro,Torino,2.5,1.6875348365813216,train_out_of_fold,-0.8124651634186784
+tm:849410,Valentín Barco,Strasbourg,40.0,21.290512834469045,train_out_of_fold,-18.709487165530955
+unmatched:viktortsyhankov:1997:ua UKR,Viktor Tsyhankov,Girona,,11.21433539517938,unlabeled_inference,
+tm:185077,Vincenzo Grifo,Freiburg,4.0,0.6207697386057609,train_out_of_fold,-3.3792302613942393
+unmatched:viniciussouza:1999:br BRA,Vinicius Souza,Wolfsburg,,4.290998174001104,unlabeled_inference,
+tm:270171,Vitaly Janelt,Brentford,16.0,20.129529107561662,held_out_test,4.1295291075616625
+tm:487469,Vitinha,Paris Saint-Germain,140.0,52.0303855742838,held_out_test,-87.9696144257162
+tm:590690,Víctor García,Levante,1.5,2.294742296911537,train_out_of_fold,0.794742296911537
+tm:935231,Víctor Muñoz,Osasuna,30.0,18.85349559521675,train_out_of_fold,-11.14650440478325
+tm:659516,Warren Bondo,Cremonese,6.0,9.317175287927476,train_out_of_fold,3.3171752879274763
+tm:964580,Wesley,Roma,40.0,39.37200177510089,train_out_of_fold,-0.627998224899109
+tm:182916,Wesley Saïd,Lens,5.0,17.472010884743025,train_out_of_fold,12.472010884743025
+tm:332697,Weston McKennie,Juventus,30.0,29.116480721721203,train_out_of_fold,-0.8835192782787971
+tm:207014,Will Hughes,Crystal Palace,5.0,7.789133379162991,held_out_test,2.7891333791629913
+tm:743500,William Mikelbrencis,Hamburger SV,3.0,10.069391838689688,train_out_of_fold,7.069391838689688
+tm:743498,Wilson Odobert,Tottenham Hotspur,18.0,24.7418654813141,train_out_of_fold,6.7418654813141
+tm:412953,Wouter Burger,Hoffenheim,20.0,28.221887820013702,train_out_of_fold,8.221887820013702
+tm:223979,Xaver Schlager,RB Leipzig,10.0,18.21656787722313,train_out_of_fold,8.216567877223131
+tm:566931,Xavi Simons,Tottenham Hotspur,40.0,27.01489169552983,held_out_test,-12.98510830447017
+tm:627228,Yan Couto,Dortmund,17.0,28.73324233419603,train_out_of_fold,11.733242334196031
+tm:1012534,Yankuba Minteh,Brighton,45.0,39.64786216079014,train_out_of_fold,-5.35213783920986
+tm:463613,Yann Gboho,Toulouse,18.0,19.286927030612183,train_out_of_fold,1.2869270306121834
+tm:119277,Yannick Gerhardt,Wolfsburg,1.8,0.08614744158442492,held_out_test,-1.713852558415575
+tm:405670,Yannik Engelhardt,Gladbach,7.0,10.351287386677368,train_out_of_fold,3.3512873866773685
+tm:667287,Yasin Ayari,Brighton,35.0,37.46245024483858,held_out_test,2.4624502448385783
+tm:807688,Yassin Belkhdim,Angers,7.0,11.92205826576923,train_out_of_fold,4.9220582657692304
+tm:667967,Yassine Kechta,Le Havre,4.0,6.171253220344515,train_out_of_fold,2.171253220344515
+unmatched:yehoryarmoliuk:2004:ua UKR,Yehor Yarmoliuk,Brentford,,34.46799676391793,unlabeled_inference,
+tm:442703,Ylber Ramadani,Lecce,1.8,4.782308607827389,train_out_of_fold,2.982308607827389
+tm:249565,Youri Tielemans,Aston Villa,30.0,21.87134806918828,train_out_of_fold,-8.12865193081172
+tm:324377,Youssef Maleh,Cremonese,1.5,1.5378268821192416,train_out_of_fold,0.03782688211924157
+tm:569598,Youssouf Fofana,Milan,23.0,25.858056644971825,train_out_of_fold,2.8580566449718248
+tm:668606,Yuito Suzuki,Freiburg,24.0,10.797980438098122,held_out_test,-13.202019561901878
+tm:251075,Zeki Çelik,Roma,14.0,13.534001116699839,train_out_of_fold,-0.4659988833001609
+tm:338425,Álex Berenguer,Athletic Club,4.0,3.204430183741618,train_out_of_fold,-0.7955698162583822
+unmatched:alexgrimaldo:1995:es ESP,Álex Grimaldo,Leverkusen,,16.192868639896936,unlabeled_inference,
+tm:257062,Álvaro García,Rayo Vallecano,1.5,3.719907460295435,train_out_of_fold,2.219907460295435
+tm:1124136,Ángel Pérez,Alavés,3.0,8.58277640632055,train_out_of_fold,5.58277640632055
+tm:607854,Éderson,Atalanta,45.0,13.973305286033785,train_out_of_fold,-31.026694713966215
+tm:579565,Ísak Jóhannesson,Köln,8.0,10.827554598585294,train_out_of_fold,2.8275545985852943
+tm:331505,Óscar Mingueza,Celta Vigo,18.0,12.677283788146624,held_out_test,-5.3227162118533755
+tm:517753,Óscar Valentín,Rayo Vallecano,2.0,3.157304182211588,train_out_of_fold,1.157304182211588

@@ -1,0 +1,52 @@
+h1 {font-size: 44px !important; color: #7F2020 !important;}
+h2, h3 {font-size: 28px !important; color: #7F2020 !important;}
+label p {font-size: 18px !important;}
+
+div.stButton > button {
+    min-height: 76px;
+    background: #C9CAAC;
+    color: #392E2B;
+    border: 2px solid #869B7E;
+    border-radius: 10px;
+}
+div.stButton > button p {
+    font-size: 20px !important;
+    font-weight: 700;
+}
+div.stButton > button[kind="primary"],
+div.stButton > button[data-testid="stBaseButton-primary"] {
+    background: #7F2020;
+    color: #F6F3EB;
+    border-color: #7F2020;
+}
+div.stButton > button:hover {border-color: #7F2020;}
+
+.fris-table {
+    max-height: 600px;
+    overflow: auto;
+    border: 1px solid #869B7E;
+    border-radius: 8px;
+}
+.fris-table table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #392E2B;
+    background: #F6F3EB;
+    font-size: 18px !important;
+}
+.fris-table th, .fris-table td {
+    font-size: 18px !important;
+    padding: 13px 15px !important;
+    border-bottom: 1px solid #C9CAAC;
+    text-align: left;
+    white-space: nowrap;
+}
+.fris-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #7F2020;
+    color: #F6F3EB;
+    font-weight: bold;
+}
+.fris-table tr:nth-child(even) {background-color: #E5E5D5;}
