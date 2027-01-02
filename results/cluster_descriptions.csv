@@ -1,0 +1,10 @@
+position,cluster,players,profile,highest_mean_z,lowest_mean_z
+DF,1,146,Higher crosses and assists,crosses per90 (+1.16); assists per90 (+0.98),interceptions per90 (-0.18); fouls committed per90 (+0.32)
+DF,2,380,Lower crossing and assist rates,interceptions per90 (+0.07); fouls committed per90 (-0.12),crosses per90 (-0.45); assists per90 (-0.38)
+FW,1,93,Higher scoring and shooting,non penalty goals per90 (+0.83); shots per90 (+0.59),fouls drawn per90 (-0.47); crosses per90 (-0.43)
+FW,2,44,Higher crossing and assisting,crosses per90 (+1.60); assists per90 (+1.09),offsides per90 (-0.62); non penalty goals per90 (-0.43)
+FW,3,92,More fouls drawn; lower shooting and scoring,fouls drawn per90 (+0.44); offsides per90 (+0.07),non penalty goals per90 (-0.63); shots per90 (-0.56)
+GK,1,75,Higher shot load and goals conceded,goals conceded per90 (+0.53); shots on target faced per90 (+0.47),gk clean sheet pct (-0.50); gk save pct (-0.37)
+GK,2,39,Higher save and clean-sheet rates,gk clean sheet pct (+0.96); gk save pct (+0.71),goals conceded per90 (-1.02); shots on target faced per90 (-0.90)
+MF,1,284,Higher shooting and scoring,shots per90 (+0.85); non penalty goals per90 (+0.72),interceptions per90 (-0.67); tackles won per90 (-0.58)
+MF,2,416,Higher tackles and interceptions,interceptions per90 (+0.46); tackles won per90 (+0.40),shots per90 (-0.58); non penalty goals per90 (-0.49)

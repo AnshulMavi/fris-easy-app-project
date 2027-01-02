@@ -1,0 +1,2 @@
+prediction_id,position,estimated_market_value_million_eur,within_training_ranges,model_source,league,age,appearances,minutes,goals,assists,expected_goals,expected_assists,shots,shots_on_target
+1,Forward,35.71,True,Advanced snapshot,Premier League,21,16,1306,6,1,7.0,0.3,33,7
