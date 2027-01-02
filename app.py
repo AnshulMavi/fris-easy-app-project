@@ -2,6 +2,8 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 import numpy as np
+import joblib
+from uuid import uuid4
 from pathlib import Path
 from textwrap import fill
 
@@ -144,7 +146,7 @@ st.caption("2025/26 season | Historical football data")
 
 # Top navigation.
 menu = ["Overview", "Scouting", "Compare players",
-        "Market value", "Advanced stats", "Model results"]
+        "Market value", "Predict value", "Advanced stats", "Model results"]
 
 if "page" not in st.session_state:
     st.session_state.page = "Overview"
@@ -154,7 +156,7 @@ def change_page(name):
     st.session_state.page = name
 
 
-columns = st.columns(6)
+columns = st.columns(len(menu))
 for column, name in zip(columns, menu):
     column.button(name, use_container_width=True, on_click=change_page,
                   args=(name,), type="primary" if st.session_state.page == name else "secondary")
@@ -308,7 +310,182 @@ elif page == "Market value":
     st.write("Estimate type:", row["estimate_source"].replace("_", " "))
     st.caption("Historical listed market value, not a guaranteed transfer fee.")
 
-# 5. Advanced stats
+# 5. Position-specific live market value prediction
+elif page == "Predict value":
+    st.subheader("Player value calculator")
+    st.caption("Create a player profile, adjust season totals, and run the trained model.")
+
+    position_names = {"FW": "Forward", "MF": "Midfielder",
+                      "DF": "Defender", "GK": "Goalkeeper"}
+    position = st.radio("Player position", list(position_names),
+                        format_func=position_names.get, horizontal=True,
+                        key="predict_position")
+
+    # Each role has its own trained pipeline and its own slider settings.
+    model = joblib.load(folder / "models/position_value_models.joblib")[position]
+    metrics = load_result("predictor_model_metrics.csv").set_index("position")
+    ranges = load_result("predictor_ranges.csv")
+    ranges = ranges[ranges["position"] == position].set_index("feature")
+
+    labels = {
+        "age": "Age (years)", "appearances": "Appearances",
+        "minutes": "Minutes played", "goals": "Goals scored", "assists": "Assists",
+        "expected_goals": "Expected goals (xG)", "expected_assists": "Expected assists (xA)",
+        "shots": "Total shots", "shots_on_target": "Shots on target",
+        "tackles": "Tackles", "interceptions": "Interceptions",
+        "yellow_cards": "Yellow cards", "red_cards": "Red cards",
+        "saves": "Saves", "goals_conceded": "Goals conceded",
+        "clean_sheets": "Clean sheets", "gk_save_pct": "Save percentage (%)",
+        "penalty_saves": "Penalty saves", "shots_on_target_faced": "Shots on target faced"
+    }
+
+    # Build all statistic sliders from the training-data ranges.
+    def stat_slider(column, feature):
+        row = ranges.loc[feature]
+        if feature in ["expected_goals", "expected_assists", "gk_save_pct"]:
+            maximum = max(0.1, np.ceil(row["maximum"] * 10) / 10)
+            return column.slider(labels[feature], 0.0, float(maximum),
+                                 round(float(row["default"]), 1), step=0.1)
+        minimum = {"age": 16, "appearances": 10, "minutes": 900}.get(feature, 0)
+        maximum = max(minimum + 1, int(row["maximum"]))
+        return column.slider(labels[feature], minimum, maximum,
+                             int(round(row["default"])), step=1)
+
+    if "prediction_history" not in st.session_state:
+        st.session_state.prediction_history = []
+        st.session_state.prediction_file = "predictions_" + uuid4().hex[:12] + ".csv"
+
+    form_column, result_column = st.columns([2, 1])
+
+    with form_column:
+        with st.form("position_prediction_" + position):
+            st.markdown("### Player details")
+            st.caption("Slider defaults come from the selected position's training data.")
+            # Only leagues seen by this position model are offered.
+            leagues = model.named_steps["prepare"].named_transformers_["league"].categories_[0]
+            inputs = {"league": st.selectbox("League", sorted(leagues))}
+            columns = st.columns(3)
+            for i, feature in enumerate(["age", "appearances", "minutes"]):
+                inputs[feature] = stat_slider(columns[i], feature)
+
+            st.divider()
+            st.markdown("### " + {
+                "FW": "Finishing & creation", "MF": "Creation & ball recovery",
+                "DF": "Defending & discipline", "GK": "Goalkeeping performance"
+            }[position])
+            st.caption("Use season totals, not per-90 statistics.")
+            columns = st.columns(2)
+            for i, feature in enumerate(ranges.index[3:]):
+                inputs[feature] = stat_slider(columns[i % 2], feature)
+
+            predict = st.form_submit_button("Predict & save result", type="primary",
+                                            use_container_width=True)
+
+    if predict:
+        # Check obvious conflicts between the entered statistics.
+        problem = None
+        if inputs["minutes"] > inputs["appearances"] * 90:
+            problem = "Minutes cannot exceed appearances multiplied by 90."
+        elif position == "FW" and inputs["shots_on_target"] > inputs["shots"]:
+            problem = "Shots on target cannot exceed total shots."
+        elif position == "FW" and inputs["goals"] > inputs["shots_on_target"]:
+            problem = "Goals cannot exceed shots on target."
+        elif position == "MF" and inputs["goals"] > inputs["shots"]:
+            problem = "Goals cannot exceed total shots."
+        elif position == "GK" and inputs["clean_sheets"] > inputs["appearances"]:
+            problem = "Clean sheets cannot exceed appearances."
+        elif position == "GK" and inputs["saves"] > inputs["shots_on_target_faced"]:
+            problem = "Saves cannot exceed shots on target faced."
+        elif position == "GK" and inputs["penalty_saves"] > inputs["saves"]:
+            problem = "Penalty saves cannot exceed total saves."
+
+        if problem:
+            st.warning(problem)
+        else:
+            # Live inference: pass the editable inputs directly to the fitted model.
+            new_player = pd.DataFrame([inputs], columns=model.feature_names_in_)
+            prediction = max(0.0, float(model.predict(new_player)[0]))
+
+            outside_range = any(
+                inputs[f] < ranges.loc[f, "minimum"] or
+                inputs[f] > ranges.loc[f, "maximum"] for f in ranges.index
+            )
+
+            record = {
+                "prediction_id": len(st.session_state.prediction_history) + 1,
+                "position": position_names[position],
+                "estimated_market_value_million_eur": round(prediction, 2),
+                "within_training_ranges": not outside_range,
+                "model_source": metrics.loc[position, "source"],
+                **inputs
+            }
+            st.session_state.prediction_history.append(record)
+            history = pd.DataFrame(st.session_state.prediction_history)
+
+            # A separate results CSV per session prevents mixing users' histories.
+            try:
+                history.to_csv(folder / "results" / st.session_state.prediction_file,
+                               index=False)
+                st.success("Prediction saved to the results folder.")
+            except OSError:
+                st.warning("Server file could not be saved. Download the CSV below.")
+
+            if outside_range:
+                st.warning("Some inputs are outside the observed training range. "
+                           "Treat this prediction with extra caution.")
+
+    with result_column:
+        st.markdown("### Prediction result")
+        with st.container(border=True):
+            if st.session_state.prediction_history:
+                latest = st.session_state.prediction_history[-1]
+                st.caption("Latest saved prediction")
+                st.markdown(
+                    "<div style='background:#7F2020;color:#F6F3EB;padding:24px;"
+                    "border-radius:12px;font-size:16px;'>Estimated market value<br>"
+                    f"<strong style='font-size:38px;'>€{latest['estimated_market_value_million_eur']:.2f}M</strong>"
+                    "</div>", unsafe_allow_html=True)
+                st.write(latest["position"] + " · " + latest["league"])
+                a, b = st.columns(2)
+                a.metric("Age", latest["age"])
+                b.metric("Minutes", latest["minutes"])
+            else:
+                st.info("Adjust the sliders and select Predict & save result.")
+            st.caption("Model estimate, not a guaranteed transfer fee.")
+        st.markdown("### Model information")
+        st.write(position_names[position] + " · Gradient Boosting")
+        a, b = st.columns(2)
+        a.metric("Training players", int(metrics.loc[position, "train_players"]))
+        b.metric("Test MAE", f"€{metrics.loc[position, 'test_MAE_million_eur']:.2f}M")
+        st.caption("MAE is the average absolute estimation error on the held-out test set.")
+        if position == "GK":
+            st.caption("Source: original season goalkeeper statistics.")
+        else:
+            st.caption("Source: separate advanced-stat snapshot; exact collection date "
+                       "unverified. Age and recent valuation labels come from the main dataset.")
+
+    st.divider()
+    st.subheader("Saved prediction results")
+    if st.session_state.prediction_history:
+        history = pd.DataFrame(st.session_state.prediction_history)
+        summary = history[["prediction_id", "position", "league", "age", "appearances",
+                           "minutes", "estimated_market_value_million_eur"]].rename(columns={
+            "prediction_id": "No.", "position": "Position", "league": "League",
+            "age": "Age", "appearances": "Appearances", "minutes": "Minutes",
+            "estimated_market_value_million_eur": "Estimated value (€M)"
+        })
+        show_table(summary)
+        with st.expander("View all saved input statistics"):
+            show_table(history)
+        st.download_button("Download prediction results (CSV)", history.to_csv(index=False),
+                           st.session_state.prediction_file, mime="text/csv")
+        st.caption("Each successful prediction is saved in a session-specific CSV inside "
+                   "results/. On Streamlit Cloud, files may disappear after a restart; "
+                   "download your results to keep them permanently.")
+    else:
+        st.info("Your successful predictions will appear here.")
+
+# 6. Advanced stats
 elif page == "Advanced stats":
     stats = load_result("advanced_stats.csv")
     league = st.selectbox("League", ["All"] + sorted(stats["league"].unique()))
@@ -332,9 +509,20 @@ elif page == "Advanced stats":
         show_table(table.iloc[(page_number - 1) * 50 : page_number * 50])
         st.download_button("Download all matching players", table.to_csv(index=False), "advanced_stats.csv")
 
-# 6. Model results
-else:
-    st.subheader("Regression model comparison")
+# 7. Model results
+elif page == "Model results":
+    st.subheader("Position-specific predictor results")
+    enhanced = load_result("predictor_model_metrics.csv").rename(columns={
+        "position": "Position", "players": "Players", "train_players": "Train",
+        "test_players": "Test", "test_MAE_million_eur": "Test MAE (€M)",
+        "test_RMSE_million_eur": "Test RMSE (€M)", "test_R2": "Test R²",
+        "source": "Data source"
+    })
+    show_table(enhanced)
+    st.caption("Four Gradient Boosting role models evaluated on 20% held-out data. "
+               "These use different features and samples from the original models below.")
+    st.divider()
+    st.subheader("Original regression model comparison")
     metrics = load_result("regression_metrics.csv").rename(columns={
         "model": "Model", "CV_mean_MAE_million_eur": "CV MAE (€M)",
         "test_MAE_million_eur": "Test MAE (€M)", "test_RMSE_million_eur": "Test RMSE (€M)",
